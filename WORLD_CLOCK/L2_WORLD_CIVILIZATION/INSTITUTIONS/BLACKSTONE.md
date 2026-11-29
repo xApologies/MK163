@@ -1,3 +1,11 @@
+# Ordinary paper supply and printing · 2026-11-29
+
+[Paper manufacturing](../TECHNOLOGY/PAPER_MANUFACTURING.md) and [Phase Printing/bookbinding](../TECHNOLOGY/PHASE_PRINTING.md) supply the civilizational context for books and stationery. This reference changes no bookstore transaction, curriculum, dated plan or introduction date. [Existing Maege stationery owner](../TECHNOLOGY/MAEGE_GLASS_AND_CONSTRUCTS.md) continues to govern Days217/224; material retirement and stylus scope remain pending.
+
+[Integration audit and scope](../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md)
+
+---
+
 # Advanced-study premise correction · 2026-11-23
 
 The three advanced semesters in **Book Yellow Green**, illi’s sponsorship, graduation before Blue service and regular-military recruitment remain selected. The older **six Dragon-native domains** premise below is superseded. Dragons access Elemental Transduction, Dimensional Transduction/Geometry (CSR flight), and Chirality, with individual specialization; Genesis Field Topology belongs to Unicorns, Resonance to Primordials and Genesis Expression to Leviathans as native assignments.

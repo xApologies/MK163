@@ -1,0 +1,7 @@
+# Paper and Phase Printing001 integration
+
+Repository xApologies/MK163, main; baseline `8bb64f1bdf7069895b43645bb26b39fce2af671e`. Integrated both complete author-selected L2 technology records with exact author excerpts and original orthogonal image. All required matrix cross-links applied, including optional Blackstone reference and compact root handoffs. Existing owner content,29 city-key labels, crops, story dates, stationery and unrelated maege glass remain.
+
+[Reverse semantic diff](REVERSE_DIFF.md) · [Coverage](COVERAGE.md) · [OPEN items](OPEN_ITEMS.md) · [Validation](VALIDATION.json) · [Existing structural validation](STRUCTURAL_VALIDATION.json) · [Changed files](EXPECTED_CHANGES.json) · [Full baseline reference inventory](REFERENCE_INVENTORY.json) · [Exact source mapping](../../PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/SOURCE_MAP.json).
+
+Four publisher payload SHA-256 hashes and sizes verified; other supplied brief/manifest files preserved as delivery evidence with computed intake hashes. Image is unchanged, not an output glyph or working-sigil claim. No new mathematical law or numerical production rate. No payload omitted, no unrelated file deletion, no chronology, AERA or other repository changes. The supplied brief requests the exact commit message; publication/remote SHA are reported after actual push, not preclaimed here. `_inbox` and `_art` are excluded.

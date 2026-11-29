@@ -1,3 +1,11 @@
+# Current paper and Phase Printing · 2026-11-29
+
+[Ordinary reed-derived paper](L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md) and [Phase Printing](L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md) now record the complete selected manufacturing systems. Manual harvesting, stripping, hand carding and typesetting coordinate bounded growth, planar compression, thermal drying and shared-base thermal inscription. The ~two-second pulse is not total cycle time; no pages/hour is selected. Five building specializations supplement the unchanged29-function city key. Maege Paper retirement and the separate stylus decision remain **OPEN**; existing Day217/224 and other story records stay unchanged. [Exact author excerpts and visual boundary](../PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md).
+
+[Integration audit and scope](../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md)
+
+---
+
 # Current Orange 012 and Book Red geography · checkpoint 012
 
 Checkpoint 012 integrates Book Orange through **Day 1775**, all G-000–G-005 events and full ecology/visual records, with home instruction from1718, two delves and same-day portal entry1775. Book Red geography is City43→City52/B3→City46/V2→City40; the Day202–209 contradiction is now **RESOLVED** by the author’s corrected City52→46 route. Three chainmail sites Cities52/40/21 employ4+8+8=20. Earlier palace-first training, 010 geography, six-smith/four-site business counts and frontier1717 statements are superseded only in those scopes. Nyx remains male **Vaeryn** by direct author decision. No other book arcs, Genesis System allocations or upstream repository are changed.

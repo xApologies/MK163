@@ -1,3 +1,11 @@
+# Paper and Phase Printing · 2026-11-29
+
+[Native reed paper manufacturing](TECHNOLOGY/PAPER_MANUFACTURING.md) · [Shared-base thermal Phase Printing](TECHNOLOGY/PHASE_PRINTING.md). These are the two canonical technology owners; crop and institutional records cross-reference them.
+
+[Integration audit and scope](../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md)
+
+---
+
 # L2 WORLD CIVILIZATION
 
 Detailed current records follow. Do not substitute the old LIVE_MODEL_001 summary.

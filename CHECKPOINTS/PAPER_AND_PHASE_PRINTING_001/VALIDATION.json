@@ -1,0 +1,737 @@
+{
+  "status": "PASS",
+  "baseline": "8bb64f1bdf7069895b43645bb26b39fce2af671e",
+  "checks": [
+    {
+      "check": "exact source bytes: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/DELIVERY/CODEX_INSTRUCTIONS.md",
+      "pass": true
+    },
+    {
+      "check": "exact source bytes: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/DELIVERY/INTEGRATION_MATRIX.md",
+      "pass": true
+    },
+    {
+      "check": "exact source bytes: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/DELIVERY/MANIFEST.json",
+      "pass": true
+    },
+    {
+      "check": "exact source bytes: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md",
+      "pass": true
+    },
+    {
+      "check": "exact source bytes: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/VISUAL_EVIDENCE/ORTHOGONAL_RUNE_REFERENCE.jpg",
+      "pass": true
+    },
+    {
+      "check": "exact source bytes: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "exact source bytes: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "exact source bytes: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/DELIVERY/README.md",
+      "pass": true
+    },
+    {
+      "check": "exact source bytes: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/DELIVERY/VALIDATION.md",
+      "pass": true
+    },
+    {
+      "check": "publisher manifest: PAYLOAD/PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md",
+      "pass": true
+    },
+    {
+      "check": "publisher manifest: PAYLOAD/PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/VISUAL_EVIDENCE/ORTHOGONAL_RUNE_REFERENCE.jpg",
+      "pass": true
+    },
+    {
+      "check": "publisher manifest: PAYLOAD/WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "publisher manifest: PAYLOAD/WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/DELIVERY/CODEX_INSTRUCTIONS.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/DELIVERY/INTEGRATION_MATRIX.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/DELIVERY/MANIFEST.json",
+      "pass": true
+    },
+    {
+      "check": "file exists: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/VISUAL_EVIDENCE/ORTHOGONAL_RUNE_REFERENCE.jpg",
+      "pass": true
+    },
+    {
+      "check": "file exists: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md -> ../../../PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../../../PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md -> PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md -> ../AGRICULTURE/FOOD_PRODUCTION.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../AGRICULTURE/FOOD_PRODUCTION.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md -> ../PROFESSIONS/ARCHITECTS_AND_VELIS.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../PROFESSIONS/ARCHITECTS_AND_VELIS.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md -> SIGIL_ENGINEERING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: SIGIL_ENGINEERING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md -> ../CIVILIZATION/TECHNOLOGICAL_ERA.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../CIVILIZATION/TECHNOLOGICAL_ERA.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md -> ../GEOGRAPHY/CITY_DESIGN_KEY.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../GEOGRAPHY/CITY_DESIGN_KEY.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md -> PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md -> ../../../PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../../../PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md -> ../../../PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/VISUAL_EVIDENCE/ORTHOGONAL_RUNE_REFERENCE.jpg",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../../../PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/VISUAL_EVIDENCE/ORTHOGONAL_RUNE_REFERENCE.jpg",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md -> PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md -> SIGIL_ENGINEERING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: SIGIL_ENGINEERING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md -> ../CIVILIZATION/TECHNOLOGICAL_ERA.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../CIVILIZATION/TECHNOLOGICAL_ERA.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md -> MAEGE_GLASS_AND_CONSTRUCTS.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: MAEGE_GLASS_AND_CONSTRUCTS.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md -> ../GEOGRAPHY/CITY_DESIGN_KEY.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../GEOGRAPHY/CITY_DESIGN_KEY.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md -> ../ECONOMY/MATHEMATICS_AND_INTELLECTUAL_PROPERTY.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../ECONOMY/MATHEMATICS_AND_INTELLECTUAL_PROPERTY.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/DELIVERY/README.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/DELIVERY/VALIDATION.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/SOURCE_MAP.json",
+      "pass": true
+    },
+    {
+      "check": "file exists: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/REFERENCE_INVENTORY.json",
+      "pass": true
+    },
+    {
+      "check": "file exists: WORLD_CLOCK/L2_WORLD_CIVILIZATION/README.md",
+      "pass": true
+    },
+    {
+      "check": "prior content preserved: WORLD_CLOCK/L2_WORLD_CIVILIZATION/README.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/README.md -> TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/README.md -> TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/README.md -> ../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "pass": true
+    },
+    {
+      "check": "prior content preserved: WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/CURRENT_MODEL_INDEX.md -> L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/CURRENT_MODEL_INDEX.md -> L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/CURRENT_MODEL_INDEX.md -> ../PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/CURRENT_MODEL_INDEX.md -> ../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: AGENTS.md",
+      "pass": true
+    },
+    {
+      "check": "prior content preserved: AGENTS.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: AGENTS.md -> WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: AGENTS.md -> WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: AGENTS.md -> PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: AGENTS.md -> CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: README.md",
+      "pass": true
+    },
+    {
+      "check": "prior content preserved: README.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: README.md -> WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: README.md -> WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: README.md -> PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: README.md -> CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: WORLD_CLOCK/L2_WORLD_CIVILIZATION/AGRICULTURE/FOOD_PRODUCTION.md",
+      "pass": true
+    },
+    {
+      "check": "prior content preserved: WORLD_CLOCK/L2_WORLD_CIVILIZATION/AGRICULTURE/FOOD_PRODUCTION.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/AGRICULTURE/FOOD_PRODUCTION.md -> ../TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/AGRICULTURE/FOOD_PRODUCTION.md -> ../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: WORLD_CLOCK/L2_WORLD_CIVILIZATION/PROFESSIONS/ARCHITECTS_AND_VELIS.md",
+      "pass": true
+    },
+    {
+      "check": "prior content preserved: WORLD_CLOCK/L2_WORLD_CIVILIZATION/PROFESSIONS/ARCHITECTS_AND_VELIS.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/PROFESSIONS/ARCHITECTS_AND_VELIS.md -> ../TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/PROFESSIONS/ARCHITECTS_AND_VELIS.md -> ../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/SIGIL_ENGINEERING.md",
+      "pass": true
+    },
+    {
+      "check": "prior content preserved: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/SIGIL_ENGINEERING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/SIGIL_ENGINEERING.md -> PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/SIGIL_ENGINEERING.md -> PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/SIGIL_ENGINEERING.md -> ../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: WORLD_CLOCK/L2_WORLD_CIVILIZATION/CIVILIZATION/TECHNOLOGICAL_ERA.md",
+      "pass": true
+    },
+    {
+      "check": "prior content preserved: WORLD_CLOCK/L2_WORLD_CIVILIZATION/CIVILIZATION/TECHNOLOGICAL_ERA.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/CIVILIZATION/TECHNOLOGICAL_ERA.md -> ../TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/CIVILIZATION/TECHNOLOGICAL_ERA.md -> ../TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/CIVILIZATION/TECHNOLOGICAL_ERA.md -> ../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/CITY_DESIGN_KEY.md",
+      "pass": true
+    },
+    {
+      "check": "prior content preserved: WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/CITY_DESIGN_KEY.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/CITY_DESIGN_KEY.md -> ../TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/CITY_DESIGN_KEY.md -> ../TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/MAEGE_GLASS_AND_CONSTRUCTS.md",
+      "pass": true
+    },
+    {
+      "check": "prior content preserved: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/MAEGE_GLASS_AND_CONSTRUCTS.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/MAEGE_GLASS_AND_CONSTRUCTS.md -> PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/MAEGE_GLASS_AND_CONSTRUCTS.md -> PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/MAEGE_GLASS_AND_CONSTRUCTS.md -> ../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/OPEN_ITEMS.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/OPEN_ITEMS.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/MAEGE_GLASS_AND_CONSTRUCTS.md -> ../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE.md",
+      "pass": true
+    },
+    {
+      "check": "prior content preserved: WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE.md -> ../TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE.md -> ../TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../TECHNOLOGY/PHASE_PRINTING.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE.md -> ../TECHNOLOGY/MAEGE_GLASS_AND_CONSTRUCTS.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../TECHNOLOGY/MAEGE_GLASS_AND_CONSTRUCTS.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE.md -> ../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: .gitattributes",
+      "pass": true
+    },
+    {
+      "check": "prior content preserved: .gitattributes",
+      "pass": true
+    },
+    {
+      "check": "file exists: PROVENANCE/SOURCE_REGISTRY.json",
+      "pass": true
+    },
+    {
+      "check": "registry additive only",
+      "pass": true
+    },
+    {
+      "check": "file exists: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/OPEN_ITEMS.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/REVERSE_DIFF.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/COVERAGE.md",
+      "pass": true
+    },
+    {
+      "check": "file exists: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md -> REVERSE_DIFF.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: REVERSE_DIFF.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md -> COVERAGE.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: COVERAGE.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md -> OPEN_ITEMS.md",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: OPEN_ITEMS.md",
+      "pass": true
+    },
+    {
+      "check": "relative link: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md -> VALIDATION.json",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: VALIDATION.json",
+      "pass": true
+    },
+    {
+      "check": "relative link: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md -> STRUCTURAL_VALIDATION.json",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: STRUCTURAL_VALIDATION.json",
+      "pass": true
+    },
+    {
+      "check": "relative link: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md -> EXPECTED_CHANGES.json",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: EXPECTED_CHANGES.json",
+      "pass": true
+    },
+    {
+      "check": "relative link: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md -> REFERENCE_INVENTORY.json",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: REFERENCE_INVENTORY.json",
+      "pass": true
+    },
+    {
+      "check": "relative link: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md -> ../../PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/SOURCE_MAP.json",
+      "pass": true
+    },
+    {
+      "check": "case-sensitive link: ../../PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/SOURCE_MAP.json",
+      "pass": true
+    },
+    {
+      "check": "file exists: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/EXPECTED_CHANGES.json",
+      "pass": true
+    },
+    {
+      "check": "file exists: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/VALIDATION.json",
+      "pass": true
+    },
+    {
+      "check": "file exists: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/STRUCTURAL_VALIDATION.json",
+      "pass": true
+    },
+    {
+      "check": "file exists: CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/validate.py",
+      "pass": true
+    },
+    {
+      "check": "tracked changes within approved inventory",
+      "pass": true
+    },
+    {
+      "check": "no deletions",
+      "pass": true
+    },
+    {
+      "check": "no narrative/continuity changes",
+      "pass": true
+    },
+    {
+      "check": "no inbox or artwork staged",
+      "pass": true
+    },
+    {
+      "check": "repository structural validation",
+      "pass": true
+    },
+    {
+      "check": "whitespace check",
+      "pass": true
+    }
+  ],
+  "passed": 182,
+  "failed": [],
+  "limits": "Source integrity, scope and structural checks; not an engineering proof. Maege Paper retirement and stylus changes remain pending."
+}

@@ -1,3 +1,11 @@
+# Ordinary paper and stationery scope · 2026-11-29
+
+[Ordinary cellulose paper](PAPER_MANUFACTURING.md) and [Inkless Phase Printing](PHASE_PRINTING.md) do **not** depend on Maege Paper. Its global retirement is proposed, **pending explicit author confirmation**. The separate fate of Maege Glass styluses remains OPEN. Preserve the exact Day217 purchase and Day224 use below, including six Red-through-Violet ink selections, no black selector and no abacus; no chronology or retroactive replacement is authorized. Unrelated maege glass, banking, Cards and constructs remain unchanged. [Unresolved occurrence inventory](../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/OPEN_ITEMS.md).
+
+[Integration audit and scope](../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md)
+
+---
+
 # Maege stationery · scoped Day 217 purchase and Day 224 use
 
 Author-selected MK163 equipment detail: Kaira and illi's existing Blackstone bookstore purchase includes textbooks, **Maege Paper spiral notebooks and loose leaf**, and **Maege Glass styluses**. Kaira takes her Maege notebook and stylus on Day 224. The stylus ink selections are exactly **Red, Orange, Yellow, Green, Blue, Violet**; **no black ink selector** is supplied and **no abacus** is purchased.

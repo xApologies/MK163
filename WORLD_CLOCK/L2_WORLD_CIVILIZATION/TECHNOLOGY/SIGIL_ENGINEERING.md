@@ -1,3 +1,11 @@
+# Two selected manufacturing applications · 2026-11-29
+
+[Paper manufacturing](PAPER_MANUFACTURING.md) uses bounded growth, opposing planar compression with physical drainage, and a separate thermal drying table. [Phase Printing](PHASE_PRINTING.md) uses one shared upward base field and reusable blocks whose physical orthogonal ru’ne constrain local output geometry. Blocks are not separately powered; their inscription is not necessarily the resulting glyph. A manual lever restrains the paper before activation. No intelligent sorting, manuscript reading or automatic typesetting is selected for these processes; this is not a general automation ban. Existing natural/engineered taxonomy and unrelated arrays remain unchanged.
+
+[Integration audit and scope](../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md)
+
+---
+
 # Cabal extraction sigil · Book White Yellow discovery
 
 An author-selected **large constructed sigil** forcibly extracts Genesis energy from a living person placed inside it, **killing the person**, and stores that extracted energy in Genesis crystals, producing **overcharged Genesis crystals**. Cabal slavery and captive sacrifice are linked to this technology. This is a fictional worldbuilding selection, not a supplied design or procedure: glyph geometry, activation, extraction rate, energy capacity, physics and implementation remain OPEN. Golems are only a possible application, not a selected use.

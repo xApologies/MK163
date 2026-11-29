@@ -1,3 +1,11 @@
+# Industrial fiber reed cross-reference · 2026-11-29
+
+[The paper owner](../TECHNOLOGY/PAPER_MANUFACTURING.md) records the native immature leafless cellulose reed. Alchemist-enriched soil and an Architect-configured growth-field anchor support manual cultivation and harvest. This is an industrial fiber application of the established nutrient/growth mechanism; it does not replace food crops, alter the seventeen-slice/thirteen-crop design, land allocations or existing yield qualifications. No new crop yield or weekly harvest law is fixed.
+
+[Integration audit and scope](../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/INTEGRATION_REPORT.md)
+
+---
+
 > **Delta 005 current authority — integrated 2026-10-19:** Adds the unnamed agricultural king and local food distribution; already present velis/soil, crop categories and vegetarian economics are not replaced. This section governs the identified changes. The complete prior record is retained after it as provenance; only explicitly superseded statements cease to govern.
 
 ## Delta 005 current integration

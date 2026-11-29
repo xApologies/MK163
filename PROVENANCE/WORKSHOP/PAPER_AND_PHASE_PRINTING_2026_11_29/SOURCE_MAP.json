@@ -1,0 +1,72 @@
+{
+  "archive": "MK163_Paper_and_Phase_Printing_001.zip",
+  "archive_sha256": "ebe3e85e04a9cdc30a7e1f9f00b82b333548a14cc71bc5349d7992afd5dba170",
+  "baseline": "8bb64f1bdf7069895b43645bb26b39fce2af671e",
+  "zip_crc": "PASS",
+  "path_safety": "PASS",
+  "files": [
+    {
+      "member": "CODEX_INSTRUCTIONS.md",
+      "target": "PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/DELIVERY/CODEX_INSTRUCTIONS.md",
+      "bytes": 3112,
+      "sha256": "71a3b75d07e70ffe047f7d8cffbaa1ac4531bba70fcc7fb3e03adc0c7f97a7f2",
+      "publisher_hash_verified": false
+    },
+    {
+      "member": "INTEGRATION_MATRIX.md",
+      "target": "PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/DELIVERY/INTEGRATION_MATRIX.md",
+      "bytes": 3868,
+      "sha256": "051d388d245ada30650c33174f0a3e353e896e3ea4655446538858523a9e1b6d",
+      "publisher_hash_verified": false
+    },
+    {
+      "member": "MANIFEST.json",
+      "target": "PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/DELIVERY/MANIFEST.json",
+      "bytes": 984,
+      "sha256": "4843af9d50aed77f02d44888792ca6281d5f08174f8187f1751c03cfd9a2b0fe",
+      "publisher_hash_verified": false
+    },
+    {
+      "member": "PAYLOAD/PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md",
+      "target": "PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md",
+      "bytes": 5106,
+      "sha256": "dd60ef62f72d4c2420a8fb25632cd484d07dd1c39218ce4c10565c054a129f3d",
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "PAYLOAD/PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/VISUAL_EVIDENCE/ORTHOGONAL_RUNE_REFERENCE.jpg",
+      "target": "PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/VISUAL_EVIDENCE/ORTHOGONAL_RUNE_REFERENCE.jpg",
+      "bytes": 67292,
+      "sha256": "f1b3cf35d4805c4a5ee6dbd826d09386d4d51edbf5d5d582d332bb63891317b5",
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "PAYLOAD/WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "target": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md",
+      "bytes": 8104,
+      "sha256": "9921f187b00d8896dbd7f0ebd681e9a012288d04b863edd6ac8742d9e7eb8062",
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "PAYLOAD/WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md",
+      "target": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md",
+      "bytes": 7971,
+      "sha256": "53643d3322e0930e499f72f883c92ae97f2ab71c7da8c8a54d0f1cd34a9b7c95",
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "README.md",
+      "target": "PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/DELIVERY/README.md",
+      "bytes": 1879,
+      "sha256": "8ac5c4d774b352270d820a98c9046f4373f4361e328539a14f3f686d70bca2a9",
+      "publisher_hash_verified": false
+    },
+    {
+      "member": "VALIDATION.md",
+      "target": "PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/DELIVERY/VALIDATION.md",
+      "bytes": 3351,
+      "sha256": "b8025a82fe6a8e3df027b681fa562b168d5e9dad8df142ac964a79509bbadb08",
+      "publisher_hash_verified": false
+    }
+  ]
+}
