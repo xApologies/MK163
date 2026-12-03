@@ -1,3 +1,17 @@
+# Current Book Orange Yellow closure through Day 1800 · checkpoint 013
+
+Book Orange Yellow spans **Day 1775–1800**. Late on **1798**, the party exits P15 with the Black Vaelith still unbonded and travels overnight by CSR to City 40. On **1799**, they arrive very early, continue by King’s Highway to City 21, return to the palace, sleep during the morning, wake midday and rest. On **1800**, Kaira, illi and the group accompany the Black Vaelith to a Binding-capable facility; the formal second Black Binding closes Yellow. **1801** anchors Green’s opening without selecting a scene. The 23 elapsed White Realm days from entry to exit are not Orange Realm local duration. Internal Y-TAC events remain undated and unallocated.
+
+Formal second Black Binding is now selected for Day 1800 after return to the White Realm. This supersedes the earlier in-Orange-Realm bond placement. The living city, distributed Genesis-energy nexus, recursive ELDRIS-origin corruption, independent consent and objective of helping heal the city remain selected. The earlier bond-before-amplified-restoration sequence is an explicitly OPEN dependency: restoration chronology and mechanism require author reconciliation. Do not assert pre-Binding reciprocal amplification, invent a substitute, or claim that this checkpoint resolves the city restoration. Functional collapse by Yellow end remains selected, exact event OPEN. All Green–White objectives, prior days, Book Red geography, Nyx as male Vaeryn, paper/Phase Printing decisions and Genesis System allocations remain unchanged.
+
+[Full expedition and Binding owner](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md) · [Integration and scoped supersessions](../CHECKPOINTS/ORANGE_LIVE_013/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record · historical only in the explicitly superseded scope
+
+Checkpoint 013 governs Yellow closure, return chronology and formal Binding placement. Earlier frontier, return-OPEN and in-realm bond-before-restoration wording below is historical where it conflicts. All unrelated details, objectives, consent, mechanisms and provenance remain; the city-restoration dependency is explicitly OPEN.
+
 # Current Orange 012 and Book Red geography · checkpoint 012
 
 Checkpoint 012 integrates Book Orange through **Day 1775**, all G-000–G-005 events and full ecology/visual records, with home instruction from1718, two delves and same-day portal entry1775. Book Red geography is City43→City52/B3→City46/V2→City40; the Day202–209 contradiction is now **RESOLVED** by the author’s corrected City52→46 route. Three chainmail sites Cities52/40/21 employ4+8+8=20. Earlier palace-first training, 010 geography, six-smith/four-site business counts and frontier1717 statements are superseded only in those scopes. Nyx remains male **Vaeryn** by direct author decision. No other book arcs, Genesis System allocations or upstream repository are changed.

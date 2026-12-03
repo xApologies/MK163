@@ -1,6 +1,6 @@
-# Book Orange continuity · checkpoint 012
+# Book Orange continuity · checkpoint 013 — through Day 1800
 
-Day 1637 is the shared handoff anchor, not a second Book Red ending. [Checkpoint 012 geography](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) supersedes the source’s City46-first-city footnote. All 139 supplied daily rows follow unchanged; the 011 extension governs older frontier labels.
+Day 1637 is the shared handoff anchor, not a second Book Red ending. [Checkpoint 012 geography](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) supersedes the source’s City46-first-city footnote. All 139 original daily rows through 1775 remain unchanged; 25 Checkpoint 013 rows extend the ledger through 1800. This is 164 unique rows including the shared 1637 handoff, or 163 Book Orange story days. The original checkpoint 011 heading below identifies the inherited source; it is not the current frontier. Yellow spans 1775–1800, closes at the formal second Black Binding, and Green opens 1801 without a selected scene. Restoration/bond dependency remains OPEN; see [the full event owner](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md).
 
 # MK163 Book Orange — complete current chronological ledger (checkpoint 011)
 
@@ -150,6 +150,31 @@ Day 1637 is the shared handoff anchor, not a second Book Red ending. [Checkpoint
 | 1773 | Aelora 13 | Aiden — Day 2 | Kaira emerges from D24, returns to her City 21 residence, finds illi’s note requesting a palace meeting. |
 | 1774 | Aelora 14 | Aiveth — Day 3 | Kaira visits the royal palace and encounters the Orange Realm Vaelith diplomatic entourage. |
 | 1775 | Aelora 15 | Ailor — Day 4 | Orange Arc closes: illi joins Kaira and Vaelith delegation; King arranges small caravan. In one day, travel City 21 → City 40 by King’s Highway, then City 40 → P15 via spatial corridors; party enters Orange Realm portal P15 on Day 1775. Caravan remains on kingdom side. Yellow Arc begins with portal transit. |
+| 1776 | Aelora 16 | Aithen — Day 5 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1777 | Aelora 17 | Aiven — Day 6 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1778 | Aelora 18 | Ailar — Day 1 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1779 | Aelora 19 | Aiden — Day 2 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1780 | Aelora 20 | Aiveth — Day 3 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1781 | Aelora 21 | Ailor — Day 4 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1782 | Aelora 22 | Aithen — Day 5 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1783 | Aelora 23 | Aiven — Day 6 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1784 | Aelora 24 | Ailar — Day 1 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1785 | Aelora 25 | Aiden — Day 2 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1786 | Aelora 26 | Aiveth — Day 3 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1787 | Aelora 27 | Ailor — Day 4 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1788 | Aelora 28 | Aithen — Day 5 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1789 | Aelora 29 | Aiven — Day 6 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1790 | Aelora 30 | Ailar — Day 1 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1791 | Aelora 31 | Aiden — Day 2 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1792 | Aevrin 1 | Aiveth — Day 3 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1793 | Aevrin 2 | Ailor — Day 4 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1794 | Aevrin 3 | Aithen — Day 5 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1795 | Aevrin 4 | Aiven — Day 6 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1796 | Aevrin 5 | Ailar — Day 1 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1797 | Aevrin 6 | Aiden — Day 2 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
+| 1798 | Aevrin 7 | Aiveth — Day 3 | Late-day exit P15 with Black Vaelith (formal Binding not yet performed); depart via CSR toward City 40; travel overnight. |
+| 1799 | Aevrin 8 | Ailor — Day 4 | Calendar changes en route; arrive City 40 very early; continue via King’s Highway to City 21; return to palace, sleep during morning, awaken midday; remainder rest. |
+| 1800 | Aevrin 9 | Aithen — Day 5 | Kaira, illi and group with Black Vaelith visit Binding-capable facility; formal second Black Binding; Yellow closes. |
 
 ## Green Realm scene sequence (dates within 1663–1674 not allocated individually)
 
@@ -173,5 +198,5 @@ Day 1637 is the shared handoff anchor, not a second Book Red ending. [Checkpoint
 
 - Individual dates for G-001–G-004 within the Green Realm interval.
 - Exact return arrival of furnishings and other unspecified downtime activities.
-- Orange Arc events are selected through Day 1775; later unselected events remain OPEN.
+- Orange Arc closes on Day 1775. Yellow chronology is selected through Day 1800; internal Y-TAC events, restoration dependency and later unselected scenes remain OPEN. Green opens Day 1801 without an assigned event.
 - Exact chapter prose and dialogue.

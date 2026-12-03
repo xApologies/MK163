@@ -1,3 +1,17 @@
+# Current Book Orange Yellow closure through Day 1800 · checkpoint 013
+
+Book Orange Yellow spans **Day 1775–1800**. Late on **1798**, the party exits P15 with the Black Vaelith still unbonded and travels overnight by CSR to City 40. On **1799**, they arrive very early, continue by King’s Highway to City 21, return to the palace, sleep during the morning, wake midday and rest. On **1800**, Kaira, illi and the group accompany the Black Vaelith to a Binding-capable facility; the formal second Black Binding closes Yellow. **1801** anchors Green’s opening without selecting a scene. The 23 elapsed White Realm days from entry to exit are not Orange Realm local duration. Internal Y-TAC events remain undated and unallocated.
+
+Formal second Black Binding is now selected for Day 1800 after return to the White Realm. This supersedes the earlier in-Orange-Realm bond placement. The living city, distributed Genesis-energy nexus, recursive ELDRIS-origin corruption, independent consent and objective of helping heal the city remain selected. The earlier bond-before-amplified-restoration sequence is an explicitly OPEN dependency: restoration chronology and mechanism require author reconciliation. Do not assert pre-Binding reciprocal amplification, invent a substitute, or claim that this checkpoint resolves the city restoration. Functional collapse by Yellow end remains selected, exact event OPEN. All Green–White objectives, prior days, Book Red geography, Nyx as male Vaeryn, paper/Phase Printing decisions and Genesis System allocations remain unchanged.
+
+[Full expedition and Binding owner](WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md) · [Integration and scoped supersessions](CHECKPOINTS/ORANGE_LIVE_013/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record · historical only in the explicitly superseded scope
+
+Checkpoint 013 governs Yellow closure, return chronology and formal Binding placement. Earlier frontier, return-OPEN and in-realm bond-before-restoration wording below is historical where it conflicts. All unrelated details, objectives, consent, mechanisms and provenance remain; the city-restoration dependency is explicitly OPEN.
+
 # Current paper and Phase Printing · 2026-11-29
 
 [Ordinary reed-derived paper](WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md) and [Phase Printing](WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md) now record the complete selected manufacturing systems. Manual harvesting, stripping, hand carding and typesetting coordinate bounded growth, planar compression, thermal drying and shared-base thermal inscription. The ~two-second pulse is not total cycle time; no pages/hour is selected. Five building specializations supplement the unchanged29-function city key. Maege Paper retirement and the separate stylus decision remain **OPEN**; existing Day217/224 and other story records stay unchanged. [Exact author excerpts and visual boundary](PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md).

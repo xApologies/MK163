@@ -1,0 +1,369 @@
+diff --git a/.gitattributes b/.gitattributes
+index dde02d1..0abbc7d 100644
+--- a/.gitattributes
++++ b/.gitattributes
+@@ -201,3 +201,17 @@ CHECKPOINTS/BLACKSTONE_CURRICULUM_V5_1/TEACHING_PATCH.diff -text -whitespace
+ /PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/VISUAL_EVIDENCE/** -text
+ /PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/*.json text eol=lf
+ /CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/*.json text eol=lf
++
++# Checkpoint 013 original delivery bytes
++/CHECKPOINTS/ORANGE_LIVE_013/CALENDAR_FULL_THROUGH_1800.csv -text -whitespace
++/CHECKPOINTS/ORANGE_LIVE_013/BOOK_ORANGE_CALENDAR_AND_DELTA.csv -text -whitespace
++/CHECKPOINTS/ORANGE_LIVE_013/DAILY_LEDGER_APPEND.md -text -whitespace
++/CHECKPOINTS/ORANGE_LIVE_013/CALENDAR_RULES.md -text -whitespace
++/CHECKPOINTS/ORANGE_LIVE_013/AUTHOR_DECISIONS.md -text -whitespace
++/CHECKPOINTS/ORANGE_LIVE_013/ARC_STATUS.md -text -whitespace
++/PROVENANCE/WORKSHOP/ORANGE_LIVE_013/DELIVERY/execution.md -text -whitespace
++/CHECKPOINTS/ORANGE_LIVE_013/SOURCE_BASELINE.json -text -whitespace
++/PROVENANCE/WORKSHOP/ORANGE_LIVE_013/DELIVERY/README.md -text -whitespace
++/PROVENANCE/WORKSHOP/ORANGE_LIVE_013/DELIVERY/MANIFEST.json -text -whitespace
++/CHECKPOINTS/ORANGE_LIVE_013/CANON_PATCH.diff -text -whitespace
++/PROVENANCE/WORKSHOP/ORANGE_LIVE_013/SOURCE_MAP.json text eol=lf
+diff --git a/AGENTS.md b/AGENTS.md
+index 881482a..d6f0171 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -1,3 +1,17 @@
++# Current Book Orange Yellow closure through Day 1800 · checkpoint 013
++
++Book Orange Yellow spans **Day 1775–1800**. Late on **1798**, the party exits P15 with the Black Vaelith still unbonded and travels overnight by CSR to City 40. On **1799**, they arrive very early, continue by King’s Highway to City 21, return to the palace, sleep during the morning, wake midday and rest. On **1800**, Kaira, illi and the group accompany the Black Vaelith to a Binding-capable facility; the formal second Black Binding closes Yellow. **1801** anchors Green’s opening without selecting a scene. The 23 elapsed White Realm days from entry to exit are not Orange Realm local duration. Internal Y-TAC events remain undated and unallocated.
++
++Formal second Black Binding is now selected for Day 1800 after return to the White Realm. This supersedes the earlier in-Orange-Realm bond placement. The living city, distributed Genesis-energy nexus, recursive ELDRIS-origin corruption, independent consent and objective of helping heal the city remain selected. The earlier bond-before-amplified-restoration sequence is an explicitly OPEN dependency: restoration chronology and mechanism require author reconciliation. Do not assert pre-Binding reciprocal amplification, invent a substitute, or claim that this checkpoint resolves the city restoration. Functional collapse by Yellow end remains selected, exact event OPEN. All Green–White objectives, prior days, Book Red geography, Nyx as male Vaeryn, paper/Phase Printing decisions and Genesis System allocations remain unchanged.
++
++[Full expedition and Binding owner](WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md) · [Integration and scoped supersessions](CHECKPOINTS/ORANGE_LIVE_013/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record · historical only in the explicitly superseded scope
++
++Checkpoint 013 governs Yellow closure, return chronology and formal Binding placement. Earlier frontier, return-OPEN and in-realm bond-before-restoration wording below is historical where it conflicts. All unrelated details, objectives, consent, mechanisms and provenance remain; the city-restoration dependency is explicitly OPEN.
++
+ # Current paper and Phase Printing · 2026-11-29
+ 
+ [Ordinary reed-derived paper](WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md) and [Phase Printing](WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md) now record the complete selected manufacturing systems. Manual harvesting, stripping, hand carding and typesetting coordinate bounded growth, planar compression, thermal drying and shared-base thermal inscription. The ~two-second pulse is not total cycle time; no pages/hour is selected. Five building specializations supplement the unchanged29-function city key. Maege Paper retirement and the separate stylus decision remain **OPEN**; existing Day217/224 and other story records stay unchanged. [Exact author excerpts and visual boundary](PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md).
+diff --git a/BOOKS/ORANGE/ARCS/ARC_003/ARC.md b/BOOKS/ORANGE/ARCS/ARC_003/ARC.md
+index 1246a67..eba66a5 100644
+--- a/BOOKS/ORANGE/ARCS/ARC_003/ARC.md
++++ b/BOOKS/ORANGE/ARCS/ARC_003/ARC.md
+@@ -6,7 +6,7 @@ Stable ID: MK163-ORANGE-ARC-003. Book: Orange. Working title: Yellow.
+ 
+ ## Narrative objective
+ 
+-Establish the second Black bond and city restoration in the Orange Realm, with ongoing instruction under illi and functional White Genesis Collapse control by the return journey/end of the arc.
++Complete the Orange Realm expedition and establish the formal second Black Binding on Day 1800 after return to the White Realm. Preserve the city-restoration objective with its dependency OPEN, continuing instruction under illi and functional White Genesis Collapse control by return/Yellow end.
+ 
+ ## Entry state
+ 
+@@ -14,21 +14,21 @@ Day1775 Orange Realm portal entry opens Yellow after the joint caravan journey;
+ 
+ ## Principal conflict
+ 
+-The Black Vaelith conditions consent on helping heal the living city’s corrupted energetic nexus. Bonding precedes their amplified restoration; precise biology, healing mechanism and journey details remain OPEN.
++The Black Vaelith conditions consent on helping heal the living city’s corrupted energetic nexus. The earlier in-realm bond-before-amplified-restoration sequence is superseded by formal Binding on Day 1800 after return. Restoration chronology and mechanism remain explicitly OPEN; no pre-Binding reciprocal amplification or substitute is selected.
+ 
+ ## Major events
+ 
+ [Complete dated ledger](../../../../CONTINUITY/BOOK_ORANGE_RUNNING_DAY_LEDGER.md) · [G-000–G-005](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_REALM_HOMECOMING.md) · [Full D24 and departure selection](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_D24_AND_PORTAL.md) govern dated realization.
+ 
+ <!-- MK163_CHROMATIC_REALM_DELTA_2026_11_23 -->
+-**Author-selected chromatic realm event · 2026-11-23:** Orange Realm: Kaira and the Black Vaelith bond under the condition that they heal the living Vaelith city. Its "heart" is a Genesis-energy nexus in an interconnected living biological network, not an anatomical organ. Their amplified topological restoration removes ELDRIS-origin recursive corruption and saves the city.
++**Retained city objective; chronology dependency OPEN · checkpoint 013:** The Black Vaelith independently conditions consent on helping heal the living city. Its "heart" is a Genesis-energy nexus in an interconnected living biological network, not an anatomical organ. ELDRIS-origin recursive corruption and the restoration objective remain selected. The earlier amplified-restoration-after-in-realm-bond sequence requires author reconciliation with the Day 1800 formal Binding; no completed restoration mechanism or replacement sequence is inferred.
+ 
+ 
+ [Complete author-selected Yellow Arc record](../../BOOK_MACRO_OUTLINE.md#yellow-arc) owns all supplied details, qualifications and exclusions. This contract is navigation in addition to that full record; no omitted scene is implied.
+ 
+ ## Exit state
+ 
+-Independent Vaelith bond then amplified local city restoration; functional collapse on return/by Yellow end. Return from P15 uses CSR to City40; further leg and return date OPEN.
++Book Orange Yellow spans **Day 1775–1800**. Late on **1798**, the party exits P15 with the Black Vaelith still unbonded and travels overnight by CSR to City 40. On **1799**, they arrive very early, continue by King’s Highway to City 21, return to the palace, sleep during the morning, wake midday and rest. On **1800**, Kaira, illi and the group accompany the Black Vaelith to a Binding-capable facility; the formal second Black Binding closes Yellow. **1801** anchors Green’s opening without selecting a scene. The 23 elapsed White Realm days from entry to exit are not Orange Realm local duration. Internal Y-TAC events remain undated and unallocated. Functional collapse on return/by Yellow end remains, exact achievement event OPEN. Facility, procedure, exact hours and final-leg vehicle remain OPEN; Black Sprite bond intact.
+ 
+ ## Dependencies
+ 
+@@ -36,4 +36,4 @@ Independent Vaelith bond then amplified local city restoration; functional colla
+ 
+ ## Status
+ 
+-Outlined at macro level. Selected dates through Day 1775 govern; chapters, dialogue, later unassigned dates and unselected scene realization remain OPEN.
++Outlined through Yellow closure on Day 1800. Internal Y-TAC event IDs use proposed four-digit numbering without date/event allocation. Chapters, dialogue, realm-local duration and restoration/bond dependency remain OPEN. [Full chronology and source decisions](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md) · [013 audit](../../../../CHECKPOINTS/ORANGE_LIVE_013/INTEGRATION_REPORT.md).
+diff --git a/BOOKS/ORANGE/ARCS/ARC_004/ARC.md b/BOOKS/ORANGE/ARCS/ARC_004/ARC.md
+index 8f90a0a..ceb3e69 100644
+--- a/BOOKS/ORANGE/ARCS/ARC_004/ARC.md
++++ b/BOOKS/ORANGE/ARCS/ARC_004/ARC.md
+@@ -10,7 +10,7 @@ Accompany illi’s Crown investigation in the Green Domain.
+ 
+ ## Entry state
+ 
+-The example noble’s daughter has already returned after a paid ransom. Unspecified dates, locations and incidental circumstances remain OPEN.
++Day 1801 (Aevrin 10, Aiven/6) anchors Green after Yellow closes on Day 1800. No opening scene or investigation action is assigned to this day. The example noble’s daughter has already returned after a paid ransom. Unspecified dates, locations and incidental circumstances remain OPEN.
+ 
+ ## Principal conflict
+ 
+@@ -30,4 +30,4 @@ Investigation continues; particular findings remain OPEN.
+ 
+ ## Status
+ 
+-Outlined at macro level. Chapters, dialogue, calendar dates and unselected scene realization remain OPEN.
++Outlined at macro level. Only the Day 1801 opening anchor is selected; later dates, chapters, dialogue and scene realization remain OPEN. [Yellow closure owner](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md).
+diff --git a/BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md b/BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md
+index ecdccf0..bbd8227 100644
+--- a/BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md
++++ b/BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md
+@@ -1,3 +1,19 @@
++# Book Orange Yellow closure and Green opening · checkpoint 013
++
++Book Orange Yellow spans **Day 1775–1800**. Late on **1798**, the party exits P15 with the Black Vaelith still unbonded and travels overnight by CSR to City 40. On **1799**, they arrive very early, continue by King’s Highway to City 21, return to the palace, sleep during the morning, wake midday and rest. On **1800**, Kaira, illi and the group accompany the Black Vaelith to a Binding-capable facility; the formal second Black Binding closes Yellow. **1801** anchors Green’s opening without selecting a scene. The 23 elapsed White Realm days from entry to exit are not Orange Realm local duration. Internal Y-TAC events remain undated and unallocated.
++
++Formal second Black Binding is now selected for Day 1800 after return to the White Realm. This supersedes the earlier in-Orange-Realm bond placement. The living city, distributed Genesis-energy nexus, recursive ELDRIS-origin corruption, independent consent and objective of helping heal the city remain selected. The earlier bond-before-amplified-restoration sequence is an explicitly OPEN dependency: restoration chronology and mechanism require author reconciliation. Do not assert pre-Binding reciprocal amplification, invent a substitute, or claim that this checkpoint resolves the city restoration.
++
++Functional White Genesis Collapse control on return/by Yellow end is retained without a newly assigned achievement event or expert mastery. Red 1638–1712 and Orange 1713–1775 remain unchanged. Green opens 1801; Blue–White dates remain OPEN. All complete Green–White macro selections below retain their authority. The lower Yellow Arc section retains the earlier selected city biology and restoration objective; its bond-before-restoration chronology is historical, not a resolved current sequence.
++
++[Full expedition and Binding owner](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md) · [Integration and scoped supersessions](../../CHECKPOINTS/ORANGE_LIVE_013/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record · historical only in the explicitly superseded scope
++
++Checkpoint 013 governs Yellow closure, return chronology and formal Binding placement. Earlier frontier, return-OPEN and in-realm bond-before-restoration wording below is historical where it conflicts. All unrelated details, objectives, consent, mechanisms and provenance remain; the city-restoration dependency is explicitly OPEN.
++
+ # Book Orange Red and Orange arcs outlined through Day 1775 · checkpoint 012
+ 
+ Red Arc spans **1638–1712**, Orange **1713–1775**; Yellow opens with the Day 1775 portal crossing. Day **1718** begins White Genesis Collapse instruction at Kaira’s **City 21 Green District home**, not the palace. illi’s living-vaen housewarming gift and mentorship offer in exchange for a personally crafted Genesis Robe are selected; robe completion remains OPEN. Six daily visits run 1718–1723, followed by independent practice. No completed functional collapse or Black Vaelith bond is assigned through Day 1775; both remain Yellow Arc milestones. The later palace meeting on Day 1774 is the Vaelith encounter, not the initial lesson.
+diff --git a/BOOKS/ORANGE/BOOK_OVERVIEW.md b/BOOKS/ORANGE/BOOK_OVERVIEW.md
+index 85f0af3..9ef4c3b 100644
+--- a/BOOKS/ORANGE/BOOK_OVERVIEW.md
++++ b/BOOKS/ORANGE/BOOK_OVERVIEW.md
+@@ -1,3 +1,17 @@
++# Current Book Orange Yellow closure through Day 1800 · checkpoint 013
++
++Book Orange Yellow spans **Day 1775–1800**. Late on **1798**, the party exits P15 with the Black Vaelith still unbonded and travels overnight by CSR to City 40. On **1799**, they arrive very early, continue by King’s Highway to City 21, return to the palace, sleep during the morning, wake midday and rest. On **1800**, Kaira, illi and the group accompany the Black Vaelith to a Binding-capable facility; the formal second Black Binding closes Yellow. **1801** anchors Green’s opening without selecting a scene. The 23 elapsed White Realm days from entry to exit are not Orange Realm local duration. Internal Y-TAC events remain undated and unallocated.
++
++Formal second Black Binding is now selected for Day 1800 after return to the White Realm. This supersedes the earlier in-Orange-Realm bond placement. The living city, distributed Genesis-energy nexus, recursive ELDRIS-origin corruption, independent consent and objective of helping heal the city remain selected. The earlier bond-before-amplified-restoration sequence is an explicitly OPEN dependency: restoration chronology and mechanism require author reconciliation. Do not assert pre-Binding reciprocal amplification, invent a substitute, or claim that this checkpoint resolves the city restoration. Functional collapse by Yellow end remains selected, exact event OPEN. All Green–White objectives, prior days, Book Red geography, Nyx as male Vaeryn, paper/Phase Printing decisions and Genesis System allocations remain unchanged.
++
++[Full expedition and Binding owner](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md) · [Integration and scoped supersessions](../../CHECKPOINTS/ORANGE_LIVE_013/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record · historical only in the explicitly superseded scope
++
++Checkpoint 013 governs Yellow closure, return chronology and formal Binding placement. Earlier frontier, return-OPEN and in-realm bond-before-restoration wording below is historical where it conflicts. All unrelated details, objectives, consent, mechanisms and provenance remain; the city-restoration dependency is explicitly OPEN.
++
+ # Current Orange 012 and Book Red geography · checkpoint 012
+ 
+ Checkpoint 012 integrates Book Orange through **Day 1775**, all G-000–G-005 events and full ecology/visual records, with home instruction from1718, two delves and same-day portal entry1775. Book Red geography is City43→City52/B3→City46/V2→City40; the Day202–209 contradiction is now **RESOLVED** by the author’s corrected City52→46 route. Three chainmail sites Cities52/40/21 employ4+8+8=20. Earlier palace-first training, 010 geography, six-smith/four-site business counts and frontier1717 statements are superseded only in those scopes. Nyx remains male **Vaeryn** by direct author decision. No other book arcs, Genesis System allocations or upstream repository are changed.
+diff --git a/CONTINUITY/BOOK_ORANGE_RUNNING_DAY_LEDGER.md b/CONTINUITY/BOOK_ORANGE_RUNNING_DAY_LEDGER.md
+index f106543..6edde50 100644
+--- a/CONTINUITY/BOOK_ORANGE_RUNNING_DAY_LEDGER.md
++++ b/CONTINUITY/BOOK_ORANGE_RUNNING_DAY_LEDGER.md
+@@ -1,6 +1,6 @@
+-# Book Orange continuity · checkpoint 012
++# Book Orange continuity · checkpoint 013 — through Day 1800
+ 
+-Day 1637 is the shared handoff anchor, not a second Book Red ending. [Checkpoint 012 geography](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) supersedes the source’s City46-first-city footnote. All 139 supplied daily rows follow unchanged; the 011 extension governs older frontier labels.
++Day 1637 is the shared handoff anchor, not a second Book Red ending. [Checkpoint 012 geography](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) supersedes the source’s City46-first-city footnote. All 139 original daily rows through 1775 remain unchanged; 25 Checkpoint 013 rows extend the ledger through 1800. This is 164 unique rows including the shared 1637 handoff, or 163 Book Orange story days. The original checkpoint 011 heading below identifies the inherited source; it is not the current frontier. Yellow spans 1775–1800, closes at the formal second Black Binding, and Green opens 1801 without a selected scene. Restoration/bond dependency remains OPEN; see [the full event owner](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md).
+ 
+ # MK163 Book Orange — complete current chronological ledger (checkpoint 011)
+ 
+@@ -150,6 +150,31 @@ Day 1637 is the shared handoff anchor, not a second Book Red ending. [Checkpoint
+ | 1773 | Aelora 13 | Aiden — Day 2 | Kaira emerges from D24, returns to her City 21 residence, finds illi’s note requesting a palace meeting. |
+ | 1774 | Aelora 14 | Aiveth — Day 3 | Kaira visits the royal palace and encounters the Orange Realm Vaelith diplomatic entourage. |
+ | 1775 | Aelora 15 | Ailor — Day 4 | Orange Arc closes: illi joins Kaira and Vaelith delegation; King arranges small caravan. In one day, travel City 21 → City 40 by King’s Highway, then City 40 → P15 via spatial corridors; party enters Orange Realm portal P15 on Day 1775. Caravan remains on kingdom side. Yellow Arc begins with portal transit. |
++| 1776 | Aelora 16 | Aithen — Day 5 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1777 | Aelora 17 | Aiven — Day 6 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1778 | Aelora 18 | Ailar — Day 1 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1779 | Aelora 19 | Aiden — Day 2 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1780 | Aelora 20 | Aiveth — Day 3 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1781 | Aelora 21 | Ailor — Day 4 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1782 | Aelora 22 | Aithen — Day 5 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1783 | Aelora 23 | Aiven — Day 6 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1784 | Aelora 24 | Ailar — Day 1 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1785 | Aelora 25 | Aiden — Day 2 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1786 | Aelora 26 | Aiveth — Day 3 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1787 | Aelora 27 | Ailor — Day 4 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1788 | Aelora 28 | Aithen — Day 5 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1789 | Aelora 29 | Aiven — Day 6 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1790 | Aelora 30 | Ailar — Day 1 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1791 | Aelora 31 | Aiden — Day 2 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1792 | Aevrin 1 | Aiveth — Day 3 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1793 | Aevrin 2 | Ailor — Day 4 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1794 | Aevrin 3 | Aithen — Day 5 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1795 | Aevrin 4 | Aiven — Day 6 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1796 | Aevrin 5 | Ailar — Day 1 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1797 | Aevrin 6 | Aiden — Day 2 | White Realm calendar advances while group is in Orange Realm; no realm-local day or event allocation. |
++| 1798 | Aevrin 7 | Aiveth — Day 3 | Late-day exit P15 with Black Vaelith (formal Binding not yet performed); depart via CSR toward City 40; travel overnight. |
++| 1799 | Aevrin 8 | Ailor — Day 4 | Calendar changes en route; arrive City 40 very early; continue via King’s Highway to City 21; return to palace, sleep during morning, awaken midday; remainder rest. |
++| 1800 | Aevrin 9 | Aithen — Day 5 | Kaira, illi and group with Black Vaelith visit Binding-capable facility; formal second Black Binding; Yellow closes. |
+ 
+ ## Green Realm scene sequence (dates within 1663–1674 not allocated individually)
+ 
+@@ -173,5 +198,5 @@ Day 1637 is the shared handoff anchor, not a second Book Red ending. [Checkpoint
+ 
+ - Individual dates for G-001–G-004 within the Green Realm interval.
+ - Exact return arrival of furnishings and other unspecified downtime activities.
+-- Orange Arc events are selected through Day 1775; later unselected events remain OPEN.
++- Orange Arc closes on Day 1775. Yellow chronology is selected through Day 1800; internal Y-TAC events, restoration dependency and later unselected scenes remain OPEN. Green opens Day 1801 without an assigned event.
+ - Exact chapter prose and dialogue.
+diff --git a/CONTINUITY/README.md b/CONTINUITY/README.md
+index 55a0ab6..a0003f5 100644
+--- a/CONTINUITY/README.md
++++ b/CONTINUITY/README.md
+@@ -1,3 +1,5 @@
+ # Continuity
+ 
+ Series chronology, persistent world and character states, and dependency tracking.
++
++[Book Orange running ledger through Day 1800](BOOK_ORANGE_RUNNING_DAY_LEDGER.md) · [Checkpoint 013 audit](../CHECKPOINTS/ORANGE_LIVE_013/INTEGRATION_REPORT.md). Day 1637 is a shared handoff only; Green Day 1801 is an opening anchor without a selected scene.
+diff --git a/CONTINUITY/SERIES_STATE_AND_EVENT_LEDGER.md b/CONTINUITY/SERIES_STATE_AND_EVENT_LEDGER.md
+index c3c71c0..d5b7de5 100644
+--- a/CONTINUITY/SERIES_STATE_AND_EVENT_LEDGER.md
++++ b/CONTINUITY/SERIES_STATE_AND_EVENT_LEDGER.md
+@@ -1,3 +1,17 @@
++# Current Book Orange Yellow closure through Day 1800 · checkpoint 013
++
++Book Orange Yellow spans **Day 1775–1800**. Late on **1798**, the party exits P15 with the Black Vaelith still unbonded and travels overnight by CSR to City 40. On **1799**, they arrive very early, continue by King’s Highway to City 21, return to the palace, sleep during the morning, wake midday and rest. On **1800**, Kaira, illi and the group accompany the Black Vaelith to a Binding-capable facility; the formal second Black Binding closes Yellow. **1801** anchors Green’s opening without selecting a scene. The 23 elapsed White Realm days from entry to exit are not Orange Realm local duration. Internal Y-TAC events remain undated and unallocated.
++
++Formal second Black Binding is now selected for Day 1800 after return to the White Realm. This supersedes the earlier in-Orange-Realm bond placement. The living city, distributed Genesis-energy nexus, recursive ELDRIS-origin corruption, independent consent and objective of helping heal the city remain selected. The earlier bond-before-amplified-restoration sequence is an explicitly OPEN dependency: restoration chronology and mechanism require author reconciliation. Do not assert pre-Binding reciprocal amplification, invent a substitute, or claim that this checkpoint resolves the city restoration. Functional collapse by Yellow end remains selected, exact event OPEN. All Green–White objectives, prior days, Book Red geography, Nyx as male Vaeryn, paper/Phase Printing decisions and Genesis System allocations remain unchanged.
++
++[Full expedition and Binding owner](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md) · [Integration and scoped supersessions](../CHECKPOINTS/ORANGE_LIVE_013/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record · historical only in the explicitly superseded scope
++
++Checkpoint 013 governs Yellow closure, return chronology and formal Binding placement. Earlier frontier, return-OPEN and in-realm bond-before-restoration wording below is historical where it conflicts. All unrelated details, objectives, consent, mechanisms and provenance remain; the city-restoration dependency is explicitly OPEN.
++
+ # Current Orange 012 and Book Red geography · checkpoint 012
+ 
+ Checkpoint 012 integrates Book Orange through **Day 1775**, all G-000–G-005 events and full ecology/visual records, with home instruction from1718, two delves and same-day portal entry1775. Book Red geography is City43→City52/B3→City46/V2→City40; the Day202–209 contradiction is now **RESOLVED** by the author’s corrected City52→46 route. Three chainmail sites Cities52/40/21 employ4+8+8=20. Earlier palace-first training, 010 geography, six-smith/four-site business counts and frontier1717 statements are superseded only in those scopes. Nyx remains male **Vaeryn** by direct author decision. No other book arcs, Genesis System allocations or upstream repository are changed.
+diff --git a/PROVENANCE/SOURCE_REGISTRY.json b/PROVENANCE/SOURCE_REGISTRY.json
+index cafa624..cac9f31 100644
+--- a/PROVENANCE/SOURCE_REGISTRY.json
++++ b/PROVENANCE/SOURCE_REGISTRY.json
+@@ -724,6 +724,15 @@
+       "source_mapping": "PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/SOURCE_MAP.json",
+       "validation": "CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/VALIDATION.json",
+       "scope": "Two complete L2 manufacturing owners, exact author excerpts/image, matrix-only cross-links and five building specializations; Maege Paper retirement/styluses pending; no chronology or upstream changes."
++    },
++    {
++      "id": "MK163_ORANGE_LIVE_013",
++      "baseline": "80e65deb0b29d4575daa6e541c0f139b35496536",
++      "archive": "MK163_ORANGE_LIVE_013_CODEX_HANDOFF.zip",
++      "archive_sha256": "c93a75c1215cf88a93aa084eeabf896e6374a0e14a4c07b583b8bb09d168b600",
++      "source_mapping": "PROVENANCE/WORKSHOP/ORANGE_LIVE_013/SOURCE_MAP.json",
++      "scope": "Additive Yellow closure through 1800; formal Binding after return; restoration dependency OPEN; Green opening anchor 1801 only.",
++      "validation": "CHECKPOINTS/ORANGE_LIVE_013/VALIDATION.json"
+     }
+   ]
+ }
+diff --git a/README.md b/README.md
+index 5542de2..a7779f6 100644
+--- a/README.md
++++ b/README.md
+@@ -1,3 +1,17 @@
++# Current Book Orange Yellow closure through Day 1800 · checkpoint 013
++
++Book Orange Yellow spans **Day 1775–1800**. Late on **1798**, the party exits P15 with the Black Vaelith still unbonded and travels overnight by CSR to City 40. On **1799**, they arrive very early, continue by King’s Highway to City 21, return to the palace, sleep during the morning, wake midday and rest. On **1800**, Kaira, illi and the group accompany the Black Vaelith to a Binding-capable facility; the formal second Black Binding closes Yellow. **1801** anchors Green’s opening without selecting a scene. The 23 elapsed White Realm days from entry to exit are not Orange Realm local duration. Internal Y-TAC events remain undated and unallocated.
++
++Formal second Black Binding is now selected for Day 1800 after return to the White Realm. This supersedes the earlier in-Orange-Realm bond placement. The living city, distributed Genesis-energy nexus, recursive ELDRIS-origin corruption, independent consent and objective of helping heal the city remain selected. The earlier bond-before-amplified-restoration sequence is an explicitly OPEN dependency: restoration chronology and mechanism require author reconciliation. Do not assert pre-Binding reciprocal amplification, invent a substitute, or claim that this checkpoint resolves the city restoration. Functional collapse by Yellow end remains selected, exact event OPEN. All Green–White objectives, prior days, Book Red geography, Nyx as male Vaeryn, paper/Phase Printing decisions and Genesis System allocations remain unchanged.
++
++[Full expedition and Binding owner](WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md) · [Integration and scoped supersessions](CHECKPOINTS/ORANGE_LIVE_013/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record · historical only in the explicitly superseded scope
++
++Checkpoint 013 governs Yellow closure, return chronology and formal Binding placement. Earlier frontier, return-OPEN and in-realm bond-before-restoration wording below is historical where it conflicts. All unrelated details, objectives, consent, mechanisms and provenance remain; the city-restoration dependency is explicitly OPEN.
++
+ # Current paper and Phase Printing · 2026-11-29
+ 
+ [Ordinary reed-derived paper](WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md) and [Phase Printing](WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md) now record the complete selected manufacturing systems. Manual harvesting, stripping, hand carding and typesetting coordinate bounded growth, planar compression, thermal drying and shared-base thermal inscription. The ~two-second pulse is not total cycle time; no pages/hour is selected. Five building specializations supplement the unchanged29-function city key. Maege Paper retirement and the separate stylus decision remain **OPEN**; existing Day217/224 and other story records stay unchanged. [Exact author excerpts and visual boundary](PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md).
+diff --git a/WORLD_CLOCK/CURRENT_MODEL_INDEX.md b/WORLD_CLOCK/CURRENT_MODEL_INDEX.md
+index aeeb9f0..deacd86 100644
+--- a/WORLD_CLOCK/CURRENT_MODEL_INDEX.md
++++ b/WORLD_CLOCK/CURRENT_MODEL_INDEX.md
+@@ -1,3 +1,17 @@
++# Current Book Orange Yellow closure through Day 1800 · checkpoint 013
++
++Book Orange Yellow spans **Day 1775–1800**. Late on **1798**, the party exits P15 with the Black Vaelith still unbonded and travels overnight by CSR to City 40. On **1799**, they arrive very early, continue by King’s Highway to City 21, return to the palace, sleep during the morning, wake midday and rest. On **1800**, Kaira, illi and the group accompany the Black Vaelith to a Binding-capable facility; the formal second Black Binding closes Yellow. **1801** anchors Green’s opening without selecting a scene. The 23 elapsed White Realm days from entry to exit are not Orange Realm local duration. Internal Y-TAC events remain undated and unallocated.
++
++Formal second Black Binding is now selected for Day 1800 after return to the White Realm. This supersedes the earlier in-Orange-Realm bond placement. The living city, distributed Genesis-energy nexus, recursive ELDRIS-origin corruption, independent consent and objective of helping heal the city remain selected. The earlier bond-before-amplified-restoration sequence is an explicitly OPEN dependency: restoration chronology and mechanism require author reconciliation. Do not assert pre-Binding reciprocal amplification, invent a substitute, or claim that this checkpoint resolves the city restoration. Functional collapse by Yellow end remains selected, exact event OPEN. All Green–White objectives, prior days, Book Red geography, Nyx as male Vaeryn, paper/Phase Printing decisions and Genesis System allocations remain unchanged.
++
++[Full expedition and Binding owner](L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md) · [Integration and scoped supersessions](../CHECKPOINTS/ORANGE_LIVE_013/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record · historical only in the explicitly superseded scope
++
++Checkpoint 013 governs Yellow closure, return chronology and formal Binding placement. Earlier frontier, return-OPEN and in-realm bond-before-restoration wording below is historical where it conflicts. All unrelated details, objectives, consent, mechanisms and provenance remain; the city-restoration dependency is explicitly OPEN.
++
+ # Current paper and Phase Printing · 2026-11-29
+ 
+ [Ordinary reed-derived paper](L2_WORLD_CIVILIZATION/TECHNOLOGY/PAPER_MANUFACTURING.md) and [Phase Printing](L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md) now record the complete selected manufacturing systems. Manual harvesting, stripping, hand carding and typesetting coordinate bounded growth, planar compression, thermal drying and shared-base thermal inscription. The ~two-second pulse is not total cycle time; no pages/hour is selected. Five building specializations supplement the unchanged29-function city key. Maege Paper retirement and the separate stylus decision remain **OPEN**; existing Day217/224 and other story records stay unchanged. [Exact author excerpts and visual boundary](../PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/AUTHOR_SELECTIONS.md).
+diff --git a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/REALMS/ORANGE_VAELITH.md b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/REALMS/ORANGE_VAELITH.md
+index 8eaefb6..f030f0b 100644
+--- a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/REALMS/ORANGE_VAELITH.md
++++ b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/REALMS/ORANGE_VAELITH.md
+@@ -1,3 +1,17 @@
++# Book Orange city-restoration dependency · checkpoint 013
++
++Formal second Black Binding is now selected for Day 1800 after return to the White Realm. This supersedes the earlier in-Orange-Realm bond placement. The living city, distributed Genesis-energy nexus, recursive ELDRIS-origin corruption, independent consent and objective of helping heal the city remain selected. The earlier bond-before-amplified-restoration sequence is an explicitly OPEN dependency: restoration chronology and mechanism require author reconciliation. Do not assert pre-Binding reciprocal amplification, invent a substitute, or claim that this checkpoint resolves the city restoration.
++
++The formal Binding occurs at a facility after the Day 1799 palace return, on Day 1800. The original four-component biology, local restoration objective and later Paragon healing remain unchanged. The city is still a distributed living network, not an anatomical heart or planetary velis solution.
++
++[Full expedition and Binding owner](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md) · [Integration and scoped supersessions](../../../CHECKPOINTS/ORANGE_LIVE_013/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record · historical only in the explicitly superseded scope
++
++Checkpoint 013 governs Yellow closure, return chronology and formal Binding placement. Earlier frontier, return-OPEN and in-realm bond-before-restoration wording below is historical where it conflicts. All unrelated details, objectives, consent, mechanisms and provenance remain; the city-restoration dependency is explicitly OPEN.
++
+ # Symbiotic living city and Black Vaelith consent · 2026-11-23
+ 
+ In Book Orange Yellow, Vaelith live symbiotically with a city of interconnected living biological structures, potentially tree networks. Its “heart” is a **Genesis-energy nexus** sustaining distributed living coherence, not an anatomical heart or a lone indispensable core of an individual Vaelith. Recursive ELDRIS-origin corruption threatens this city.
+diff --git a/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_D24_AND_PORTAL.md b/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_D24_AND_PORTAL.md
+index a0ec257..e2e9635 100644
+--- a/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_D24_AND_PORTAL.md
++++ b/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_D24_AND_PORTAL.md
+@@ -1,3 +1,17 @@
++# Selected Yellow return chronology · checkpoint 013
++
++Book Orange Yellow spans **Day 1775–1800**. Late on **1798**, the party exits P15 with the Black Vaelith still unbonded and travels overnight by CSR to City 40. On **1799**, they arrive very early, continue by King’s Highway to City 21, return to the palace, sleep during the morning, wake midday and rest. On **1800**, Kaira, illi and the group accompany the Black Vaelith to a Binding-capable facility; the formal second Black Binding closes Yellow. **1801** anchors Green’s opening without selecting a scene. The 23 elapsed White Realm days from entry to exit are not Orange Realm local duration. Internal Y-TAC events remain undated and unallocated.
++
++This replaces only the return-plan “further leg not yet fixed” below. Exact hours and final-leg vehicle remain OPEN. D24 party, route, dates, pacing, unresolved atlas verification and all outbound Day 1775 selections are unchanged.
++
++[Full expedition and Binding owner](ORANGE_YELLOW_EXPEDITION_AND_BINDING.md) · [Integration and scoped supersessions](../../../CHECKPOINTS/ORANGE_LIVE_013/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record · historical only in the explicitly superseded scope
++
++Checkpoint 013 governs Yellow closure, return chronology and formal Binding placement. Earlier frontier, return-OPEN and in-realm bond-before-restoration wording below is historical where it conflicts. All unrelated details, objectives, consent, mechanisms and provenance remain; the city-restoration dependency is explicitly OPEN.
++
+ # Dated Orange Arc closure · current owner
+ 
+ [Exact author source](../../../PROVENANCE/WORKSHOP/ORANGE_LIVE_012/ORIGINAL/ORANGE_ARC_011_D24_AND_PORTAL.md)
+diff --git a/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/SIX_BLACK_BONDS.md b/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/SIX_BLACK_BONDS.md
+index 09da329..51b7337 100644
+--- a/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/SIX_BLACK_BONDS.md
++++ b/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/SIX_BLACK_BONDS.md
+@@ -1,3 +1,19 @@
++# Second Black Binding at Yellow closure · checkpoint 013
++
++Book Orange Yellow spans **Day 1775–1800**. Late on **1798**, the party exits P15 with the Black Vaelith still unbonded and travels overnight by CSR to City 40. On **1799**, they arrive very early, continue by King’s Highway to City 21, return to the palace, sleep during the morning, wake midday and rest. On **1800**, Kaira, illi and the group accompany the Black Vaelith to a Binding-capable facility; the formal second Black Binding closes Yellow. **1801** anchors Green’s opening without selecting a scene. The 23 elapsed White Realm days from entry to exit are not Orange Realm local duration. Internal Y-TAC events remain undated and unallocated.
++
++Formal second Black Binding is now selected for Day 1800 after return to the White Realm. This supersedes the earlier in-Orange-Realm bond placement. The living city, distributed Genesis-energy nexus, recursive ELDRIS-origin corruption, independent consent and objective of helping heal the city remain selected. The earlier bond-before-amplified-restoration sequence is an explicitly OPEN dependency: restoration chronology and mechanism require author reconciliation. Do not assert pre-Binding reciprocal amplification, invent a substitute, or claim that this checkpoint resolves the city restoration.
++
++The first Black Sprite bond remains intact. All six bonds retain their independent agency, identity/order, forms, eligibility and later events. No seventh bond or new conventional Binding compatibility is selected.
++
++[Full expedition and Binding owner](ORANGE_YELLOW_EXPEDITION_AND_BINDING.md) · [Integration and scoped supersessions](../../../CHECKPOINTS/ORANGE_LIVE_013/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record · historical only in the explicitly superseded scope
++
++Checkpoint 013 governs Yellow closure, return chronology and formal Binding placement. Earlier frontier, return-OPEN and in-realm bond-before-restoration wording below is historical where it conflicts. All unrelated details, objectives, consent, mechanisms and provenance remain; the city-restoration dependency is explicitly OPEN.
++
+ # Book Orange travel clarification · cumulative update 001
+ 
+ Orange Arc now closes with the dignitaries, Kaira and illi departing together; the independently consenting Black Vaelith bond remains in **Yellow Arc**, conditioned on helping heal the living city. Bonding still precedes amplified nexus restoration. Kaira returns with the Black Vaelith while illi continues teaching. The Black Sprite stays bonded without transfer or abandonment; unselected companion logistics remain OPEN. Six-bond order, forms, travel eligibility and all later realm events are unchanged.

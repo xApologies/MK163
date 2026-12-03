@@ -1,3 +1,17 @@
+# Selected Yellow return chronology · checkpoint 013
+
+Book Orange Yellow spans **Day 1775–1800**. Late on **1798**, the party exits P15 with the Black Vaelith still unbonded and travels overnight by CSR to City 40. On **1799**, they arrive very early, continue by King’s Highway to City 21, return to the palace, sleep during the morning, wake midday and rest. On **1800**, Kaira, illi and the group accompany the Black Vaelith to a Binding-capable facility; the formal second Black Binding closes Yellow. **1801** anchors Green’s opening without selecting a scene. The 23 elapsed White Realm days from entry to exit are not Orange Realm local duration. Internal Y-TAC events remain undated and unallocated.
+
+This replaces only the return-plan “further leg not yet fixed” below. Exact hours and final-leg vehicle remain OPEN. D24 party, route, dates, pacing, unresolved atlas verification and all outbound Day 1775 selections are unchanged.
+
+[Full expedition and Binding owner](ORANGE_YELLOW_EXPEDITION_AND_BINDING.md) · [Integration and scoped supersessions](../../../CHECKPOINTS/ORANGE_LIVE_013/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record · historical only in the explicitly superseded scope
+
+Checkpoint 013 governs Yellow closure, return chronology and formal Binding placement. Earlier frontier, return-OPEN and in-realm bond-before-restoration wording below is historical where it conflicts. All unrelated details, objectives, consent, mechanisms and provenance remain; the city-restoration dependency is explicitly OPEN.
+
 # Dated Orange Arc closure · current owner
 
 [Exact author source](../../../PROVENANCE/WORKSHOP/ORANGE_LIVE_012/ORIGINAL/ORANGE_ARC_011_D24_AND_PORTAL.md)

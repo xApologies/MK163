@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "baseline": "80e65deb0b29d4575daa6e541c0f139b35496536",
+  "checks": 16427,
+  "failures": [],
+  "manifest_hashes": 9,
+  "original_source_files": 10,
+  "source_baseline_blobs": 4,
+  "calendar_csv_rows": {
+    "CALENDAR_FULL_THROUGH_1800.csv": 1801,
+    "BOOK_ORANGE_CALENDAR_AND_DELTA.csv": 163
+  },
+  "ledger_rows": 164,
+  "preserved_prior_rows": 139,
+  "appended_rows": 25,
+  "relative_links_checked": 56,
+  "open_items": [
+    "013-RESTORATION: author-directed unresolved restoration/Binding dependency",
+    "Unselected realm-local chronology, hours, facility/procedure and inherited source limitations"
+  ],
+  "limits": "Calendar and mechanical/source integrity; no invented realm-local timing, complete transcript claim or restoration mechanism."
+}

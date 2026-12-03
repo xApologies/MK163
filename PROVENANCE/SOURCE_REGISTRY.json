@@ -724,6 +724,15 @@
       "source_mapping": "PROVENANCE/WORKSHOP/PAPER_AND_PHASE_PRINTING_2026_11_29/SOURCE_MAP.json",
       "validation": "CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/VALIDATION.json",
       "scope": "Two complete L2 manufacturing owners, exact author excerpts/image, matrix-only cross-links and five building specializations; Maege Paper retirement/styluses pending; no chronology or upstream changes."
+    },
+    {
+      "id": "MK163_ORANGE_LIVE_013",
+      "baseline": "80e65deb0b29d4575daa6e541c0f139b35496536",
+      "archive": "MK163_ORANGE_LIVE_013_CODEX_HANDOFF.zip",
+      "archive_sha256": "c93a75c1215cf88a93aa084eeabf896e6374a0e14a4c07b583b8bb09d168b600",
+      "source_mapping": "PROVENANCE/WORKSHOP/ORANGE_LIVE_013/SOURCE_MAP.json",
+      "scope": "Additive Yellow closure through 1800; formal Binding after return; restoration dependency OPEN; Green opening anchor 1801 only.",
+      "validation": "CHECKPOINTS/ORANGE_LIVE_013/VALIDATION.json"
     }
   ]
 }

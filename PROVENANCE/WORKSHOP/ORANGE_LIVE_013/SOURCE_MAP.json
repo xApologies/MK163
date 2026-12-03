@@ -1,0 +1,78 @@
+{
+  "archive": "MK163_ORANGE_LIVE_013_CODEX_HANDOFF.zip",
+  "archive_sha256": "c93a75c1215cf88a93aa084eeabf896e6374a0e14a4c07b583b8bb09d168b600",
+  "zip_crc": "PASS",
+  "path_safety": "PASS",
+  "files": [
+    {
+      "member": "CHECKPOINTS/ORANGE_LIVE_013/CALENDAR_FULL_THROUGH_1800.csv",
+      "target": "CHECKPOINTS/ORANGE_LIVE_013/CALENDAR_FULL_THROUGH_1800.csv",
+      "bytes": 61416,
+      "sha256": "d7f11e3e157d82bf89d78d3c0505f9f388cb83a8cca4aef9016abe8a558f5572",
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "CHECKPOINTS/ORANGE_LIVE_013/BOOK_ORANGE_CALENDAR_AND_DELTA.csv",
+      "target": "CHECKPOINTS/ORANGE_LIVE_013/BOOK_ORANGE_CALENDAR_AND_DELTA.csv",
+      "bytes": 19843,
+      "sha256": "decc3d2194df6a7269a3dbbe0e2c1381ce73a1c3a645fe3b3939e60736a9534d",
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "CHECKPOINTS/ORANGE_LIVE_013/DAILY_LEDGER_APPEND.md",
+      "target": "CHECKPOINTS/ORANGE_LIVE_013/DAILY_LEDGER_APPEND.md",
+      "bytes": 3849,
+      "sha256": "86ee9fca1abf144b9990243db573352e108d03ce0c70e760980720ce4f96b43c",
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "CHECKPOINTS/ORANGE_LIVE_013/CALENDAR_RULES.md",
+      "target": "CHECKPOINTS/ORANGE_LIVE_013/CALENDAR_RULES.md",
+      "bytes": 1070,
+      "sha256": "cbb26ebb0e75cee1b282ba4b49f70837f00b28daa5ac9dd3a27ccbf4f07aac28",
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "CHECKPOINTS/ORANGE_LIVE_013/AUTHOR_DECISIONS.md",
+      "target": "CHECKPOINTS/ORANGE_LIVE_013/AUTHOR_DECISIONS.md",
+      "bytes": 1906,
+      "sha256": "112b158ebca1b54b33455f6af75ec5e6065f15873dfc8d409dd4538c239ff0dc",
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "CHECKPOINTS/ORANGE_LIVE_013/ARC_STATUS.md",
+      "target": "CHECKPOINTS/ORANGE_LIVE_013/ARC_STATUS.md",
+      "bytes": 596,
+      "sha256": "9e8527342218b345c9e789c4f74cba3399c06d4f4559f36d8093c4e732ccf61f",
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "execution.md",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_LIVE_013/DELIVERY/execution.md",
+      "bytes": 2717,
+      "sha256": "c191766fd4271863d9b41283477bbb28b5950b125cae5aa48e39d45850db47ac",
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "CHECKPOINTS/ORANGE_LIVE_013/SOURCE_BASELINE.json",
+      "target": "CHECKPOINTS/ORANGE_LIVE_013/SOURCE_BASELINE.json",
+      "bytes": 451,
+      "sha256": "0953fdf95159c2415d509c033e39ad51f703fef890690f194cc56177a5d6a1bd",
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "README.md",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_LIVE_013/DELIVERY/README.md",
+      "bytes": 319,
+      "sha256": "847da5e7eceb1e654b3904023bf8b36a8f2355d1f5d3f6cb3d8fbdfe93292beb",
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "MANIFEST.json",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_LIVE_013/DELIVERY/MANIFEST.json",
+      "bytes": 1076,
+      "sha256": "3b4158ffac3aea3ee5f66d70da77289c5c14f0d7800baebb27006aec807b1443",
+      "publisher_hash_verified": false
+    }
+  ]
+}

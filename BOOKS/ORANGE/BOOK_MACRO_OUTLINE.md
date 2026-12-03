@@ -1,3 +1,19 @@
+# Book Orange Yellow closure and Green opening · checkpoint 013
+
+Book Orange Yellow spans **Day 1775–1800**. Late on **1798**, the party exits P15 with the Black Vaelith still unbonded and travels overnight by CSR to City 40. On **1799**, they arrive very early, continue by King’s Highway to City 21, return to the palace, sleep during the morning, wake midday and rest. On **1800**, Kaira, illi and the group accompany the Black Vaelith to a Binding-capable facility; the formal second Black Binding closes Yellow. **1801** anchors Green’s opening without selecting a scene. The 23 elapsed White Realm days from entry to exit are not Orange Realm local duration. Internal Y-TAC events remain undated and unallocated.
+
+Formal second Black Binding is now selected for Day 1800 after return to the White Realm. This supersedes the earlier in-Orange-Realm bond placement. The living city, distributed Genesis-energy nexus, recursive ELDRIS-origin corruption, independent consent and objective of helping heal the city remain selected. The earlier bond-before-amplified-restoration sequence is an explicitly OPEN dependency: restoration chronology and mechanism require author reconciliation. Do not assert pre-Binding reciprocal amplification, invent a substitute, or claim that this checkpoint resolves the city restoration.
+
+Functional White Genesis Collapse control on return/by Yellow end is retained without a newly assigned achievement event or expert mastery. Red 1638–1712 and Orange 1713–1775 remain unchanged. Green opens 1801; Blue–White dates remain OPEN. All complete Green–White macro selections below retain their authority. The lower Yellow Arc section retains the earlier selected city biology and restoration objective; its bond-before-restoration chronology is historical, not a resolved current sequence.
+
+[Full expedition and Binding owner](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md) · [Integration and scoped supersessions](../../CHECKPOINTS/ORANGE_LIVE_013/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record · historical only in the explicitly superseded scope
+
+Checkpoint 013 governs Yellow closure, return chronology and formal Binding placement. Earlier frontier, return-OPEN and in-realm bond-before-restoration wording below is historical where it conflicts. All unrelated details, objectives, consent, mechanisms and provenance remain; the city-restoration dependency is explicitly OPEN.
+
 # Book Orange Red and Orange arcs outlined through Day 1775 · checkpoint 012
 
 Red Arc spans **1638–1712**, Orange **1713–1775**; Yellow opens with the Day 1775 portal crossing. Day **1718** begins White Genesis Collapse instruction at Kaira’s **City 21 Green District home**, not the palace. illi’s living-vaen housewarming gift and mentorship offer in exchange for a personally crafted Genesis Robe are selected; robe completion remains OPEN. Six daily visits run 1718–1723, followed by independent practice. No completed functional collapse or Black Vaelith bond is assigned through Day 1775; both remain Yellow Arc milestones. The later palace meeting on Day 1774 is the Vaelith encounter, not the initial lesson.

@@ -1,3 +1,17 @@
+# Book Orange city-restoration dependency · checkpoint 013
+
+Formal second Black Binding is now selected for Day 1800 after return to the White Realm. This supersedes the earlier in-Orange-Realm bond placement. The living city, distributed Genesis-energy nexus, recursive ELDRIS-origin corruption, independent consent and objective of helping heal the city remain selected. The earlier bond-before-amplified-restoration sequence is an explicitly OPEN dependency: restoration chronology and mechanism require author reconciliation. Do not assert pre-Binding reciprocal amplification, invent a substitute, or claim that this checkpoint resolves the city restoration.
+
+The formal Binding occurs at a facility after the Day 1799 palace return, on Day 1800. The original four-component biology, local restoration objective and later Paragon healing remain unchanged. The city is still a distributed living network, not an anatomical heart or planetary velis solution.
+
+[Full expedition and Binding owner](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md) · [Integration and scoped supersessions](../../../CHECKPOINTS/ORANGE_LIVE_013/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record · historical only in the explicitly superseded scope
+
+Checkpoint 013 governs Yellow closure, return chronology and formal Binding placement. Earlier frontier, return-OPEN and in-realm bond-before-restoration wording below is historical where it conflicts. All unrelated details, objectives, consent, mechanisms and provenance remain; the city-restoration dependency is explicitly OPEN.
+
 # Symbiotic living city and Black Vaelith consent · 2026-11-23
 
 In Book Orange Yellow, Vaelith live symbiotically with a city of interconnected living biological structures, potentially tree networks. Its “heart” is a **Genesis-energy nexus** sustaining distributed living coherence, not an anatomical heart or a lone indispensable core of an individual Vaelith. Recursive ELDRIS-origin corruption threatens this city.

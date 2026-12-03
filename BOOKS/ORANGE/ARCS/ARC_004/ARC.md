@@ -10,7 +10,7 @@ Accompany illi’s Crown investigation in the Green Domain.
 
 ## Entry state
 
-The example noble’s daughter has already returned after a paid ransom. Unspecified dates, locations and incidental circumstances remain OPEN.
+Day 1801 (Aevrin 10, Aiven/6) anchors Green after Yellow closes on Day 1800. No opening scene or investigation action is assigned to this day. The example noble’s daughter has already returned after a paid ransom. Unspecified dates, locations and incidental circumstances remain OPEN.
 
 ## Principal conflict
 
@@ -30,4 +30,4 @@ Investigation continues; particular findings remain OPEN.
 
 ## Status
 
-Outlined at macro level. Chapters, dialogue, calendar dates and unselected scene realization remain OPEN.
+Outlined at macro level. Only the Day 1801 opening anchor is selected; later dates, chapters, dialogue and scene realization remain OPEN. [Yellow closure owner](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md).
