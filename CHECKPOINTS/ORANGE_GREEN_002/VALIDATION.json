@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "checks": 4104,
+  "failures": [],
+  "baseline": "f71c7f003f94babf054fca5738cf4f19a43eeb68",
+  "source_members": 22,
+  "publisher_hashes": 21,
+  "reused_assets": 3,
+  "score_totals": [
+    54,
+    77,
+    80
+  ],
+  "d06_graph_sha256": "dad6e6860e56ff9ffd64875a1b7fb17a7f8c9b0b6ebbfa98f3a1e4d8b456c405",
+  "route_miles": "13.924806",
+  "companion_hash_rows": 774,
+  "relative_schedule_hours": {
+    "sleep": 18,
+    "rest": 7,
+    "descent": 18,
+    "ascent": 14,
+    "exploration": 8,
+    "harvesting": 15
+  },
+  "absolute_ledger_rows_preserved": 164,
+  "relative_links_checked": 85,
+  "limits": "No new absolute dates or investigation beyond tea-party opening; environment proposed; upstream native-access and existing Yellow restoration dependency remain OPEN."
+}

@@ -1,3 +1,15 @@
+# Green cumulative 002 — scoped City 44 and City 67 references
+
+City 44 hosts the latest paid-ransom case, gala and tea-party setup; its dungeon is Green-ranked D06 / Blue Domain G03, not the corrected spoken Blue rank or this expedition’s discarded D11 label. City 67 in the western cluster is first ransom location and cartel base at author level only. No unnamed Violet Arc informant city is identified by these selections. Map colors and annotations supply no additional city count, renumbering, route distance or political inference.
+
+[Author-selected narrative](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md) · [D06 event](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_D06_EXPEDITION.md) · [Exact map/source mapping](../../../PROVENANCE/WORKSHOP/ORANGE_GREEN_002/SOURCE_MAP.json)
+
+---
+
+## Earlier record — retained in its historical scope
+
+The Green cumulative 002 selections above govern only the stated relative events, current certifications and scoped terminology corrections. Earlier pending versions are historical where explicitly superseded; all unrelated detail remains.
+
 # Current MK163 city and dungeon crosswalk
 
 # MK163 Authoritative geography migration — checkpoint 012

@@ -1,0 +1,184 @@
+{
+  "archive": "MK163_Orange_Green_Arc_Cumulative_002.zip",
+  "archive_sha256": "b45fa2832016bbbb8a4970e75de8366868c2e770bddd0d16cd47a43ae1b64f30",
+  "crc": "PASS",
+  "safe_paths": "PASS",
+  "files": [
+    {
+      "member": "README.md",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/README.md",
+      "sha256": "e06ec05c4088a271a8daaabc75564c962f7405fcc010acb8b8234a492d309e0a",
+      "bytes": 371,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "canon/01_GREEN_ARC.md",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/canon/01_GREEN_ARC.md",
+      "sha256": "4a81bf5f868cf17e2d3844857ba13cb6b4773624ef2829ad2e5f75d615dbfa97",
+      "bytes": 3779,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "canon/02_TEA_HOUSE_TRADITION.md",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/canon/02_TEA_HOUSE_TRADITION.md",
+      "sha256": "3781bbeb68953bb9c864f5606c8293bd9041256f503e0709d49839480ce9e4b8",
+      "bytes": 3076,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "canon/03_ILLI_NATIVE_EXPRESSION.md",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/canon/03_ILLI_NATIVE_EXPRESSION.md",
+      "sha256": "ed7e163e4e68d35dea6affeeb0fda894fa81b242429b3c4f534dc5eb2c149a31",
+      "bytes": 2499,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "canon/04_ACCORD_REGISTRY_RESULT.md",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/canon/04_ACCORD_REGISTRY_RESULT.md",
+      "sha256": "23fc4200cf618c3506a5f2197b44936caa5f05bbd7d661881138151350d270d4",
+      "bytes": 1593,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "executable.md",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/executable.md",
+      "sha256": "1b11b4409805aa17a5974e2e1571803f63ed44c08ecd6bfffd45db72d2d0d2f5",
+      "bytes": 5159,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "references/Cartel - KR.jpg",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/references/Cartel - KR.jpg",
+      "sha256": "fa22f5029684e2f04af2aa635c9f4874333627d09af364387887b879fc344872",
+      "bytes": 2684908,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "references/City Locations - Kingdom 1 C 4K(1).png",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/references/City Locations - Kingdom 1 C 4K(1).png",
+      "sha256": "9f18e835a4965dbbe94fc2026c89364d68669e834f977ea8736708fed08fb34e",
+      "bytes": 11830483,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "canon/05_KAIRA_CERTIFICATIONS.md",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/canon/05_KAIRA_CERTIFICATIONS.md",
+      "sha256": "e4d3ff09c01f22d821050f84f88e6649d739bb0a8b32b0b1b3cd78ec5fda2170",
+      "bytes": 2249,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "canon/06_D06_EXPEDITION.md",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/canon/06_D06_EXPEDITION.md",
+      "sha256": "f6be55760ceb96bb333c86637e88c20fbb3bb79a90f0b1f26712f590fa597a67",
+      "bytes": 1898,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "references/D06/MK163_D06_ATLAS_001/config/dungeon_spec.json",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/references/D06/MK163_D06_ATLAS_001/config/dungeon_spec.json",
+      "sha256": "719bec578706ec8591fee085a8cdf48a085eabf2e148ca3291cb876c9458380f",
+      "bytes": 3777,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "references/D06/MK163_D06_ATLAS_001/data/dungeon_graph.json",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/references/D06/MK163_D06_ATLAS_001/data/dungeon_graph.json",
+      "sha256": "dad6e6860e56ff9ffd64875a1b7fb17a7f8c9b0b6ebbfa98f3a1e4d8b456c405",
+      "bytes": 543718,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "references/D06/MK163_D06_ATLAS_001/data/edges.csv",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/references/D06/MK163_D06_ATLAS_001/data/edges.csv",
+      "sha256": "bab9b4e5330dcfe33ec1c0a083c144396bef2a13b846f75f45d01624e72b2783",
+      "bytes": 125073,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "references/D06/MK163_D06_ATLAS_001/data/nodes.csv",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/references/D06/MK163_D06_ATLAS_001/data/nodes.csv",
+      "sha256": "fd50d187417b476049b01c6b5488a4bcc2c8f93572cbc287fea71267a3bf45dc",
+      "bytes": 38735,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "references/D06/MK163_D06_ATLAS_001/provenance/method_reference/reference/blue_capital/data/dungeon_graph.json",
+      "target": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/BLUE_CAPITAL_DUNGEON_ATLAS/data/dungeon_graph.json",
+      "sha256": "2f5139f399f48a62f5ee0f3eff9e05f4ff9a89badecd9841305855ef2651f4f2",
+      "bytes": 766955,
+      "reused": true,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "references/D06/MK163_D06_ATLAS_001/provenance/method_reference/reference/blue_capital/data/edges.csv",
+      "target": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/BLUE_CAPITAL_DUNGEON_ATLAS/data/edges.csv",
+      "sha256": "2ff18481c9ab03ee6194a29d5ba7fa414c15a506ffb07f092da0e0a7e6761100",
+      "bytes": 175600,
+      "reused": true,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "references/D06/MK163_D06_ATLAS_001/provenance/method_reference/reference/blue_capital/data/nodes.csv",
+      "target": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/BLUE_CAPITAL_DUNGEON_ATLAS/data/nodes.csv",
+      "sha256": "3dc4326943366f7ea41a53d62d1901e6c01e803ff0035a611c64fd73689e4bf2",
+      "bytes": 53555,
+      "reused": true,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "references/D06/MK163_BLUE_DOMAIN_COMPANION_001/companions/D06/COMPANION.md",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/references/D06/MK163_BLUE_DOMAIN_COMPANION_001/companions/D06/COMPANION.md",
+      "sha256": "1780cfb373a05facf8990204b425ae52d208643080a186ffef341a42b1a07e61",
+      "bytes": 1418782,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "references/D06/MK163_BLUE_DOMAIN_COMPANION_001/companions/D06/data/environment_nodes_001.csv",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/references/D06/MK163_BLUE_DOMAIN_COMPANION_001/companions/D06/data/environment_nodes_001.csv",
+      "sha256": "41b1793bdad89e647c78da89c7264ffe3592edf45c5520a796cd82164e2b6de4",
+      "bytes": 697166,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "references/D06/MK163_BLUE_DOMAIN_COMPANION_001/companions/D06/data/environment_passages_001.csv",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/references/D06/MK163_BLUE_DOMAIN_COMPANION_001/companions/D06/data/environment_passages_001.csv",
+      "sha256": "1317d8ebbd6a4547fcf91651d84fa9d57e0e9df6edfa9c59ec2e0616fab9dcc3",
+      "bytes": 608362,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "references/D06/MK163_BLUE_DOMAIN_COMPANION_001/companions/D06/data/environment_regions_001.csv",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/references/D06/MK163_BLUE_DOMAIN_COMPANION_001/companions/D06/data/environment_regions_001.csv",
+      "sha256": "e80a01fe95914e03d50efd230bb0e1ccc41ca7679f9d23d8830cb25246f628f2",
+      "bytes": 26728,
+      "reused": false,
+      "publisher_hash_verified": true
+    },
+    {
+      "member": "manifest.json",
+      "target": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/manifest.json",
+      "sha256": "ec9643c2b3bac275e7951e0d5ca46760a1de2b09e802afb2663841aae7b4b6ed",
+      "bytes": 3759,
+      "reused": false,
+      "publisher_hash_verified": false
+    }
+  ]
+}

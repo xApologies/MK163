@@ -1,6 +1,18 @@
+# Initial Green investigation · cumulative 002
+
+The first ransom occurred in City 67, western cluster; this cartel is based there as author knowledge, not automatically known to the Crown. The latest case is the returned daughter in City 44, associated with Green Dungeon D06 / Blue Domain G03. This supersedes the older generic Green Domain placement for that initial case only. The later Yellow-ranked landed upper-noble informant remains unnamed in the Green Domain and is not presumed cartel leader. No new clue or testimony is assigned at the tea-party opening. All later outcomes and separate trafficking networks remain unchanged.
+
+[Full Green sequence](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md) · [Correction record](../../../CHECKPOINTS/ORANGE_GREEN_002/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — retained in its historical scope
+
+The Green cumulative 002 selections above govern only the stated relative events, current certifications and scoped terminology corrections. Earlier pending versions are historical where explicitly superseded; all unrelated detail remains.
+
 # Current book scopes · ransom cartel and broader networks
 
-Book Orange’s specific cartel kidnaps nobles **for ransom**, not slave trafficking. The Green Domain noble’s daughter has already returned after ransom payment; there is no rescue or attempted off-continent sale for that case. illi’s Green Arc investigation continues in Blue alongside Kaira’s separate local delves. Violet identifies a Yellow-ranked lower noble informant in an unnamed Green Domain city; the informant is not assumed to lead the cartel. White dismantles that specific cartel. Successor organizations exploit the vacuum; it remains dismantled in later books.
+Book Orange’s specific cartel kidnaps nobles **for ransom**, not slave trafficking. The Green Domain noble’s daughter has already returned after ransom payment; there is no rescue or attempted off-continent sale for that case. illi’s Green Arc investigation continues in Blue alongside Kaira’s separate local delves. Violet identifies a Yellow-ranked landed upper noble informant in an unnamed Green Domain city; the informant is not assumed to lead the cartel. White dismantles that specific cartel. Successor organizations exploit the vacuum; it remains dismantled in later books.
 
 Yellow introduces worldwide distributed cartels, slavery, drugs and pirate transport through the summit, not one world cartel. Green Yellow’s two noble siblings are a **different case** and are rescued. Green’s merchant-city campaign is Blue Arc, eastern-republic relationships and locally forming merged domai are Violet, and republic cartel / continent-wide black-market disruption is White. This substantially hinders pirate trafficking without eradicating crime or dismantling coordinated pirate leadership before Book Blue. Names, exact operations and consequences remain OPEN.
 

@@ -733,6 +733,15 @@
       "source_mapping": "PROVENANCE/WORKSHOP/ORANGE_LIVE_013/SOURCE_MAP.json",
       "scope": "Additive Yellow closure through 1800; formal Binding after return; restoration dependency OPEN; Green opening anchor 1801 only.",
       "validation": "CHECKPOINTS/ORANGE_LIVE_013/VALIDATION.json"
+    },
+    {
+      "id": "MK163_ORANGE_GREEN_CUMULATIVE_002",
+      "baseline": "f71c7f003f94babf054fca5738cf4f19a43eeb68",
+      "archive": "MK163_Orange_Green_Arc_Cumulative_002.zip",
+      "archive_sha256": "b45fa2832016bbbb8a4970e75de8366868c2e770bddd0d16cd47a43ae1b64f30",
+      "source_mapping": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/SOURCE_MAP.json",
+      "scope": "All six cumulative records through tea-party opening, relative continuity only; D06 sources and maps; no upstream writes.",
+      "validation": "CHECKPOINTS/ORANGE_GREEN_002/VALIDATION.json"
     }
   ]
 }

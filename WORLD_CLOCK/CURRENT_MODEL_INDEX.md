@@ -1,3 +1,15 @@
+# Current Book Orange Green · cumulative 002
+
+Green’s relative sequence now reaches the daughter’s tea-party opening in City 44: Spring Blossom Gala, Registry certification and first D06 delve for illi. illi earns Green Offensive (54); Kaira earns Blue Support (77) and Violet Helkir (80), with companion healing rather than personal healing. D06 lasts 80 hours across three 31-hour calendar days; no absolute dates are assigned. Preserve Day 1801 boundary, all prior daily rows, the OPEN Yellow restoration dependency and later Violet/White outcomes. City 67 headquarters is author knowledge only. Yellow-ranked informant is landed upper nobility.
+
+[Complete Green record](../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md) · [Relative ledger](../CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) · [Integration audit](../CHECKPOINTS/ORANGE_GREEN_002/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — retained in its historical scope
+
+The Green cumulative 002 selections above govern only the stated relative events, current certifications and scoped terminology corrections. Earlier pending versions are historical where explicitly superseded; all unrelated detail remains.
+
 # Current Book Orange Yellow closure through Day 1800 · checkpoint 013
 
 Book Orange Yellow spans **Day 1775–1800**. Late on **1798**, the party exits P15 with the Black Vaelith still unbonded and travels overnight by CSR to City 40. On **1799**, they arrive very early, continue by King’s Highway to City 21, return to the palace, sleep during the morning, wake midday and rest. On **1800**, Kaira, illi and the group accompany the Black Vaelith to a Binding-capable facility; the formal second Black Binding closes Yellow. **1801** anchors Green’s opening without selecting a scene. The 23 elapsed White Realm days from entry to exit are not Orange Realm local duration. Internal Y-TAC events remain undated and unallocated.

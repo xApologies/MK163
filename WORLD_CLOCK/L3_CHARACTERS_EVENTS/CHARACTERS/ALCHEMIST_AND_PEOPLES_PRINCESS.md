@@ -1,3 +1,15 @@
+# illi’s Green Arc native repertoire and certification · cumulative 002
+
+[Complete native repertoire and Prime access limits](ILLI_NATIVE_GENESIS_EXPRESSION.md) · [Offensive certification: 54/91, Green](../EVENTS/ILLI_ACCORD_REGISTRY_CERTIFICATION.md). illi is a White Awakened Blackstone Native Genesis Transduction graduate; her prodigy control and rapid formation do not imply broad repertoire, unlimited endurance or prior dungeon experience. The D06 expedition is her first selected delve. Station 5–13 scores retain their requested assistant allocation status; no specific Prime manifestation timing or general exam-rule change.
+
+[Full Green sequence](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md) · [Source audit](../../../CHECKPOINTS/ORANGE_GREEN_002/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — retained in its historical scope
+
+The Green cumulative 002 selections above govern only the stated relative events, current certifications and scoped terminology corrections. Earlier pending versions are historical where explicitly superseded; all unrelated detail remains.
+
 # Dated Book Orange training · checkpoint 012
 
 Day **1718** begins White Genesis Collapse instruction at Kaira’s **City 21 Green District home**, not the palace. illi’s living-vaen housewarming gift and mentorship offer in exchange for a personally crafted Genesis Robe are selected; robe completion remains OPEN. Six daily visits run 1718–1723, followed by independent practice. No completed functional collapse or Black Vaelith bond is assigned through Day 1775; both remain Yellow Arc milestones. The later palace meeting on Day 1774 is the Vaelith encounter, not the initial lesson. [Full dated selection](../EVENTS/ORANGE_D24_AND_PORTAL.md)

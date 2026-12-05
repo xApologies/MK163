@@ -1,0 +1,98 @@
+{
+  "schema_version": "DUNGEON_SPEC_001",
+  "generator_version": "MK163_CONFIGURED_DUNGEON_GENERATOR_003",
+  "dungeon_id": "D06",
+  "display_name": "D06 / Blue Domain",
+  "revision": "D06_ATLAS_001",
+  "build_date": "2026-11-18",
+  "seed": 1630601,
+  "geography_status": "DESIGN_PROPOSAL_D06_001",
+  "phase": "PHASE_2_STRUCTURAL_ATLAS",
+  "coordinate_system": {
+    "units": "miles",
+    "origin": "R001 / primary surface entrance",
+    "x": "east_positive",
+    "y": "north_positive",
+    "z": "depth_positive"
+  },
+  "layers": [
+    {
+      "stratum": "Red",
+      "code": "R",
+      "depth_min_mi": 0.0,
+      "depth_max_mi": 1.4,
+      "principal_ew_span_mi": 2.8,
+      "provisional_ns_span_mi": 2.3,
+      "core_node_count": 30,
+      "terminal_node_count": 9,
+      "terminal_branch_count": 3,
+      "links_to_next_layer": 10
+    },
+    {
+      "stratum": "Orange",
+      "code": "O",
+      "depth_min_mi": 1.4,
+      "depth_max_mi": 3.4,
+      "principal_ew_span_mi": 5.0,
+      "provisional_ns_span_mi": 4.0,
+      "core_node_count": 40,
+      "terminal_node_count": 12,
+      "terminal_branch_count": 4,
+      "links_to_next_layer": 12
+    },
+    {
+      "stratum": "Yellow",
+      "code": "Y",
+      "depth_min_mi": 3.4,
+      "depth_max_mi": 6.4,
+      "principal_ew_span_mi": 7.8,
+      "provisional_ns_span_mi": 6.2,
+      "core_node_count": 52,
+      "terminal_node_count": 15,
+      "terminal_branch_count": 5,
+      "links_to_next_layer": 14
+    },
+    {
+      "stratum": "Green",
+      "code": "G",
+      "depth_min_mi": 6.4,
+      "depth_max_mi": 12.0,
+      "principal_ew_span_mi": 11.6,
+      "provisional_ns_span_mi": 9.2,
+      "core_node_count": 64,
+      "terminal_node_count": 18,
+      "terminal_branch_count": 6,
+      "links_to_next_layer": null
+    }
+  ],
+  "generation_parameters_file": "generation_parameters.json",
+  "topology_policy": {
+    "principal_core_biconnected": true,
+    "each_stratum_core_biconnected": true,
+    "natural_passages_only": true,
+    "terminal_arms_constant_depth": true,
+    "allow_parallel_passages_between_same_nodes": false,
+    "new_ids_append_only": true
+  },
+  "known_site_constraints": [],
+  "author_constraints": [
+    "D06 is a Green-ending dungeon in the Blue political Domain. Domain identity and deepest dungeon stratum are separate concepts.",
+    "Phase 1 depth bands: Red 0–1.4, Orange 1.4–3.4, Yellow 3.4–6.4, Green 6.4–12 miles.",
+    "Use the established D01–D05 mapping system and consistent data, rendering and explorer conventions.",
+    "One persistent 3D graph supplies every projection; changing views does not generate new geography."
+  ],
+  "design_proposals": [
+    "Principal E-W widths, N-S placement envelopes, node counts, terminal-arm allocations and link counts are design proposals for D06.",
+    "The preserved best-candidate placement, Delaunay-pruning, depth-correlation, lateral-chain and four-vertex passage algorithms are retained.",
+    "One primary entrance at local R001 (0,0,0); use (D06,node_id) for global identity.",
+    "The deepest principal node is fixed at 12 miles in Green. No Blue or Violet stratum is included.",
+    "Seed 1630601 and the source implementation are frozen for D06 revision001. Permanent IDs are assigned once."
+  ],
+  "unresolved": [
+    "D06 place name and exact surface location within the Blue Domain.",
+    "Environmental regions, hydrology, flora, resources, natural velis and ELDRIS formation profiles.",
+    "Tunnel clearances, chamber dimensions, crossing methods, directional costs and passage difficulty.",
+    "Survey history, markers, authored expeditions, encounters, fatigue and elapsed travel days."
+  ],
+  "revision_relation": "First D06 atlas. Separate geography owner; does not supersede D01, D02, D03, D04 or D05."
+}

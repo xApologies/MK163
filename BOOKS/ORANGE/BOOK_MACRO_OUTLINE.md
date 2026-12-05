@@ -1,3 +1,38 @@
+# Current Book Orange Green — cumulative 002
+
+Current writing position: the returned noble daughter’s **tea-party opening**. No testimony, investigative clue, drafted scene, resolved investigation or absolute date is added. Existing Day 1801 boundary and every dated row through 1800 remain unchanged. The source’s City 44 / Blue Domain G03 Green Dungeon selects the initial destination, superseding the older generic Green Domain initial destination only; the later unnamed Green Domain Violet informant remains.
+
+# Book Orange — Green Arc cumulative macro outline
+Stable ID MK163-ORANGE-ARC-004. Author-selected working continuity, not drafted scenes.
+
+## Entry and investigation
+Preserve existing Yellow closure, Black Sprite and Black Vaelith bonds, and existing Day 1801 arc boundary; do not assign any new scene to a date. The Crown has a preliminary ledger of repeated noble kidnappings and paid ransoms. First ransom occurred in City 67, western cluster; cartel is based there (author-level knowledge, not automatically Crown knowledge). Latest kidnapping occurred in City 44, associated with a GREEN dungeon (supersedes spoken Blue correction). The daughter has returned after ransom payment, not rescue. illi is a non-governing royal free to act for the Crown; Kaira accompanies her as friend. Avoid public interrogation that would disclose the investigation. Green Arc should uncover noble involvement in a network facilitating the cartel; identity, evidence, mechanism and precise discovery remain open. Do not prematurely resolve Violet Arc informant or White Arc cartel operation.
+
+## Relative sequence only
+1. Travel to City 44 under genuine public pretext of attending Spring Blossom Gala, celebrating full bloom of a particular tree. Spring starts in Aelora; tree identity, biology and exact gala date open. Kaira's Green tournament placement and companions (Nyx, Black Sprite, Black Vaelith) provide social context, not automatic invitations or noble status.
+2. Gala and aristocratic introductions. illi circuitously secures invitation for herself and Kaira to tea party hosted by recently kidnapped daughter at her own tea house. Mother organizes public demonstration of continued family power and stability after kidnapping. Royal attendance adds prestige, not endorsement or membership in hostess's network.
+3. Downtime of roughly a week and a half before tea party (approximate planning interval, not fixed dates). Possible next-morning hangover and Black Vaelith recovery are tentative beats. Kaira takes illi to Green Dungeon staging area, her familiar community. illi has never entered a dungeon; ordinarily royal duties/entourage limit this experience. Here she has freedom to explore. She wants professional Transductionist rating.
+4. illi takes Offensive Specialist examination (Green, 54/91) while Kaira retakes Support (Blue, 77/91). Kaira observes Vaelith sustainment and restoration of allied manifolds. illi emerges exhilarated and encourages Kaira to take Helkir; Sprite and Vaelith jointly earn Violet, 80/91, without Kaira personally healing. See certification addendum.
+5. illi wants her first delve. At Registry desk they find a newer group seeking environmental Support, distinct from its combat-oriented Support and dedicated healer. They register interest; leader returns later that day. They enjoy a Becca, explore staging community, visit Genesis Card shop (Kaira's continuing professional curiosity), then return at allotted time. Assistant directs leader to them; brief interview, both accepted on credentials and excitement of royal participation. Departure approximately two days later.
+6. D06 (Blue Domain G03, Green Dungeon), short upper Yellow expedition, group coordination and harvesting to offset costs. Three relative calendar days, 80 elapsed hours, entry 09:00 day 1, exit 27:00 day 3. See expedition ledger. No Green stratum entry.
+7. Next narrative beat: daughter's tea party. Dungeon stories and certifications are a major social attraction. illi's enthusiasm and Kaira's experience provide rapport; no investigative clue or testimony assigned. Green Arc remains unfinished.
+
+Book Orange thematic emphasis: Kaira's exposure to affluent and aristocratic society, contrasted with Book Red identity discovery. Not a new official title.
+
+
+## Current supporting records
+
+[Tea House Tradition](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/CULTURE/TEA_HOUSE_TRADITION.md) · [illi Native Expression](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/ILLI_NATIVE_GENESIS_EXPRESSION.md) · [Accord Registry Result](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ILLI_ACCORD_REGISTRY_CERTIFICATION.md) · [Kaira Certifications](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) · [D06 Expedition](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_D06_EXPEDITION.md)
+
+[Relative continuity ledger](../../CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) · [Scoped integration audit](../../CHECKPOINTS/ORANGE_GREEN_002/INTEGRATION_REPORT.md) · [Original full Green record](../../PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/canon/01_GREEN_ARC.md). Revision 002 supersedes 001; no 001 integration was found in this baseline. Yellow’s 013 restoration/Binding dependency remains OPEN.
+
+
+---
+
+## Earlier record — retained in its historical scope
+
+The Green cumulative 002 selections above govern only the stated relative events, current certifications and scoped terminology corrections. Earlier pending versions are historical where explicitly superseded; all unrelated detail remains.
+
 # Book Orange Yellow closure and Green opening · checkpoint 013
 
 Book Orange Yellow spans **Day 1775–1800**. Late on **1798**, the party exits P15 with the Black Vaelith still unbonded and travels overnight by CSR to City 40. On **1799**, they arrive very early, continue by King’s Highway to City 21, return to the palace, sleep during the morning, wake midday and rest. On **1800**, Kaira, illi and the group accompany the Black Vaelith to a Binding-capable facility; the formal second Black Binding closes Yellow. **1801** anchors Green’s opening without selecting a scene. The 23 elapsed White Realm days from entry to exit are not Orange Realm local duration. Internal Y-TAC events remain undated and unallocated.
@@ -36,7 +71,7 @@ The full supplied cumulative macro follows as the new scoped overlay. Its older 
 
 **Blue (#478AD7):** investigation expands through kingdom; Kaira takes independent local Support Specialist dungeon jobs, not necessarily related to case.
 
-**Violet (#9563D1):** investigation identifies Yellow-ranked lower-noble informant in unnamed Green Domain city; not necessarily cartel leader.
+**Violet (#9563D1):** investigation identifies Yellow-ranked landed upper-noble informant in unnamed Green Domain city; not necessarily cartel leader.
 
 **White (neutral):** Crown dismantles this specific ransom cartel; competing cartels move into power vacuum. This cartel is not the separate Book Yellow trafficking/slavery network.
 
@@ -149,7 +184,7 @@ Exact bond mechanism, duration, travel mechanism and unselected companions remai
 
 ## Violet Arc
 - illi's investigation traces the flow of intelligence to a still-unnamed city in the Green Domain.
-- A Yellow-ranked member of the lower nobility is identified as an informant collaborating with the ransom cartel. Their access to noble circles allows them to gather information about nobles and identify suitable kidnapping/ransom targets for the cartel.
+- A Yellow-ranked member of the landed upper nobility is identified as an informant collaborating with the ransom cartel. Their access to noble circles allows them to gather information about nobles and identify suitable kidnapping/ransom targets for the cartel.
 - The noble's identity, city, evidence, and precise investigative methods OPEN. Do not assume the noble controls the cartel.
 - The discovery provides the lead for the subsequent operation against the cartel.
 

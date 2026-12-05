@@ -1,3 +1,15 @@
+# Book Orange Green certification progression · cumulative 002
+
+[Complete recertification and Helkir score records](../EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) selects **Blue Support 77/91** and **Violet Helkir 80/91** through the companions’ contributions. Sprite and Vaelith perform all healing; Kaira personally performs none. Her earlier Day 905 Green Support 54/91 remains the historical first result, not overwritten. Nyx remains male Vaeryn and independent of Sprite. Cardsmith identity remains; credentials do not guarantee unlimited simultaneous roles or personal healing mastery. No absolute dates selected.
+
+[Sequence through tea-party opening](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md) · [Scope audit](../../../CHECKPOINTS/ORANGE_GREEN_002/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — retained in its historical scope
+
+The Green cumulative 002 selections above govern only the stated relative events, current certifications and scoped terminology corrections. Earlier pending versions are historical where explicitly superseded; all unrelated detail remains.
+
 # Dated Book Orange training · checkpoint 012
 
 Day **1718** begins White Genesis Collapse instruction at Kaira’s **City 21 Green District home**, not the palace. illi’s living-vaen housewarming gift and mentorship offer in exchange for a personally crafted Genesis Robe are selected; robe completion remains OPEN. Six daily visits run 1718–1723, followed by independent practice. No completed functional collapse or Black Vaelith bond is assigned through Day 1775; both remain Yellow Arc milestones. The later palace meeting on Day 1774 is the Vaelith encounter, not the initial lesson. [Full dated selection](../EVENTS/ORANGE_D24_AND_PORTAL.md)

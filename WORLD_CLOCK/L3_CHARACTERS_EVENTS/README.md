@@ -1,3 +1,13 @@
+# Book Orange Green cumulative 002 owners
+
+[illi Native Expression](CHARACTERS/ILLI_NATIVE_GENESIS_EXPRESSION.md) · [Accord Registry Result](EVENTS/ILLI_ACCORD_REGISTRY_CERTIFICATION.md) · [Kaira Certifications](EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) · [D06 Expedition](EVENTS/ORANGE_GREEN_D06_EXPEDITION.md)
+
+---
+
+## Earlier record — retained in its historical scope
+
+The Green cumulative 002 selections above govern only the stated relative events, current certifications and scoped terminology corrections. Earlier pending versions are historical where explicitly superseded; all unrelated detail remains.
+
 # L3 CHARACTERS EVENTS
 
 Detailed current records follow. Do not substitute the old LIVE_MODEL_001 summary.

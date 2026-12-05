@@ -200,3 +200,7 @@ Day 1637 is the shared handoff anchor, not a second Book Red ending. [Checkpoint
 - Exact return arrival of furnishings and other unspecified downtime activities.
 - Orange Arc closes on Day 1775. Yellow chronology is selected through Day 1800; internal Y-TAC events, restoration dependency and later unselected scenes remain OPEN. Green opens Day 1801 without an assigned event.
 - Exact chapter prose and dialogue.
+
+## Green cumulative 002 — relative continuation only
+
+[Relative sequence through the daughter’s tea-party opening](BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) continues after the existing Day 1801 arc boundary without assigning absolute dates. All running-day rows above remain unchanged; no new dated event is appended.

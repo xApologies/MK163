@@ -1,3 +1,13 @@
+# Book Orange Green cumulative 002 owners
+
+[Tea House Tradition](CULTURE/TEA_HOUSE_TRADITION.md)
+
+---
+
+## Earlier record — retained in its historical scope
+
+The Green cumulative 002 selections above govern only the stated relative events, current certifications and scoped terminology corrections. Earlier pending versions are historical where explicitly superseded; all unrelated detail remains.
+
 # Paper and Phase Printing · 2026-11-29
 
 [Native reed paper manufacturing](TECHNOLOGY/PAPER_MANUFACTURING.md) · [Shared-base thermal Phase Printing](TECHNOLOGY/PHASE_PRINTING.md). These are the two canonical technology owners; crop and institutional records cross-reference them.

@@ -1,3 +1,15 @@
+# Tea-house networks and rank terminology · Green cumulative 002
+
+[Complete tea-house tradition](../CULTURE/TEA_HOUSE_TRADITION.md) records the thirteenth-birthday practice, personal property, independent networks and royal participation. All six Red–Violet ranks are landed **upper nobility**; White civic appointments are landless **lower nobility**. Landless does not forbid a private residence. The Yellow-ranked Violet Arc informant is upper nobility; rank, identity and arc placement are unchanged. No new inheritance law, title or property restriction.
+
+[Scoped correction audit](../../../CHECKPOINTS/ORANGE_GREEN_002/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — retained in its historical scope
+
+The Green cumulative 002 selections above govern only the stated relative events, current certifications and scoped terminology corrections. Earlier pending versions are historical where explicitly superseded; all unrelated detail remains.
+
 # MK163 kingdom · White Awakening demographics
 
 **Author-selected social/biological distinction · 2026-11-25.** All members of the royal family are **White Awakened**; **almost all nobles** are White Awakened. Expense makes Awakening uncommon in the general population, but it is accessible to sufficiently wealthy commoners. This is kingdom-specific, not a universal AERA requirement, a legal condition of nobility or proof of noble ancestry. It supplies no new percentages, prices, age-of-Awakening rule or individual genealogies.

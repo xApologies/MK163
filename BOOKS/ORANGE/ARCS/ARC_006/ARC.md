@@ -14,7 +14,7 @@ illi’s investigation follows intelligence flows into an unnamed Green Domain c
 
 ## Principal conflict
 
-A lower noble provides access and target information to the ransom cartel.
+A Yellow-ranked landed upper noble provides access and target information to the ransom cartel.
 
 ## Major events
 
