@@ -1,3 +1,17 @@
+# Green 004 character and economic continuity
+
+Nyx male Vaeryn, approximately four feet at shoulder, rideable mount, aggressive-looking but independent family companion, not a Black Bond. Always accompanies ordinary travels; absent Orange Realm expedition because Green-native denizens cannot enter other chromatic realms (White access preserved). Black coat, dermal Genesis stripes Green/Blue/Violet male; female Red/Orange/Yellow. Earlier Day865 weight 600–700 lb at three feet; current weight open, no extrapolation canon. No local Green gateways at City39 per author. Admission objections possible; illi assures staff he is entourage. Kaira also accompanied by Black Sprite and Black Vaelith. Visual references supplied, preserve bytes.
+
+[Original Nyx visual, reused by hash](../../../PROVENANCE/WORKSHOP/CUMULATIVE_020_2026_11_11/020/VISUAL_REFERENCES/NYX_ADULT_REFERENCE.png). Artwork adds no weight or biological mechanism.
+
+[Complete author source](../../../PROVENANCE/WORKSHOP/ORANGE_GREEN_004/ORIGINAL/canon/10_CHARACTER_SOCIAL_CONTINUITY.md) · [Scoped audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — historical only where explicitly superseded
+
+Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
+
 # Nyx at the Blue capital gala
 
 On Day 865 Nyx, Kaira’s independent male Vaeryn and family, accompanies the party from Aiselle’s Blue District home and steps forward with a deep growl when Vael belittles her. His provisional size at the gala is about 600–700 lb and three feet at the shoulder. Earlier juvenile observations stand. No intervening growth curve is selected. On Day 890 an experienced aithren remarks that sleeping Nyx would make an excellent Guardian. His participation remains voluntary. He communicates with the independent Black Sprite.

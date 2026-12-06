@@ -204,3 +204,7 @@ Day 1637 is the shared handoff anchor, not a second Book Red ending. [Checkpoint
 ## Green cumulative 002 — relative continuation only
 
 [Relative sequence through the daughter’s tea-party opening](BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) continues after the existing Day 1801 arc boundary without assigning absolute dates. All running-day rows above remain unchanged; no new dated event is appended.
+
+## Cumulative 004 — Green closure remains undated
+
+[Completed relative macro schedule](BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) now ends at the palace shrug. This supersedes only the earlier linked tea-party-opening frontier; all dated rows above remain unchanged. No absolute closure date or additional daily ledger is created.

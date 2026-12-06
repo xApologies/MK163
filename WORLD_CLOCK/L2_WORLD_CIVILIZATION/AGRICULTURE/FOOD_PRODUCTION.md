@@ -1,3 +1,15 @@
+# Scoped Green 004 addition
+
+Commercial forestry on City65 Orange territory uses established growth-field anchors and enriched soil; vineyards and aromatic-leaf cultivation are possible landed enterprises. No change to food crop catalogue, nutrient requirements, acreage, yields or paper/reed process.
+
+[Full territorial record](../GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) · [Governance and forestry](COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md) · [Evidence limits](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — historical only where explicitly superseded
+
+Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
+
 # Industrial fiber reed cross-reference · 2026-11-29
 
 [The paper owner](../TECHNOLOGY/PAPER_MANUFACTURING.md) records the native immature leafless cellulose reed. Alchemist-enriched soil and an Architect-configured growth-field anchor support manual cultivation and harvest. This is an industrial fiber application of the established nutrient/growth mechanism; it does not replace food crops, alter the seventeen-slice/thirteen-crop design, land allocations or existing yield qualifications. No new crop yield or weekly harvest law is fixed.

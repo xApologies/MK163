@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "checks": 1677,
+  "failures": [],
+  "baseline": "3d04d242351ff7e9227db3345f29c5ef233d11e2",
+  "source_members": 36,
+  "publisher_hashes": 35,
+  "source_objects_reused": 20,
+  "unchanged_records": [
+    "03",
+    "04",
+    "05",
+    "06"
+  ],
+  "score_totals": [
+    54,
+    77,
+    80
+  ],
+  "d06_route_miles": "13.924806",
+  "d06_companion_rows": 774,
+  "d06_hours": 80,
+  "prior_daily_rows": 164,
+  "links_checked": 112,
+  "limits": "Macro completion, not drafted prose. No absolute dates or Blue outcomes. Existing Yellow dependency and identified evidence/attendance/geometry uncertainties remain OPEN."
+}

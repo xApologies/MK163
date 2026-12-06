@@ -1,3 +1,15 @@
+# Book Orange Green closed · cumulative 004
+
+Green’s completed macro runs through three-day City44 Tea Ring, City39 private interview/two-evening Estate Gala, City65 limited testimony, City40 and City21 workshop checks, then the palace shrug. The identified younger Green noble son is an early Blue questioning subject; admirer identity, family guilt and Blue outcomes are unselected. No new absolute dates. All prior daily rows, Day1801 boundary, certifications54/77/80, D06 timing and Yellow restoration dependency remain unchanged.
+
+[Full completed Green record](../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md) · [Relative schedule](BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) · [004 integration audit](../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — historical only where explicitly superseded
+
+Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
+
 # Current Book Orange Green · cumulative 002
 
 Green’s relative sequence now reaches the daughter’s tea-party opening in City 44: Spring Blossom Gala, Registry certification and first D06 delve for illi. illi earns Green Offensive (54); Kaira earns Blue Support (77) and Violet Helkir (80), with companion healing rather than personal healing. D06 lasts 80 hours across three 31-hour calendar days; no absolute dates are assigned. Preserve Day 1801 boundary, all prior daily rows, the OPEN Yellow restoration dependency and later Violet/White outcomes. City 67 headquarters is author knowledge only. Yellow-ranked informant is landed upper nobility.

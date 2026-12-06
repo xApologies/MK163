@@ -1,3 +1,15 @@
+# Green 004 character and economic continuity
+
+White Dust: mature domai heart/core sole ordinary White crystal source; breaking core triggers unraveling. Preserve rare incomplete-domai crystal exception from Kaira's history. Crown generally leaves Red/Orange to adventurers/noble houses, intervenes Yellow+, dominates supply without exclusive ownership; elite noble strike teams can harvest. King uses scarce material for trade, contracts, rewards; expensive and intermittently available, wealth not guarantee. Younger nobles may not yet be Awakened. No new price, frequency or yield. Preserve existing economic owners.
+
+[Complete author source](../../../PROVENANCE/WORKSHOP/ORANGE_GREEN_004/ORIGINAL/canon/10_CHARACTER_SOCIAL_CONTINUITY.md) · [Scoped audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — historical only where explicitly superseded
+
+Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
+
 > **Delta 005 current authority — integrated 2026-10-19:** Adds explicit six-class working radii and scoped Crown intervention policy; prior ontology and open non-isometric geometry remain intact. This section governs the identified changes. The complete prior record is retained after it as provenance; only explicitly superseded statements cease to govern.
 
 ## Delta 005 current integration

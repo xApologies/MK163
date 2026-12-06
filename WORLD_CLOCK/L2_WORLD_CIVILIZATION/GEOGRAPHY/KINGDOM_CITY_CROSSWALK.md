@@ -1,3 +1,15 @@
+# Scoped Green 004 addition
+
+City44 small/D06 Green dungeon; City39 large, Orange Genesis mine support, six landed territories; City65 small, selected7×7-mile footprint, regional/domain stone-block manufacture, no mine/dungeon; City40 Blue capital; City21 prime/royal capital. City67 cartel origin is author knowledge in western Green political Domain; expansion crosses the mountain pass into Blue, no Violet ransom operations yet. City39 → City65 and City65 → City40 durations remain OPEN. Political domains, urban districts and surrounding landed territories are distinct; no map boundaries or new city counts.
+
+[Full territorial record](STABILIZED_GENESIS_TERRITORIES.md) · [Governance and forestry](../AGRICULTURE/COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md) · [Evidence limits](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — historical only where explicitly superseded
+
+Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
+
 # Green cumulative 002 — scoped City 44 and City 67 references
 
 City 44 hosts the latest paid-ransom case, gala and tea-party setup; its dungeon is Green-ranked D06 / Blue Domain G03, not the corrected spoken Blue rank or this expedition’s discarded D11 label. City 67 in the western cluster is first ransom location and cartel base at author level only. No unnamed Violet Arc informant city is identified by these selections. Map colors and annotations supply no additional city count, renumbering, route distance or political inference.

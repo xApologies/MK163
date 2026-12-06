@@ -1,0 +1,146 @@
+{
+  "revision": "004",
+  "status": "GREEN_ARC_COMPLETE_MACRO",
+  "files": {
+    "README.md": {
+      "sha256": "3918fcd43529ac1f49c5f41a43caf2c004c130000a2edc12615141853d9a35fb",
+      "bytes": 532
+    },
+    "canon/01_GREEN_ARC.md": {
+      "sha256": "10e51bda240f5b2eaac8788c4074d4cdffba7f6bfc800853ad71c46df0f88690",
+      "bytes": 6665
+    },
+    "canon/02_TEA_HOUSE_TRADITION.md": {
+      "sha256": "ddda6bd73ce4fba0115d2da78b98cd1e5234faa4e870718f55cb812bfc8ec27b",
+      "bytes": 5056
+    },
+    "canon/03_ILLI_NATIVE_EXPRESSION.md": {
+      "sha256": "ed7e163e4e68d35dea6affeeb0fda894fa81b242429b3c4f534dc5eb2c149a31",
+      "bytes": 2499
+    },
+    "canon/04_ACCORD_REGISTRY_RESULT.md": {
+      "sha256": "23fc4200cf618c3506a5f2197b44936caa5f05bbd7d661881138151350d270d4",
+      "bytes": 1593
+    },
+    "canon/05_KAIRA_CERTIFICATIONS.md": {
+      "sha256": "e4d3ff09c01f22d821050f84f88e6649d739bb0a8b32b0b1b3cd78ec5fda2170",
+      "bytes": 2249
+    },
+    "canon/06_D06_EXPEDITION.md": {
+      "sha256": "f6be55760ceb96bb333c86637e88c20fbb3bb79a90f0b1f26712f590fa597a67",
+      "bytes": 1898
+    },
+    "canon/07_STABILIZED_TERRITORIES.md": {
+      "sha256": "88b8cad9af86bd0219807cc8bd610a4e1e710477edc425165be5c06bb3130b20",
+      "bytes": 2067
+    },
+    "canon/08_RANSOM_EVIDENCE.md": {
+      "sha256": "8a68946d11f576e058f51b4e0ecf7aaa9acac58b90e95e7deebafa63e76e5398",
+      "bytes": 2999
+    },
+    "canon/09_CIVILIZATION_AND_FORESTRY.md": {
+      "sha256": "071c28531dde24776fa3831089bbf126071fc991ac0b1eae486210aa7f5d4854",
+      "bytes": 1678
+    },
+    "canon/10_CHARACTER_SOCIAL_CONTINUITY.md": {
+      "sha256": "221f1a2f591c351c3dbad3e4c591fe6e0d97b8a3e9f1563645aa5efc56b4bce1",
+      "bytes": 2336
+    },
+    "executable.md": {
+      "sha256": "8fad219b2f2f564f94e8c292bd44e19fcf81e4ac67f1b378fc85b16c50dbde1f",
+      "bytes": 2984
+    },
+    "provenance/002_executable_historical.md": {
+      "sha256": "1b11b4409805aa17a5974e2e1571803f63ed44c08ecd6bfffd45db72d2d0d2f5",
+      "bytes": 5159
+    },
+    "provenance/002_manifest_historical.json": {
+      "sha256": "ec9643c2b3bac275e7951e0d5ca46760a1de2b09e802afb2663841aae7b4b6ed",
+      "bytes": 3759
+    },
+    "provenance/003/README.md": {
+      "sha256": "5048ca3836c7917841b49583e9aab8602e564c877415341a9c7fafc69928e77c",
+      "bytes": 480
+    },
+    "provenance/003/canon/01_GREEN_ARC.md": {
+      "sha256": "4492f12fa52526e3cd13432326aa5906ce12c5d0d4acdde448c6e1bc2cf4e61e",
+      "bytes": 6049
+    },
+    "provenance/003/canon/08_RANSOM_EVIDENCE.md": {
+      "sha256": "a19e2c4bd9a11d4f4e880e37796f36e68e3ec737acdd8d95e28415c5e027db4f",
+      "bytes": 1455
+    },
+    "provenance/003/canon/10_CHARACTER_SOCIAL_CONTINUITY.md": {
+      "sha256": "5a46b5c98a18178dfff0b192ca0ce4c75ecadb911aaac829b068bc009de5eeb4",
+      "bytes": 2336
+    },
+    "provenance/003/executable.md": {
+      "sha256": "7d572064fd472d39bcac95a46d2e71d99aae389dc967906c0ad079fb5b0823b3",
+      "bytes": 3845
+    },
+    "provenance/003/manifest.json": {
+      "sha256": "bfdd9e69b619489c3810848d0036d8521c702af9a995fab47822b4fd23dd8a30",
+      "bytes": 4383
+    },
+    "references/Cartel - KR.jpg": {
+      "sha256": "fa22f5029684e2f04af2aa635c9f4874333627d09af364387887b879fc344872",
+      "bytes": 2684908
+    },
+    "references/City Locations - Kingdom 1 C 4K(1).png": {
+      "sha256": "9f18e835a4965dbbe94fc2026c89364d68669e834f977ea8736708fed08fb34e",
+      "bytes": 11830483
+    },
+    "references/D06/MK163_BLUE_DOMAIN_COMPANION_001/companions/D06/COMPANION.md": {
+      "sha256": "1780cfb373a05facf8990204b425ae52d208643080a186ffef341a42b1a07e61",
+      "bytes": 1418782
+    },
+    "references/D06/MK163_BLUE_DOMAIN_COMPANION_001/companions/D06/data/environment_nodes_001.csv": {
+      "sha256": "41b1793bdad89e647c78da89c7264ffe3592edf45c5520a796cd82164e2b6de4",
+      "bytes": 697166
+    },
+    "references/D06/MK163_BLUE_DOMAIN_COMPANION_001/companions/D06/data/environment_passages_001.csv": {
+      "sha256": "1317d8ebbd6a4547fcf91651d84fa9d57e0e9df6edfa9c59ec2e0616fab9dcc3",
+      "bytes": 608362
+    },
+    "references/D06/MK163_BLUE_DOMAIN_COMPANION_001/companions/D06/data/environment_regions_001.csv": {
+      "sha256": "e80a01fe95914e03d50efd230bb0e1ccc41ca7679f9d23d8830cb25246f628f2",
+      "bytes": 26728
+    },
+    "references/D06/MK163_D06_ATLAS_001/config/dungeon_spec.json": {
+      "sha256": "719bec578706ec8591fee085a8cdf48a085eabf2e148ca3291cb876c9458380f",
+      "bytes": 3777
+    },
+    "references/D06/MK163_D06_ATLAS_001/data/dungeon_graph.json": {
+      "sha256": "dad6e6860e56ff9ffd64875a1b7fb17a7f8c9b0b6ebbfa98f3a1e4d8b456c405",
+      "bytes": 543718
+    },
+    "references/D06/MK163_D06_ATLAS_001/data/edges.csv": {
+      "sha256": "bab9b4e5330dcfe33ec1c0a083c144396bef2a13b846f75f45d01624e72b2783",
+      "bytes": 125073
+    },
+    "references/D06/MK163_D06_ATLAS_001/data/nodes.csv": {
+      "sha256": "fd50d187417b476049b01c6b5488a4bcc2c8f93572cbc287fea71267a3bf45dc",
+      "bytes": 38735
+    },
+    "references/D06/MK163_D06_ATLAS_001/provenance/method_reference/reference/blue_capital/data/dungeon_graph.json": {
+      "sha256": "2f5139f399f48a62f5ee0f3eff9e05f4ff9a89badecd9841305855ef2651f4f2",
+      "bytes": 766955
+    },
+    "references/D06/MK163_D06_ATLAS_001/provenance/method_reference/reference/blue_capital/data/edges.csv": {
+      "sha256": "2ff18481c9ab03ee6194a29d5ba7fa414c15a506ffb07f092da0e0a7e6761100",
+      "bytes": 175600
+    },
+    "references/D06/MK163_D06_ATLAS_001/provenance/method_reference/reference/blue_capital/data/nodes.csv": {
+      "sha256": "3dc4326943366f7ea41a53d62d1901e6c01e803ff0035a611c64fd73689e4bf2",
+      "bytes": 53555
+    },
+    "references/character/8E4FB0CD-16BD-455F-A2A5-7A0074C7C988(7).PNG": {
+      "sha256": "b31358400427658529667502331dc2d3849509f1594f4b3e751c15c919e42797",
+      "bytes": 1311143
+    },
+    "references/character/909D0A9B-0E03-47CE-911B-075E72332D71.webp": {
+      "sha256": "da0f556a3a0f68e874094edaa2450676eb638daa2457ff0cc0abbb0fc22671fb",
+      "bytes": 124584
+    }
+  }
+}

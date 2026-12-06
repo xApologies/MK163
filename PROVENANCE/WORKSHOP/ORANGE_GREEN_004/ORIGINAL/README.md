@@ -1,0 +1,2 @@
+# MK163 Book Orange — Green Arc COMPLETE | cumulative 004
+Full cumulative macro-outline package, not drafted prose. Includes all 003 individual assets and canon, updated controlling outline/evidence, civilization and character additions, original visual references, historical instructions and manifests. Start with executable.md. No nested archives. No new absolute dates or daily ledger. Existing D06 relative expedition timing retained. Green closes at palace shrug; Blue not drafted. Repository integration not yet performed.

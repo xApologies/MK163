@@ -1,3 +1,9 @@
+# Current stabilized territory standards — cumulative 004
+
+[The territorial owner](../GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) selects small/large/capital radii of 80/130/200 miles and net surrounding-land shares. The older roughly 200-mile large-city radius below is explicitly an inherited MK147 example, not the current MK163 standard. Existing road, security and transport mechanisms remain unchanged; no universal travel speed or redrawn borders.
+
+---
+
 # Urban transport and animal livery · current Green workshop
 
 Authority: Author-approved Green Arc workshop, 2026-11-12.

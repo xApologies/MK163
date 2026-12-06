@@ -1,3 +1,15 @@
+# Scoped Green 004 addition
+
+City65 commercial forestry applies existing engineered local anchors and Alchemist-enriched soil to cyclic planting/growth/harvesting/replanting. This is living-tree growth, distinct from elemental stone/material growth. The natural velis versus artificial analogue distinction remains unchanged; no rate, yield, new geometry or upstream rule.
+
+[Full territorial record](../GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) · [Governance and forestry](../AGRICULTURE/COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md) · [Evidence limits](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — historical only where explicitly superseded
+
+Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
+
 # Bounded industrial agriculture application · 2026-11-29
 
 [Reed agriculture for ordinary paper](../TECHNOLOGY/PAPER_MANUFACTURING.md) uses an Architect-configured engineered growth-field anchor with Alchemist-enriched soil. “Engineered growth-field velis” in the supplied process names the artificial analogue; natural velis ontology and the physical ru’ne/field distinction remain unchanged. This does not alter regional stabilization, universal operations or upstream AERA.

@@ -1,0 +1,28 @@
+# Orange Green cumulative 004 — reverse semantic audit
+
+Integration baseline: `3d04d242351ff7e9227db3345f29c5ef233d11e2`. The root 004 `executable.md` controls this delivery. Earlier 003 instructions/manifests are preserved historical evidence, not a second execution plan. [Owner mapping](OWNER_MAP.json) and [source mapping](../../PROVENANCE/WORKSHOP/ORANGE_GREEN_004/SOURCE_MAP.json) identify the actual destinations and reused assets.
+
+## Scoped changes and retained meaning
+
+| Topic | Previous state | Current selection and boundary |
+|---|---|---|
+| Green frontier | 002 stopped at the daughter's tea-party opening; 003 contained intermediate plans | The complete 004 macro continues through City 44, City 39, City 65, City 40 and City 21, closing at Kaira's palace shrug. This is an outlined arc, not drafted scenes. |
+| City 44 Tea Ring | General tea-house tradition and an upcoming gathering | Three-day gathering; daughter and maternal circles, charity discussions, rotating regional hosting and seven named ring cities. Five-to-eight intimate circles are typical, not legal limits or enormous branching networks. Membership does not fix attendance. |
+| City 39 | Earlier planned gala and household-retainer identification | Large city with Orange Genesis mine; pre-gala private interview and two-evening Estate Gala. The recognizable visitor is the younger son of a Green noble. This replaces the retainer proposal, not the later Violet informant. |
+| Knowledge and guilt | No investigative clue assigned at the 002 frontier | Full City 44, City 39 and City 65 evidence now selected. Author locations and cartel geography are distinct from illi's knowledge. Affluent captivity, accents, land and commodities support hypotheses; they do not prove every landowner guilty. |
+| City 65 | Unselected later investigation | Small stone-manufacturing city; private interview with a seventeen-year-old Yellow noble's son. Limited testimony identifies an affluent setting overlooking Orange-territory forestry. No additional alias, heraldry, visitor, political conversation or Masquerade clue. |
+| Green ending / Blue boundary | Green unfinished | City 40 and City 21 workshop checks precede palace closure; no separate Registry check. Familiar silent look and shrug, not fear, apology or spoken reprimand. Blue has an early questioning subject only, with no selected testimony, guilt or outcome. |
+| Stabilized territory | Provisional source radii and incomplete allocation | Small/large/capital radii 80/130/200 miles and full shares are selected. Shares apply to surrounding area after subtracting urban footprint, not urban districts. Borders and net-area conditions remain open where inputs are unknown. |
+| City classification | 003 deferred other classifications | 004 selects City 39 large; City 65 small with 7×7-mile urban footprint; City 21 prime/royal capital. City 44's illustrative 7×7 footprint remains provisional. Generic urban-size examples do not fix every city's footprint. |
+| Forestry/governance | Established architecture, growth and soil mechanisms | City 65 forestry applies engineered growth anchors and enriched soil to cyclic tree cultivation. Stone growth differs from living-tree growth. Land grants, leases and taxes gain no invented rates or new legal instruments. |
+| Nyx and social state | Prior juvenile and Day 865 observations | Later roughly four-foot male Vaeryn; ordinary-travel companion, absent the Orange Realm expedition. Preserve earlier three-foot/600–700 lb observation, independent agency, sex-associated stripe ranges and unknown current weight. Kaira remains a commoner; admirer is not automatically the identified suspect. |
+| White material | Existing domai and scarcity economy | Reaffirm mature White core, incomplete-domai exception, progressive unraveling, Yellow+ Crown response, nonexclusive supply dominance and intermittent availability. Younger nobles not yet Awakened fit “almost all nobles”; all royals remain White Awakened. No price or yield change. |
+| Enterprise | Three sites, twenty smiths | Preserve City 52/4, City 40/8, City 21/8; selected capacities remain bounded. City 40 monthly 24 and combined 60 are extrapolations, not newly fixed output or sales. |
+
+## Reverse preservation checks
+
+The complete supplied records 03–06 are unchanged from the preserved 002 source bytes. Existing illi repertoire and source-status limits, station arrays 54/77/80, floor ranks Green/Blue/Violet, Kaira's historical Day 905 result, D06 route and 80-hour relative schedule continue to govern. Preserve the active exact distance 13.924806 miles and correct two-decimal rounding 13.92; supplied 13.93 and earlier 13.94 remain historical approximations. No new expedition, encounter count, Green-stratum entry or natural dust deposit is introduced.
+
+Every source 10 paragraph is routed to its appropriate owner: Nyx/Vaeryn, Kaira, currency/domai, terminology in active Green prose, and chainmail enterprise. Source bytes and images remain evidence; artwork establishes no new weight, anatomy or ability. Active beverage spelling is `abecca`; the source's “a abecca” receives grammar-only “an abecca.” Original quotations remain preserved.
+
+The relative ledger extends only its macro ordering. Day 1801 remains the opening anchor; dated rows through 1800, Book Red, Yellow's restoration/Binding dependency, later Violet/White outcomes, Genesis System allocations, paper/Phase Printing and upstream repositories remain unchanged. The current Green arc link now targets the explicit `green-arc-current` anchor instead of stale historical content. [Validation results](VALIDATION.json) report mechanical checks; [OPEN items](OPEN_ITEMS.md) bound the unresolved design and evidence.

@@ -1,3 +1,15 @@
+# Scoped Green 004 addition
+
+Standard stabilized radii are small80, large130, capital200 miles, distinct from urban dimensions. Small cities have three Red/Orange/Yellow landed territories; large and capital six. City44 small; City39 large with Orange Genesis mine; City65 small, selected7×7-mile footprint, regional/domain stone-block manufacturing and no mine/dungeon; City40 Blue capital; City21 prime/royal capital. Other exact footprints/classifications are not inferred from maps. Prior generic urban-size examples remain approximate.
+
+[Full territorial record](../GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) · [Governance and forestry](../AGRICULTURE/COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md) · [Evidence limits](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — historical only where explicitly superseded
+
+Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
+
 # Crown settlement hierarchy and generations of development
 
 **Project:** MK163  

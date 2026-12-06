@@ -1,3 +1,17 @@
+# Scoped Green 004 addition
+
+White lower noble is landless civic administrator (may own private residence); landed nobles administer respective chromatic urban districts, collect residential/commercial property taxes, maintain district and support White administrator. Nobility and extramural land grants reward service. Extramural landowners may lease land/estates, collect property taxes, grow trees/vineyards or develop independent enterprises. City economic specialization does not dictate territorial enterprises. No new tax rates or legal instruments.
+
+Young nobles may not yet be Awakened; this qualifies individual access without changing all royals / almost all nobles being White Awakened. No numerical age rule. [Net territory shares](../GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) and the existing Tea House owner govern the selected territorial and social systems.
+
+[Full territorial record](../GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) · [Governance and forestry](../AGRICULTURE/COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md) · [Evidence limits](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — historical only where explicitly superseded
+
+Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
+
 # Tea-house networks and rank terminology · Green cumulative 002
 
 [Complete tea-house tradition](../CULTURE/TEA_HOUSE_TRADITION.md) records the thirteenth-birthday practice, personal property, independent networks and royal participation. All six Red–Violet ranks are landed **upper nobility**; White civic appointments are landless **lower nobility**. Landless does not forbid a private residence. The Yellow-ranked Violet Arc informant is upper nobility; rank, identity and arc placement are unchanged. No new inheritance law, title or property restriction.

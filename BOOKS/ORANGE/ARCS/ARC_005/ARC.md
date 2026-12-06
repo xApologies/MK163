@@ -10,7 +10,7 @@ Continue the kingdom-wide investigation alongside local Support contracts.
 
 ## Entry state
 
-Kaira travels with illi’s royal entourage. Unspecified dates, locations and incidental circumstances remain OPEN.
+Following Green’s palace-shrug closure, the younger Green noble son recognized at the second City39 gala evening is an early questioning subject. No questioning dialogue, evidence, confession, guilt or outcome is selected. Kaira travels with illi’s royal entourage. Unspecified dates, locations and incidental circumstances remain OPEN.
 
 ## Principal conflict
 
@@ -31,3 +31,5 @@ No permanent vaelum or single fixed dungeon is selected; the investigation conti
 ## Status
 
 Outlined at macro level. Chapters, dialogue, calendar dates and unselected scene realization remain OPEN.
+
+[Green evidence and Blue questioning boundary](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md)

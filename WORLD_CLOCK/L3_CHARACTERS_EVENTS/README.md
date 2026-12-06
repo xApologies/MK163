@@ -1,3 +1,13 @@
+# Cumulative 004 additions
+
+[Green ransom evidence](EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md)
+
+---
+
+## Earlier record — historical only where explicitly superseded
+
+Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
+
 # Book Orange Green cumulative 002 owners
 
 [illi Native Expression](CHARACTERS/ILLI_NATIVE_GENESIS_EXPRESSION.md) · [Accord Registry Result](EVENTS/ILLI_ACCORD_REGISTRY_CERTIFICATION.md) · [Kaira Certifications](EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) · [D06 Expedition](EVENTS/ORANGE_GREEN_D06_EXPEDITION.md)

@@ -1,3 +1,15 @@
+# Scoped Green 004 addition
+
+Green now closes with accumulated evidence supporting cooperation by certain noble houses, not guilt of all landowners. City44 Red-territory captivity and City39 Green-territory captivity are author locations; testimony and illi’s inference are separately recorded. City65 Orange-territory estate has limited testimony. City39 second-evening voice recognition identifies younger Green noble son, replacing retainer proposal, not the unrelated admirer. City67 origin and no Violet operations remain author knowledge; later Yellow-ranked landed informant and specific-cartel dismantling remain Violet/White outcomes.
+
+[Full territorial record](../GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) · [Governance and forestry](../AGRICULTURE/COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md) · [Evidence limits](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — historical only where explicitly superseded
+
+Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
+
 # Initial Green investigation · cumulative 002
 
 The first ransom occurred in City 67, western cluster; this cartel is based there as author knowledge, not automatically known to the Crown. The latest case is the returned daughter in City 44, associated with Green Dungeon D06 / Blue Domain G03. This supersedes the older generic Green Domain placement for that initial case only. The later Yellow-ranked landed upper-noble informant remains unnamed in the Green Domain and is not presumed cartel leader. No new clue or testimony is assigned at the tea-party opening. All later outcomes and separate trafficking networks remain unchanged.

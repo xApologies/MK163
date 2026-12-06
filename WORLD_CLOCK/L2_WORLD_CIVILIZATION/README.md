@@ -1,3 +1,13 @@
+# Cumulative 004 additions
+
+[Stabilized territories](GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) · [Commercial forestry](AGRICULTURE/COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md) · [Tea Rings](CULTURE/TEA_HOUSE_TRADITION.md)
+
+---
+
+## Earlier record — historical only where explicitly superseded
+
+Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
+
 # Book Orange Green cumulative 002 owners
 
 [Tea House Tradition](CULTURE/TEA_HOUSE_TRADITION.md)

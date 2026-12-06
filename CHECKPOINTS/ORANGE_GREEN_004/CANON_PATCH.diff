@@ -1,0 +1,624 @@
+diff --git a/.gitattributes b/.gitattributes
+index 30d88e2..518e0fe 100644
+--- a/.gitattributes
++++ b/.gitattributes
+@@ -221,3 +221,8 @@ CHECKPOINTS/BLACKSTONE_CURRICULUM_V5_1/TEACHING_PATCH.diff -text -whitespace
+ /PROVENANCE/WORKSHOP/ORANGE_GREEN_002/*.json text eol=lf
+ /CHECKPOINTS/ORANGE_GREEN_002/*.json text eol=lf
+ /CHECKPOINTS/ORANGE_GREEN_002/CANON_PATCH.diff -text -whitespace
++
++/PROVENANCE/WORKSHOP/ORANGE_GREEN_004/ORIGINAL/** -text -whitespace
++/PROVENANCE/WORKSHOP/ORANGE_GREEN_004/*.json text eol=lf
++/CHECKPOINTS/ORANGE_GREEN_004/*.json text eol=lf
++/CHECKPOINTS/ORANGE_GREEN_004/CANON_PATCH.diff -text -whitespace
+diff --git a/AGENTS.md b/AGENTS.md
+index 3ade0b5..785fa77 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -1,3 +1,15 @@
++# Book Orange Green closed · cumulative 004
++
++Green’s completed macro runs through three-day City44 Tea Ring, City39 private interview/two-evening Estate Gala, City65 limited testimony, City40 and City21 workshop checks, then the palace shrug. The identified younger Green noble son is an early Blue questioning subject; admirer identity, family guilt and Blue outcomes are unselected. No new absolute dates. All prior daily rows, Day1801 boundary, certifications54/77/80, D06 timing and Yellow restoration dependency remain unchanged.
++
++[Full completed Green record](BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md) · [Relative schedule](CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) · [004 integration audit](CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Current Book Orange Green · cumulative 002
+ 
+ Green’s relative sequence now reaches the daughter’s tea-party opening in City 44: Spring Blossom Gala, Registry certification and first D06 delve for illi. illi earns Green Offensive (54); Kaira earns Blue Support (77) and Violet Helkir (80), with companion healing rather than personal healing. D06 lasts 80 hours across three 31-hour calendar days; no absolute dates are assigned. Preserve Day 1801 boundary, all prior daily rows, the OPEN Yellow restoration dependency and later Violet/White outcomes. City 67 headquarters is author knowledge only. Yellow-ranked informant is landed upper nobility.
+diff --git a/BOOKS/ORANGE/ARCS/ARC_004/ARC.md b/BOOKS/ORANGE/ARCS/ARC_004/ARC.md
+index 526ed23..c00d323 100644
+--- a/BOOKS/ORANGE/ARCS/ARC_004/ARC.md
++++ b/BOOKS/ORANGE/ARCS/ARC_004/ARC.md
+@@ -18,13 +18,13 @@ Repeated noble kidnapping and ransom cases require discreet investigation. City
+ 
+ ## Major events
+ 
+-Spring Blossom Gala → invitation to the daughter’s own tea house → approximately a week and a half of downtime → Registry examinations and recruitment → D06 upper Yellow delve → tea party. Tentative hangover/recovery beats stay tentative; no new dates, chapters or dialogue. [Complete cumulative 002 record](../../BOOK_MACRO_OUTLINE.md) preserves every supplied detail. [Relative ledger](../../../../CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) records ordering without absolute assignments.
++Spring Blossom Gala → invitation → approximate downtime → Registry examinations/recruitment → D06 upper Yellow delve → three-day City44 Tea Ring → City39 Estate Gala → City65 private interview → City40/City21 workshop checks → palace shrug closure. Tentative hangover/recovery beats stay tentative; no new dates, chapters or dialogue. [Complete controlling cumulative 004 record](../../BOOK_MACRO_OUTLINE.md) preserves every supplied detail. [Relative ledger](../../../../CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) records ordering without absolute assignments.
+ 
+-[Complete author-selected Green Arc record](../../BOOK_MACRO_OUTLINE.md#green-arc) owns all supplied details, qualifications and exclusions. This contract is navigation in addition to that full record; no omitted scene is implied.
++[Complete author-selected Green Arc record](../../BOOK_MACRO_OUTLINE.md#green-arc-current) owns all supplied details, qualifications and exclusions. This contract is navigation in addition to that full record; no omitted scene is implied.
+ 
+ ## Exit state
+ 
+-Current writing position is the daughter’s tea-party opening after the gala, certifications and D06 delve. Dungeon stories and new credentials offer social rapport; no clue or testimony is assigned. Green remains unfinished and no later investigative result is advanced.
++Green closes at the City21 palace: illi recounts her first delve, the King silently looks toward Kaira, and Kaira casually shrugs. The completed relative investigation supports a hypothesis of cooperation by certain noble houses, not general noble guilt. City39’s identified younger Green noble son is an early Blue questioning subject; no Blue outcome is selected.
+ 
+ ## Dependencies
+ 
+@@ -32,6 +32,8 @@ Current writing position is the daughter’s tea-party opening after the gala, c
+ 
+ ## Status
+ 
+-Outlined at macro level. The Day 1801 opening anchor remains; cumulative 002 selects the relative sequence through tea-party opening only. Absolute dates, chapters, dialogue and unselected scene realization remain OPEN. [Yellow closure owner](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md).
++Outlined at macro level. The Day 1801 opening anchor remains; cumulative 004 completes the relative macro sequence through the palace shrug. Blue is next, not drafted. Absolute dates, chapters, dialogue and unselected scene realization remain OPEN. [Yellow closure owner](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md).
+ 
+ [Tea House Tradition](../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/CULTURE/TEA_HOUSE_TRADITION.md) · [illi Native Expression](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/ILLI_NATIVE_GENESIS_EXPRESSION.md) · [Accord Registry Result](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ILLI_ACCORD_REGISTRY_CERTIFICATION.md) · [Kaira Certifications](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) · [D06 Expedition](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_D06_EXPEDITION.md)
++
++[Full testimony and inference limits](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Territorial allocation](../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) · [Scoped supersessions](../../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
+diff --git a/BOOKS/ORANGE/ARCS/ARC_005/ARC.md b/BOOKS/ORANGE/ARCS/ARC_005/ARC.md
+index 0d90508..472649e 100644
+--- a/BOOKS/ORANGE/ARCS/ARC_005/ARC.md
++++ b/BOOKS/ORANGE/ARCS/ARC_005/ARC.md
+@@ -10,7 +10,7 @@ Continue the kingdom-wide investigation alongside local Support contracts.
+ 
+ ## Entry state
+ 
+-Kaira travels with illi’s royal entourage. Unspecified dates, locations and incidental circumstances remain OPEN.
++Following Green’s palace-shrug closure, the younger Green noble son recognized at the second City39 gala evening is an early questioning subject. No questioning dialogue, evidence, confession, guilt or outcome is selected. Kaira travels with illi’s royal entourage. Unspecified dates, locations and incidental circumstances remain OPEN.
+ 
+ ## Principal conflict
+ 
+@@ -31,3 +31,5 @@ No permanent vaelum or single fixed dungeon is selected; the investigation conti
+ ## Status
+ 
+ Outlined at macro level. Chapters, dialogue, calendar dates and unselected scene realization remain OPEN.
++
++[Green evidence and Blue questioning boundary](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md)
+diff --git a/BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md b/BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md
+index eadf6fb..a5e9c4f 100644
+--- a/BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md
++++ b/BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md
+@@ -1,3 +1,43 @@
++<a id="green-arc-current"></a>
++
++# Book Orange Green — completed macro, cumulative 004
++
++Green is **closed at the palace shrug**; Blue is next, with an early questioning subject only and no selected questioning result. No new absolute dates or daily ledger; Day 1801 remains the existing opening boundary. This is an outlined arc, not drafted prose.
++
++# Book Orange — Green Arc cumulative macro outline
++Stable ID MK163-ORANGE-ARC-004. Author-selected working continuity, not drafted scenes.
++
++## Entry and investigation
++Preserve existing Yellow closure, Black Sprite and Black Vaelith bonds, and existing Day 1801 arc boundary; do not assign any new scene to a date. The Crown has a preliminary ledger of repeated noble kidnappings and paid ransoms. First ransom occurred in City 67, western cluster; cartel is based there (author-level knowledge, not automatically Crown knowledge). Latest kidnapping occurred in City 44, associated with a GREEN dungeon (supersedes spoken Blue correction). The daughter has returned after ransom payment, not rescue. illi is a non-governing royal free to act for the Crown; Kaira accompanies her as friend. Avoid public interrogation that would disclose the investigation. Green Arc should uncover noble involvement in a network facilitating the cartel; specific discoveries are recorded below; full network and mechanism remain open. Do not prematurely resolve Violet Arc informant or White Arc cartel operation.
++
++## Relative sequence only
++1. Travel to City 44 under genuine public pretext of attending Spring Blossom Gala, celebrating full bloom of a particular tree. Spring starts in Aelora; tree identity, biology and exact gala date open. Kaira's Green tournament placement and companions (Nyx, Black Sprite, Black Vaelith) provide social context, not automatic invitations or noble status.
++2. Gala and aristocratic introductions. illi circuitously secures invitation for herself and Kaira to tea party hosted by recently kidnapped daughter at her own tea house. Mother organizes public demonstration of continued family power and stability after kidnapping. Royal attendance adds prestige, not endorsement or membership in hostess's network.
++3. Downtime of roughly a week and a half before tea party (approximate planning interval, not fixed dates). Possible next-morning hangover and Black Vaelith recovery are tentative beats. Kaira takes illi to Green Dungeon staging area, her familiar community. illi has never entered a dungeon; ordinarily royal duties/entourage limit this experience. Here she has freedom to explore. She wants professional Transductionist rating.
++4. illi takes Offensive Specialist examination (Green, 54/91) while Kaira retakes Support (Blue, 77/91). Kaira observes Vaelith sustainment and restoration of allied manifolds. illi emerges exhilarated and encourages Kaira to take Helkir; Sprite and Vaelith jointly earn Violet, 80/91, without Kaira personally healing. See certification addendum.
++5. illi wants her first delve. At Registry desk they find a newer group seeking environmental Support, distinct from its combat-oriented Support and dedicated healer. They register interest; leader returns later that day. They enjoy an abecca, explore staging community, visit Genesis Card shop (Kaira's continuing professional curiosity), then return at allotted time. Assistant directs leader to them; brief interview, both accepted on credentials and excitement of royal participation. Departure approximately two days later.
++6. D06 (Blue Domain G03, Green Dungeon), short upper Yellow expedition, group coordination and harvesting to offset costs. Three relative calendar days, 80 elapsed hours, entry 09:00 day 1, exit 27:00 day 3. See expedition ledger. No Green stratum entry.
++7. Daughter’s tea party follows the expedition; see completed sequence below.
++
++Book Orange thematic emphasis: Kaira's exposure to affluent and aristocratic society, contrasted with Book Red identity discovery. Not a new official title.
++
++
++
++## Completed macro sequence — revision 004 (controlling)
++City 44: small city, Red/Orange/Yellow districts, D06 Green Dungeon. Three-day Tea Ring gathering follows the delve. Girls discuss dungeon and credentials, charities and friendships; mothers discuss trade and social affairs. Regional ring cities 44,51,68,47,73,39,40; known ransom overlap 44,39,40. Attendance ambiguity remains: seven ring cities versus earlier eight attendees including visitors; do not invent roster. Young women roughly 20–26; Kaira approaching 27, illi roughly 32 conditional on earlier age; exact ages open. illi interviews returned daughter (08), then encourages City39 mother to host a broad two-day Estate Gala on fifth/sixth weekdays. 
++City44 → City39: one day by spatial corridor caravan, morning departure, late afternoon/early evening arrival. No universal speed or exact mileage fixed. City39 large, supports Orange Genesis mine, six landed territories. Couple of days leisure: temporary stay, Genesis Card and raeon shops, abecca, possible dinner, city exploration. Before gala, private visit to second returned daughter with mother present; interview yields four primary clues (08). Gala first evening ordinary social festivities; Kaira, Nyx, Black Sprite, Black Vaelith and illi attract attention. Young noble son falls for Kaira, follows her around seeking conversation; she quietly rebuffs him, illi gleefully participates at friend's expense. Second evening returned daughter recognizes voice of younger son of Green noble, discreetly informs illi. No public confrontation. This son is an early Blue Arc questioning subject; do not conflate him with admirer absent author selection. City39 concludes.
++City65: small ordinary manufacturing city, grows stone blocks for regional/domain supply; no mine or dungeon. Arrival day settle temporary residence; next day private home visit, no gala or tea party. Victim is 17-year-old Yellow noble's son, returned after ransom. Held on Orange territory at estate overlooking lumber operation. Frightened, little further testimony; illi frustrated but sees accumulated pattern. No new alias, heraldry, visitor or overheard political conversation. See 08 and 09.
++Return City65 → City40 (Blue capital): Kaira checks eight-smith chainmail robe operation. City40 → City21 prime/royal capital via King's Highway gate, direct passage. No fixed duration of City40 stay or City65 travel. On arrival illi meets father; Kaira checks eight-smith Yellow District workshop first, no Accord Registry visit, then palace. Attendants direct her to ongoing meeting per illi's note in case Kaira can add evidence. She enters while illi animatedly recounts first dungeon delve. King baffled, silently looks at Kaira as if 'you're responsible for this'; Kaira casually shrugs. Their familiar working/social relationship stems from King's recurring fifth-weekday (Aithen) raeon games. No fear, apology or spoken reprimand. This beat closes Green Arc. Blue begins later; no absolute closure date or daily ledger.
++
++
++[Tea Rings](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/CULTURE/TEA_HOUSE_TRADITION.md) · [Complete evidence and knowledge boundaries](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Stabilized territories](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) · [Civilization and forestry](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/AGRICULTURE/COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md) · [Relative macro schedule](../../CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) · [004 integration audit](../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md). The full current source supersedes the old 002 unfinished frontier below; Yellow’s restoration/Binding dependency and later Violet/White outcomes remain unchanged.
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Current Book Orange Green — cumulative 002
+ 
+ Current writing position: the returned noble daughter’s **tea-party opening**. No testimony, investigative clue, drafted scene, resolved investigation or absolute date is added. Existing Day 1801 boundary and every dated row through 1800 remain unchanged. The source’s City 44 / Blue Domain G03 Green Dungeon selects the initial destination, superseding the older generic Green Domain initial destination only; the later unnamed Green Domain Violet informant remains.
+@@ -13,7 +53,7 @@ Preserve existing Yellow closure, Black Sprite and Black Vaelith bonds, and exis
+ 2. Gala and aristocratic introductions. illi circuitously secures invitation for herself and Kaira to tea party hosted by recently kidnapped daughter at her own tea house. Mother organizes public demonstration of continued family power and stability after kidnapping. Royal attendance adds prestige, not endorsement or membership in hostess's network.
+ 3. Downtime of roughly a week and a half before tea party (approximate planning interval, not fixed dates). Possible next-morning hangover and Black Vaelith recovery are tentative beats. Kaira takes illi to Green Dungeon staging area, her familiar community. illi has never entered a dungeon; ordinarily royal duties/entourage limit this experience. Here she has freedom to explore. She wants professional Transductionist rating.
+ 4. illi takes Offensive Specialist examination (Green, 54/91) while Kaira retakes Support (Blue, 77/91). Kaira observes Vaelith sustainment and restoration of allied manifolds. illi emerges exhilarated and encourages Kaira to take Helkir; Sprite and Vaelith jointly earn Violet, 80/91, without Kaira personally healing. See certification addendum.
+-5. illi wants her first delve. At Registry desk they find a newer group seeking environmental Support, distinct from its combat-oriented Support and dedicated healer. They register interest; leader returns later that day. They enjoy a Becca, explore staging community, visit Genesis Card shop (Kaira's continuing professional curiosity), then return at allotted time. Assistant directs leader to them; brief interview, both accepted on credentials and excitement of royal participation. Departure approximately two days later.
++5. illi wants her first delve. At Registry desk they find a newer group seeking environmental Support, distinct from its combat-oriented Support and dedicated healer. They register interest; leader returns later that day. They enjoy an abecca, explore staging community, visit Genesis Card shop (Kaira's continuing professional curiosity), then return at allotted time. Assistant directs leader to them; brief interview, both accepted on credentials and excitement of royal participation. Departure approximately two days later.
+ 6. D06 (Blue Domain G03, Green Dungeon), short upper Yellow expedition, group coordination and harvesting to offset costs. Three relative calendar days, 80 elapsed hours, entry 09:00 day 1, exit 27:00 day 3. See expedition ledger. No Green stratum entry.
+ 7. Next narrative beat: daughter's tea party. Dungeon stories and certifications are a major social attraction. illi's enthusiasm and Kaira's experience provide rapport; no investigative clue or testimony assigned. Green Arc remains unfinished.
+ 
+diff --git a/BOOKS/ORANGE/BOOK_OVERVIEW.md b/BOOKS/ORANGE/BOOK_OVERVIEW.md
+index 812380c..118c41e 100644
+--- a/BOOKS/ORANGE/BOOK_OVERVIEW.md
++++ b/BOOKS/ORANGE/BOOK_OVERVIEW.md
+@@ -1,3 +1,15 @@
++# Book Orange Green closed · cumulative 004
++
++Green’s completed macro runs through three-day City44 Tea Ring, City39 private interview/two-evening Estate Gala, City65 limited testimony, City40 and City21 workshop checks, then the palace shrug. The identified younger Green noble son is an early Blue questioning subject; admirer identity, family guilt and Blue outcomes are unselected. No new absolute dates. All prior daily rows, Day1801 boundary, certifications54/77/80, D06 timing and Yellow restoration dependency remain unchanged.
++
++[Full completed Green record](BOOK_MACRO_OUTLINE.md) · [Relative schedule](../../CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) · [004 integration audit](../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Current Book Orange Green · cumulative 002
+ 
+ Green’s relative sequence now reaches the daughter’s tea-party opening in City 44: Spring Blossom Gala, Registry certification and first D06 delve for illi. illi earns Green Offensive (54); Kaira earns Blue Support (77) and Violet Helkir (80), with companion healing rather than personal healing. D06 lasts 80 hours across three 31-hour calendar days; no absolute dates are assigned. Preserve Day 1801 boundary, all prior daily rows, the OPEN Yellow restoration dependency and later Violet/White outcomes. City 67 headquarters is author knowledge only. Yellow-ranked informant is landed upper nobility.
+diff --git a/CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md b/CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md
+index 2abadc7..a3e6fb7 100644
+--- a/CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md
++++ b/CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md
+@@ -1,4 +1,4 @@
+-# Book Orange Green — relative continuity only
++# Book Orange Green — completed relative macro schedule
+ 
+ Existing Day 1801 is an arc boundary, not the date of a scene below. No row here is an absolute running day; the running day ledger stays through 1800. The complete macro and topic owners retain full detail.
+ 
+@@ -8,8 +8,15 @@ Existing Day 1801 is an arc boundary, not the date of a scene below. No row here
+ | G-02 | illi obtains tea invitation for herself and Kaira | Daughter hosts at her own tea house; mother projects family stability; no endorsement |
+ | G-03 | Roughly week-and-a-half downtime; staging-community visit | Approximate interval; next-morning hangover/Vaelith recovery tentative |
+ | G-04 | illi Offensive 54/Green and Kaira Support 77/Blue; reunion; Helkir 80/Violet | No examination hours; Sprite/Vaelith heal, Kaira does not |
+-| G-05 | Register interest, Becca, community and Card shop; leader interview later that day; accepted | Environmental Support distinct from combat Support and dedicated healer; no member names |
++| G-05 | Register interest, abecca, community and Card shop; leader interview later that day; accepted | Environmental Support distinct from combat Support and dedicated healer; no member names |
+ | G-06 | Departure approximately two days later; D06 relative days 1–3, 80 hours | 31-hour days, 09:00 entry/27:00 exit; no absolute-date mapping |
+-| G-07 | Daughter’s tea-party opening, stories and credentials as social attraction | Current writing position; no investigative clue, testimony or completed investigation |
++| G-07 | City44 three-day Tea Ring; daughter interview; illi encourages City39 host | Ring seven cities versus earlier eight attendees OPEN; see evidence owner for all six fragments |
++| G-08 | City44 to City39 spatial-corridor caravan, one day; couple of leisure days | Morning departure, late-afternoon/early-evening arrival; no universal speed or exact mileage |
++| G-09 | Pre-gala City39 private interview with mother; two-day Estate Gala on weekdays five/six | First evening social; second evening daughter discreetly identifies younger Green noble son; no confrontation |
++| G-10 | City65 arrival and temporary residence; next day private home interview | Seventeen-year-old Yellow noble son; limited testimony; no gala or tea party |
++| G-11 | City65 → City40 workshop check → City21 via King’s Highway gate | Stay/travel durations OPEN; City21 Yellow District workshop before palace, no separate Registry check |
++| G-12 | Palace meeting: illi recounts first delve, King silently looks at Kaira, Kaira shrugs | Green closes; familiar relationship through Aithen games; no fear, apology or spoken reprimand |
+ 
+ [Full sequence](../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md) · [Full D06 relative schedule](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_D06_EXPEDITION.md) · [Source statuses and audit](../CHECKPOINTS/ORANGE_GREEN_002/INTEGRATION_REPORT.md).
++
++[Full evidence record](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [004 supersessions](../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md). Blue follows with the identified son as early questioning subject only; no Blue testimony or outcome. Approximate character ages remain conditional, not new dated birthdays.
+diff --git a/CONTINUITY/BOOK_ORANGE_RUNNING_DAY_LEDGER.md b/CONTINUITY/BOOK_ORANGE_RUNNING_DAY_LEDGER.md
+index 601906a..e86189c 100644
+--- a/CONTINUITY/BOOK_ORANGE_RUNNING_DAY_LEDGER.md
++++ b/CONTINUITY/BOOK_ORANGE_RUNNING_DAY_LEDGER.md
+@@ -204,3 +204,7 @@ Day 1637 is the shared handoff anchor, not a second Book Red ending. [Checkpoint
+ ## Green cumulative 002 — relative continuation only
+ 
+ [Relative sequence through the daughter’s tea-party opening](BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) continues after the existing Day 1801 arc boundary without assigning absolute dates. All running-day rows above remain unchanged; no new dated event is appended.
++
++## Cumulative 004 — Green closure remains undated
++
++[Completed relative macro schedule](BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) now ends at the palace shrug. This supersedes only the earlier linked tea-party-opening frontier; all dated rows above remain unchanged. No absolute closure date or additional daily ledger is created.
+diff --git a/CONTINUITY/SERIES_STATE_AND_EVENT_LEDGER.md b/CONTINUITY/SERIES_STATE_AND_EVENT_LEDGER.md
+index 3bc2ed8..26d9560 100644
+--- a/CONTINUITY/SERIES_STATE_AND_EVENT_LEDGER.md
++++ b/CONTINUITY/SERIES_STATE_AND_EVENT_LEDGER.md
+@@ -1,3 +1,15 @@
++# Book Orange Green closed · cumulative 004
++
++Green’s completed macro runs through three-day City44 Tea Ring, City39 private interview/two-evening Estate Gala, City65 limited testimony, City40 and City21 workshop checks, then the palace shrug. The identified younger Green noble son is an early Blue questioning subject; admirer identity, family guilt and Blue outcomes are unselected. No new absolute dates. All prior daily rows, Day1801 boundary, certifications54/77/80, D06 timing and Yellow restoration dependency remain unchanged.
++
++[Full completed Green record](../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md) · [Relative schedule](BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) · [004 integration audit](../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Current Book Orange Green · cumulative 002
+ 
+ Green’s relative sequence now reaches the daughter’s tea-party opening in City 44: Spring Blossom Gala, Registry certification and first D06 delve for illi. illi earns Green Offensive (54); Kaira earns Blue Support (77) and Violet Helkir (80), with companion healing rather than personal healing. D06 lasts 80 hours across three 31-hour calendar days; no absolute dates are assigned. Preserve Day 1801 boundary, all prior daily rows, the OPEN Yellow restoration dependency and later Violet/White outcomes. City 67 headquarters is author knowledge only. Yellow-ranked informant is landed upper nobility.
+diff --git a/PROVENANCE/SOURCE_REGISTRY.json b/PROVENANCE/SOURCE_REGISTRY.json
+index 2c1a2b2..b50f7c6 100644
+--- a/PROVENANCE/SOURCE_REGISTRY.json
++++ b/PROVENANCE/SOURCE_REGISTRY.json
+@@ -742,6 +742,15 @@
+       "source_mapping": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/SOURCE_MAP.json",
+       "scope": "All six cumulative records through tea-party opening, relative continuity only; D06 sources and maps; no upstream writes.",
+       "validation": "CHECKPOINTS/ORANGE_GREEN_002/VALIDATION.json"
++    },
++    {
++      "id": "MK163_ORANGE_GREEN_CUMULATIVE_004",
++      "baseline": "3d04d242351ff7e9227db3345f29c5ef233d11e2",
++      "archive": "MK163_Orange_Green_Arc_Cumulative_004_COMPLETE.zip",
++      "archive_sha256": "9c9e777b3cbb5c632b51ebbbb6784eb2ac58f1aeb18dac3a0a332125455ad2c7",
++      "source_mapping": "PROVENANCE/WORKSHOP/ORANGE_GREEN_004/SOURCE_MAP.json",
++      "scope": "Complete Green macro through palace shrug, no new absolute dates; preserve002 exam/D06 owners and004 source/003history.",
++      "validation": "CHECKPOINTS/ORANGE_GREEN_004/VALIDATION.json"
+     }
+   ]
+ }
+diff --git a/README.md b/README.md
+index b4fb1fa..86cb7bb 100644
+--- a/README.md
++++ b/README.md
+@@ -1,3 +1,15 @@
++# Book Orange Green closed · cumulative 004
++
++Green’s completed macro runs through three-day City44 Tea Ring, City39 private interview/two-evening Estate Gala, City65 limited testimony, City40 and City21 workshop checks, then the palace shrug. The identified younger Green noble son is an early Blue questioning subject; admirer identity, family guilt and Blue outcomes are unselected. No new absolute dates. All prior daily rows, Day1801 boundary, certifications54/77/80, D06 timing and Yellow restoration dependency remain unchanged.
++
++[Full completed Green record](BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md) · [Relative schedule](CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) · [004 integration audit](CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Current Book Orange Green · cumulative 002
+ 
+ Green’s relative sequence now reaches the daughter’s tea-party opening in City 44: Spring Blossom Gala, Registry certification and first D06 delve for illi. illi earns Green Offensive (54); Kaira earns Blue Support (77) and Violet Helkir (80), with companion healing rather than personal healing. D06 lasts 80 hours across three 31-hour calendar days; no absolute dates are assigned. Preserve Day 1801 boundary, all prior daily rows, the OPEN Yellow restoration dependency and later Violet/White outcomes. City 67 headquarters is author knowledge only. Yellow-ranked informant is landed upper nobility.
+diff --git a/WORLD_CLOCK/CURRENT_MODEL_INDEX.md b/WORLD_CLOCK/CURRENT_MODEL_INDEX.md
+index f21c457..06d2bbf 100644
+--- a/WORLD_CLOCK/CURRENT_MODEL_INDEX.md
++++ b/WORLD_CLOCK/CURRENT_MODEL_INDEX.md
+@@ -1,3 +1,15 @@
++# Book Orange Green closed · cumulative 004
++
++Green’s completed macro runs through three-day City44 Tea Ring, City39 private interview/two-evening Estate Gala, City65 limited testimony, City40 and City21 workshop checks, then the palace shrug. The identified younger Green noble son is an early Blue questioning subject; admirer identity, family guilt and Blue outcomes are unselected. No new absolute dates. All prior daily rows, Day1801 boundary, certifications54/77/80, D06 timing and Yellow restoration dependency remain unchanged.
++
++[Full completed Green record](../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md) · [Relative schedule](../CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) · [004 integration audit](../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Current Book Orange Green · cumulative 002
+ 
+ Green’s relative sequence now reaches the daughter’s tea-party opening in City 44: Spring Blossom Gala, Registry certification and first D06 delve for illi. illi earns Green Offensive (54); Kaira earns Blue Support (77) and Violet Helkir (80), with companion healing rather than personal healing. D06 lasts 80 hours across three 31-hour calendar days; no absolute dates are assigned. Preserve Day 1801 boundary, all prior daily rows, the OPEN Yellow restoration dependency and later Violet/White outcomes. City 67 headquarters is author knowledge only. Yellow-ranked informant is landed upper nobility.
+diff --git a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/AGRICULTURE/FOOD_PRODUCTION.md b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/AGRICULTURE/FOOD_PRODUCTION.md
+index 75635a0..724abac 100644
+--- a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/AGRICULTURE/FOOD_PRODUCTION.md
++++ b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/AGRICULTURE/FOOD_PRODUCTION.md
+@@ -1,3 +1,15 @@
++# Scoped Green 004 addition
++
++Commercial forestry on City65 Orange territory uses established growth-field anchors and enriched soil; vineyards and aromatic-leaf cultivation are possible landed enterprises. No change to food crop catalogue, nutrient requirements, acreage, yields or paper/reed process.
++
++[Full territorial record](../GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) · [Governance and forestry](COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md) · [Evidence limits](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Industrial fiber reed cross-reference · 2026-11-29
+ 
+ [The paper owner](../TECHNOLOGY/PAPER_MANUFACTURING.md) records the native immature leafless cellulose reed. Alchemist-enriched soil and an Architect-configured growth-field anchor support manual cultivation and harvest. This is an industrial fiber application of the established nutrient/growth mechanism; it does not replace food crops, alter the seventeen-slice/thirteen-crop design, land allocations or existing yield qualifications. No new crop yield or weekly harvest law is fixed.
+diff --git a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/VAERYN.md b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/VAERYN.md
+index 34b34c7..1f8f811 100644
+--- a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/VAERYN.md
++++ b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/VAERYN.md
+@@ -1,3 +1,17 @@
++# Green 004 character and economic continuity
++
++Nyx male Vaeryn, approximately four feet at shoulder, rideable mount, aggressive-looking but independent family companion, not a Black Bond. Always accompanies ordinary travels; absent Orange Realm expedition because Green-native denizens cannot enter other chromatic realms (White access preserved). Black coat, dermal Genesis stripes Green/Blue/Violet male; female Red/Orange/Yellow. Earlier Day865 weight 600–700 lb at three feet; current weight open, no extrapolation canon. No local Green gateways at City39 per author. Admission objections possible; illi assures staff he is entourage. Kaira also accompanied by Black Sprite and Black Vaelith. Visual references supplied, preserve bytes.
++
++[Original Nyx visual, reused by hash](../../../PROVENANCE/WORKSHOP/CUMULATIVE_020_2026_11_11/020/VISUAL_REFERENCES/NYX_ADULT_REFERENCE.png). Artwork adds no weight or biological mechanism.
++
++[Complete author source](../../../PROVENANCE/WORKSHOP/ORANGE_GREEN_004/ORIGINAL/canon/10_CHARACTER_SOCIAL_CONTINUITY.md) · [Scoped audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Vaeryn identity retained · checkpoint 012
+ 
+ The author explicitly reconfirmed **Vaeryn** during this integration. Incoming NAME OPEN wording does not revoke this protected species name. Nyx remains male, distinct from medium-sized Veshar. [Full fauna additions and visual boundaries](../REALMS/GREEN_ECOLOGY/FAUNA_REGISTER.md)
+diff --git a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/CIVILIZATION/NOBILITY_AND_CIVIC_AUTHORITY.md b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/CIVILIZATION/NOBILITY_AND_CIVIC_AUTHORITY.md
+index bb1bfb6..a44c90e 100644
+--- a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/CIVILIZATION/NOBILITY_AND_CIVIC_AUTHORITY.md
++++ b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/CIVILIZATION/NOBILITY_AND_CIVIC_AUTHORITY.md
+@@ -1,3 +1,17 @@
++# Scoped Green 004 addition
++
++White lower noble is landless civic administrator (may own private residence); landed nobles administer respective chromatic urban districts, collect residential/commercial property taxes, maintain district and support White administrator. Nobility and extramural land grants reward service. Extramural landowners may lease land/estates, collect property taxes, grow trees/vineyards or develop independent enterprises. City economic specialization does not dictate territorial enterprises. No new tax rates or legal instruments.
++
++Young nobles may not yet be Awakened; this qualifies individual access without changing all royals / almost all nobles being White Awakened. No numerical age rule. [Net territory shares](../GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) and the existing Tea House owner govern the selected territorial and social systems.
++
++[Full territorial record](../GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) · [Governance and forestry](../AGRICULTURE/COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md) · [Evidence limits](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Tea-house networks and rank terminology · Green cumulative 002
+ 
+ [Complete tea-house tradition](../CULTURE/TEA_HOUSE_TRADITION.md) records the thirteenth-birthday practice, personal property, independent networks and royal participation. All six Red–Violet ranks are landed **upper nobility**; White civic appointments are landless **lower nobility**. Landless does not forbid a private residence. The Yellow-ranked Violet Arc informant is upper nobility; rank, identity and arc placement are unchanged. No new inheritance law, title or property restriction.
+diff --git a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/CIVILIZATION/SETTLEMENT_HIERARCHY.md b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/CIVILIZATION/SETTLEMENT_HIERARCHY.md
+index 9da1a53..828a573 100644
+--- a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/CIVILIZATION/SETTLEMENT_HIERARCHY.md
++++ b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/CIVILIZATION/SETTLEMENT_HIERARCHY.md
+@@ -1,3 +1,15 @@
++# Scoped Green 004 addition
++
++Standard stabilized radii are small80, large130, capital200 miles, distinct from urban dimensions. Small cities have three Red/Orange/Yellow landed territories; large and capital six. City44 small; City39 large with Orange Genesis mine; City65 small, selected7×7-mile footprint, regional/domain stone-block manufacturing and no mine/dungeon; City40 Blue capital; City21 prime/royal capital. Other exact footprints/classifications are not inferred from maps. Prior generic urban-size examples remain approximate.
++
++[Full territorial record](../GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) · [Governance and forestry](../AGRICULTURE/COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md) · [Evidence limits](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Crown settlement hierarchy and generations of development
+ 
+ **Project:** MK163  
+diff --git a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/CULTURE/TEA_HOUSE_TRADITION.md b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/CULTURE/TEA_HOUSE_TRADITION.md
+index 0099164..ba3df2a 100644
+--- a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/CULTURE/TEA_HOUSE_TRADITION.md
++++ b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/CULTURE/TEA_HOUSE_TRADITION.md
+@@ -1,3 +1,19 @@
++# Regional Tea Rings — cumulative 004
++
++A daughter generally cultivates one close enduring circle, not multiple circles. Typical intimate circle roughly five to eight, not a mandatory minimum/maximum. Each mother maintains her own intimate personal circle (five to eight) and interacts with the mothers of her daughter's circle, modestly extending/approximately doubling immediate reach depending on overlap. Explicitly supersedes any suggestion of enormous branching networks. Women continue their own tea gatherings at ages 50, 60, 100, 200, 300. Daughters' tea houses remain personally owned and charity announced at thirteen.
++Regional rings solve sparse landed nobility: spatial corridors permit caravan/entourage travel between neighboring cities in roughly one or two days, even City 68 at the outer reach of the selected locus. Hosting rotates among daughters' own tea houses, approximately monthly, sometimes two gatherings within a month; no fixed rotation schedule. Gatherings last three days. Daughters socialize, workshop charities, cultivate enduring relationships; accompanying mothers socialize concurrently, shop if desired, discuss trade and noble affairs, plan dinners, galas and other events. Mothers are established power loci, supporting their houses through relationships and social diplomacy rather than ordinarily administering daily territorial operations; complementary cultural roles, not legal gender restrictions. A dinner may facilitate finalization of a trade agreement. Royal guests may interact with both generations without membership or endorsement.
++City 44 ring locus: 44,51,68,47,73,39,40. Three ransom-affected cities: 44,39,40. Ring membership and actual guest count are distinct and unresolved; no invented families. Broad estate gatherings differ from intimate tea circles; City 39 proposed two-day Estate Gala on weekdays five and six. No city-size assignments beyond City 44 small and City 40 capital in this delta.
++
++The source’s “proposed” City39 gala is now selected in the completed 004 macro; City39 is explicitly large and City65 small in 004. Those later selections supersede only the source’s earlier classification deferrals. Ring membership and attendance remain distinct and OPEN. Prior origin, property, charity, ranks and royal participation below remain unchanged.
++
++[Full supplied record](../../../PROVENANCE/WORKSHOP/ORANGE_GREEN_004/ORIGINAL/canon/02_TEA_HOUSE_TRADITION.md) · [Completed Green sequence](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md) · [Scope audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Tea House Tradition — MK163 Level II culture
+ Author-selected kingdom-specific social institution.
+ 
+diff --git a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md
+index 266dbb1..96dfb52 100644
+--- a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md
++++ b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md
+@@ -1,3 +1,15 @@
++# Green 004 character and economic continuity
++
++Enterprise: City52 four smiths, City40 eight, City21 eight (20 total). City52 12/month capacity; City21 eight per ten-day cycle; City40 monthly 24 and combined 60 only extrapolations, not new canon or sales. Kaira visits City40 then City21 workshop, no separate Registry check. King's fifth-weekday raeon gatherings establish familiar relationship; final shrug beat closes Green.
++
++[Complete author source](../../../PROVENANCE/WORKSHOP/ORANGE_GREEN_004/ORIGINAL/canon/10_CHARACTER_SOCIAL_CONTINUITY.md) · [Scoped audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Three-city chainmail enterprise · checkpoint 012
+ 
+ The three current production sites are **City 52 / 4 smiths**, **City 40 / 8 smiths**, **City 21 / 8 smiths**: **20 employed assemblers**, not 26, and no separate southern Blue Domain operation. Days **787–817** concern Aiselle’s hospitality, leisure and apartment search, without expansion. Day **818** is Kaira’s City 40 apartment move; the single Blue operation develops on Days **820–859**. Day 820 agreement, 825 eight tables, 827 eight hires, 828 supervision; Day **846** completes eight smith-made robes plus Kaira’s one = **nine completed robes**, not training robes. Day **856** starts eight more. Existing prices, lease and non-conflicting contractual details remain; older 14/18/26-worker and four-site combined capacity/revenue/net figures are superseded, not new earnings forecasts. City 21’s eight-robes-per-ten-day-cycle output is selected; actual sales remain unguaranteed.
+diff --git a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md
+index c9deb76..fc15ec3 100644
+--- a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md
++++ b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md
+@@ -1,3 +1,15 @@
++# Green 004 character and economic continuity
++
++White Dust: mature domai heart/core sole ordinary White crystal source; breaking core triggers unraveling. Preserve rare incomplete-domai crystal exception from Kaira's history. Crown generally leaves Red/Orange to adventurers/noble houses, intervenes Yellow+, dominates supply without exclusive ownership; elite noble strike teams can harvest. King uses scarce material for trade, contracts, rewards; expensive and intermittently available, wealth not guarantee. Younger nobles may not yet be Awakened. No new price, frequency or yield. Preserve existing economic owners.
++
++[Complete author source](../../../PROVENANCE/WORKSHOP/ORANGE_GREEN_004/ORIGINAL/canon/10_CHARACTER_SOCIAL_CONTINUITY.md) · [Scoped audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Diamond energy exchange · separate commodity and container
+ 
+ Protected **aithren** (A-I-T-H-R-E-N) are adventurers; uppercase source emphasis is not a new spelling or profession.
+diff --git a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/DOMAI.md b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/DOMAI.md
+index 8300c30..4ebc435 100644
+--- a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/DOMAI.md
++++ b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/DOMAI.md
+@@ -1,3 +1,15 @@
++# Green 004 character and economic continuity
++
++White Dust: mature domai heart/core sole ordinary White crystal source; breaking core triggers unraveling. Preserve rare incomplete-domai crystal exception from Kaira's history. Crown generally leaves Red/Orange to adventurers/noble houses, intervenes Yellow+, dominates supply without exclusive ownership; elite noble strike teams can harvest. King uses scarce material for trade, contracts, rewards; expensive and intermittently available, wealth not guarantee. Younger nobles may not yet be Awakened. No new price, frequency or yield. Preserve existing economic owners.
++
++[Complete author source](../../../PROVENANCE/WORKSHOP/ORANGE_GREEN_004/ORIGINAL/canon/10_CHARACTER_SOCIAL_CONTINUITY.md) · [Scoped audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ > **Delta 005 current authority — integrated 2026-10-19:** Adds explicit six-class working radii and scoped Crown intervention policy; prior ontology and open non-isometric geometry remain intact. This section governs the identified changes. The complete prior record is retained after it as provenance; only explicitly superseded statements cease to govern.
+ 
+ ## Delta 005 current integration
+diff --git a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md
+index 986a8ef..cfe8e47 100644
+--- a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md
++++ b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md
+@@ -1,3 +1,15 @@
++# Scoped Green 004 addition
++
++City44 small/D06 Green dungeon; City39 large, Orange Genesis mine support, six landed territories; City65 small, selected7×7-mile footprint, regional/domain stone-block manufacture, no mine/dungeon; City40 Blue capital; City21 prime/royal capital. City67 cartel origin is author knowledge in western Green political Domain; expansion crosses the mountain pass into Blue, no Violet ransom operations yet. City39 → City65 and City65 → City40 durations remain OPEN. Political domains, urban districts and surrounding landed territories are distinct; no map boundaries or new city counts.
++
++[Full territorial record](STABILIZED_GENESIS_TERRITORIES.md) · [Governance and forestry](../AGRICULTURE/COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md) · [Evidence limits](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Green cumulative 002 — scoped City 44 and City 67 references
+ 
+ City 44 hosts the latest paid-ransom case, gala and tea-party setup; its dungeon is Green-ranked D06 / Blue Domain G03, not the corrected spoken Blue rank or this expedition’s discarded D11 label. City 67 in the western cluster is first ransom location and cartel base at author level only. No unnamed Violet Arc informant city is identified by these selections. Map colors and annotations supply no additional city count, renumbering, route distance or political inference.
+diff --git a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/HOSTILE_ORGANIZATIONS/CARTELS.md b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/HOSTILE_ORGANIZATIONS/CARTELS.md
+index e094675..839c192 100644
+--- a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/HOSTILE_ORGANIZATIONS/CARTELS.md
++++ b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/HOSTILE_ORGANIZATIONS/CARTELS.md
+@@ -1,3 +1,15 @@
++# Scoped Green 004 addition
++
++Green now closes with accumulated evidence supporting cooperation by certain noble houses, not guilt of all landowners. City44 Red-territory captivity and City39 Green-territory captivity are author locations; testimony and illi’s inference are separately recorded. City65 Orange-territory estate has limited testimony. City39 second-evening voice recognition identifies younger Green noble son, replacing retainer proposal, not the unrelated admirer. City67 origin and no Violet operations remain author knowledge; later Yellow-ranked landed informant and specific-cartel dismantling remain Violet/White outcomes.
++
++[Full territorial record](../GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) · [Governance and forestry](../AGRICULTURE/COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md) · [Evidence limits](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Initial Green investigation · cumulative 002
+ 
+ The first ransom occurred in City 67, western cluster; this cartel is based there as author knowledge, not automatically known to the Crown. The latest case is the returned daughter in City 44, associated with Green Dungeon D06 / Blue Domain G03. This supersedes the older generic Green Domain placement for that initial case only. The later Yellow-ranked landed upper-noble informant remains unnamed in the Green Domain and is not presumed cartel leader. No new clue or testimony is assigned at the tea-party opening. All later outcomes and separate trafficking networks remain unchanged.
+diff --git a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/INFRASTRUCTURE/ROADS_WILDS_AND_SECURITY.md b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/INFRASTRUCTURE/ROADS_WILDS_AND_SECURITY.md
+index cc708dd..2568d4d 100644
+--- a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/INFRASTRUCTURE/ROADS_WILDS_AND_SECURITY.md
++++ b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/INFRASTRUCTURE/ROADS_WILDS_AND_SECURITY.md
+@@ -1,3 +1,9 @@
++# Current stabilized territory standards — cumulative 004
++
++[The territorial owner](../GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) selects small/large/capital radii of 80/130/200 miles and net surrounding-land shares. The older roughly 200-mile large-city radius below is explicitly an inherited MK147 example, not the current MK163 standard. Existing road, security and transport mechanisms remain unchanged; no universal travel speed or redrawn borders.
++
++---
++
+ # Urban transport and animal livery · current Green workshop
+ 
+ Authority: Author-approved Green Arc workshop, 2026-11-12.
+diff --git a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/PROFESSIONS/ARCHITECTS_AND_VELIS.md b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/PROFESSIONS/ARCHITECTS_AND_VELIS.md
+index 28302d3..7c40b61 100644
+--- a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/PROFESSIONS/ARCHITECTS_AND_VELIS.md
++++ b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/PROFESSIONS/ARCHITECTS_AND_VELIS.md
+@@ -1,3 +1,15 @@
++# Scoped Green 004 addition
++
++City65 commercial forestry applies existing engineered local anchors and Alchemist-enriched soil to cyclic planting/growth/harvesting/replanting. This is living-tree growth, distinct from elemental stone/material growth. The natural velis versus artificial analogue distinction remains unchanged; no rate, yield, new geometry or upstream rule.
++
++[Full territorial record](../GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) · [Governance and forestry](../AGRICULTURE/COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md) · [Evidence limits](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Bounded industrial agriculture application · 2026-11-29
+ 
+ [Reed agriculture for ordinary paper](../TECHNOLOGY/PAPER_MANUFACTURING.md) uses an Architect-configured engineered growth-field anchor with Alchemist-enriched soil. “Engineered growth-field velis” in the supplied process names the artificial analogue; natural velis ontology and the physical ru’ne/field distinction remain unchanged. This does not alter regional stabilization, universal operations or upstream AERA.
+diff --git a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/README.md b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/README.md
+index 324fe58..e65c757 100644
+--- a/WORLD_CLOCK/L2_WORLD_CIVILIZATION/README.md
++++ b/WORLD_CLOCK/L2_WORLD_CIVILIZATION/README.md
+@@ -1,3 +1,13 @@
++# Cumulative 004 additions
++
++[Stabilized territories](GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) · [Commercial forestry](AGRICULTURE/COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md) · [Tea Rings](CULTURE/TEA_HOUSE_TRADITION.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Book Orange Green cumulative 002 owners
+ 
+ [Tea House Tradition](CULTURE/TEA_HOUSE_TRADITION.md)
+diff --git a/WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md b/WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md
+index 57c74e4..9eceae3 100644
+--- a/WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md
++++ b/WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md
+@@ -1,3 +1,19 @@
++# Green 004 character and economic continuity
++
++Kaira white skin/hair from Affliction, Awakening remade healthy biology, Sprite bond further enhanced Genesis expression including alien vertical-slit eyes; symmetry gives exotic beauty. Social reactions vary: fascination, admiration, jealousy, class prejudice, recognition of accomplishments and unusual entourage. Commoner, not hidden noble. Young noble admirer at City39 one-sided, Kaira quietly rebuffs, illi amused and participates; identity and future role open.
++
++Current approximate age is approaching27; illi roughly32 conditional on earlier age. Exact ages/birthdays remain OPEN; no dated prior age is replaced.
++
++[Original eye reference](../../../PROVENANCE/WORKSHOP/ORANGE_GREEN_004/ORIGINAL/references/character/909D0A9B-0E03-47CE-911B-075E72332D71.webp). Visual appearance does not establish new abilities or biological mechanisms.
++
++[Complete author source](../../../PROVENANCE/WORKSHOP/ORANGE_GREEN_004/ORIGINAL/canon/10_CHARACTER_SOCIAL_CONTINUITY.md) · [Scoped audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Book Orange Green certification progression · cumulative 002
+ 
+ [Complete recertification and Helkir score records](../EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) selects **Blue Support 77/91** and **Violet Helkir 80/91** through the companions’ contributions. Sprite and Vaelith perform all healing; Kaira personally performs none. Her earlier Day 905 Green Support 54/91 remains the historical first result, not overwritten. Nyx remains male Vaeryn and independent of Sprite. Cardsmith identity remains; credentials do not guarantee unlimited simultaneous roles or personal healing mastery. No absolute dates selected.
+diff --git a/WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/NYX.md b/WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/NYX.md
+index 109e7eb..b73193d 100644
+--- a/WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/NYX.md
++++ b/WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/NYX.md
+@@ -1,3 +1,17 @@
++# Green 004 character and economic continuity
++
++Nyx male Vaeryn, approximately four feet at shoulder, rideable mount, aggressive-looking but independent family companion, not a Black Bond. Always accompanies ordinary travels; absent Orange Realm expedition because Green-native denizens cannot enter other chromatic realms (White access preserved). Black coat, dermal Genesis stripes Green/Blue/Violet male; female Red/Orange/Yellow. Earlier Day865 weight 600–700 lb at three feet; current weight open, no extrapolation canon. No local Green gateways at City39 per author. Admission objections possible; illi assures staff he is entourage. Kaira also accompanied by Black Sprite and Black Vaelith. Visual references supplied, preserve bytes.
++
++[Original Nyx visual, reused by hash](../../../PROVENANCE/WORKSHOP/CUMULATIVE_020_2026_11_11/020/VISUAL_REFERENCES/NYX_ADULT_REFERENCE.png). Artwork adds no weight or biological mechanism.
++
++[Complete author source](../../../PROVENANCE/WORKSHOP/ORANGE_GREEN_004/ORIGINAL/canon/10_CHARACTER_SOCIAL_CONTINUITY.md) · [Scoped audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Nyx at the Blue capital gala
+ 
+ On Day 865 Nyx, Kaira’s independent male Vaeryn and family, accompanies the party from Aiselle’s Blue District home and steps forward with a deep growl when Vael belittles her. His provisional size at the gala is about 600–700 lb and three feet at the shoulder. Earlier juvenile observations stand. No intervening growth curve is selected. On Day 890 an experienced aithren remarks that sleeping Nyx would make an excellent Guardian. His participation remains voluntary. He communicates with the independent Black Sprite.
+diff --git a/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md b/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md
+index 0898bee..ce90f57 100644
+--- a/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md
++++ b/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md
+@@ -1,3 +1,15 @@
++# Green 004 character and economic continuity
++
++Enterprise: City52 four smiths, City40 eight, City21 eight (20 total). City52 12/month capacity; City21 eight per ten-day cycle; City40 monthly 24 and combined 60 only extrapolations, not new canon or sales. Kaira visits City40 then City21 workshop, no separate Registry check. King's fifth-weekday raeon gatherings establish familiar relationship; final shrug beat closes Green.
++
++[Complete author source](../../../PROVENANCE/WORKSHOP/ORANGE_GREEN_004/ORIGINAL/canon/10_CHARACTER_SOCIAL_CONTINUITY.md) · [Scoped audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Three-city chainmail enterprise · checkpoint 012
+ 
+ The three current production sites are **City 52 / 4 smiths**, **City 40 / 8 smiths**, **City 21 / 8 smiths**: **20 employed assemblers**, not 26, and no separate southern Blue Domain operation. Days **787–817** concern Aiselle’s hospitality, leisure and apartment search, without expansion. Day **818** is Kaira’s City 40 apartment move; the single Blue operation develops on Days **820–859**. Day 820 agreement, 825 eight tables, 827 eight hires, 828 supervision; Day **846** completes eight smith-made robes plus Kaira’s one = **nine completed robes**, not training robes. Day **856** starts eight more. Existing prices, lease and non-conflicting contractual details remain; older 14/18/26-worker and four-site combined capacity/revenue/net figures are superseded, not new earnings forecasts. City 21’s eight-robes-per-ten-day-cycle output is selected; actual sales remain unguaranteed.
+diff --git a/WORLD_CLOCK/L3_CHARACTERS_EVENTS/README.md b/WORLD_CLOCK/L3_CHARACTERS_EVENTS/README.md
+index a416311..bf5faea 100644
+--- a/WORLD_CLOCK/L3_CHARACTERS_EVENTS/README.md
++++ b/WORLD_CLOCK/L3_CHARACTERS_EVENTS/README.md
+@@ -1,3 +1,13 @@
++# Cumulative 004 additions
++
++[Green ransom evidence](EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md)
++
++---
++
++## Earlier record — historical only where explicitly superseded
++
++Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
++
+ # Book Orange Green cumulative 002 owners
+ 
+ [illi Native Expression](CHARACTERS/ILLI_NATIVE_GENESIS_EXPRESSION.md) · [Accord Registry Result](EVENTS/ILLI_ACCORD_REGISTRY_CERTIFICATION.md) · [Kaira Certifications](EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) · [D06 Expedition](EVENTS/ORANGE_GREEN_D06_EXPEDITION.md)

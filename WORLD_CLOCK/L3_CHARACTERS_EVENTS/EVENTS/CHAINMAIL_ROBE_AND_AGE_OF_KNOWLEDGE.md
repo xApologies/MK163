@@ -1,3 +1,15 @@
+# Green 004 character and economic continuity
+
+Enterprise: City52 four smiths, City40 eight, City21 eight (20 total). City52 12/month capacity; City21 eight per ten-day cycle; City40 monthly 24 and combined 60 only extrapolations, not new canon or sales. Kaira visits City40 then City21 workshop, no separate Registry check. King's fifth-weekday raeon gatherings establish familiar relationship; final shrug beat closes Green.
+
+[Complete author source](../../../PROVENANCE/WORKSHOP/ORANGE_GREEN_004/ORIGINAL/canon/10_CHARACTER_SOCIAL_CONTINUITY.md) · [Scoped audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — historical only where explicitly superseded
+
+Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
+
 # Three-city chainmail enterprise · checkpoint 012
 
 The three current production sites are **City 52 / 4 smiths**, **City 40 / 8 smiths**, **City 21 / 8 smiths**: **20 employed assemblers**, not 26, and no separate southern Blue Domain operation. Days **787–817** concern Aiselle’s hospitality, leisure and apartment search, without expansion. Day **818** is Kaira’s City 40 apartment move; the single Blue operation develops on Days **820–859**. Day 820 agreement, 825 eight tables, 827 eight hires, 828 supervision; Day **846** completes eight smith-made robes plus Kaira’s one = **nine completed robes**, not training robes. Day **856** starts eight more. Existing prices, lease and non-conflicting contractual details remain; older 14/18/26-worker and four-site combined capacity/revenue/net figures are superseded, not new earnings forecasts. City 21’s eight-robes-per-ten-day-cycle output is selected; actual sales remain unguaranteed.

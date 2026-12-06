@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "audit_date": "2026-12-05",
+  "scope": "Independent source integrity and numerical audit; derived calculations are verification evidence, not additional canon.",
+  "archive": "MK163_Orange_Green_Arc_Cumulative_004_COMPLETE.zip",
+  "archive_sha256": "9c9e777b3cbb5c632b51ebbbb6784eb2ac58f1aeb18dac3a0a332125455ad2c7",
+  "zip_crc": "PASS",
+  "root_manifest": {
+    "entries": 35,
+    "hashes_and_sizes_matched": 35,
+    "unlisted_members": ["manifest.json"],
+    "failures": []
+  },
+  "unchanged_from_002": {
+    "canon_files": [
+      "canon/03_ILLI_NATIVE_EXPRESSION.md",
+      "canon/04_ACCORD_REGISTRY_RESULT.md",
+      "canon/05_KAIRA_CERTIFICATIONS.md",
+      "canon/06_D06_EXPEDITION.md"
+    ],
+    "d06_reference_files_matched": 11,
+    "maps_matched": [
+      "references/Cartel - KR.jpg",
+      "references/City Locations - Kingdom 1 C 4K(1).png"
+    ],
+    "comparison": "Exact byte equality against MK163_Orange_Green_Arc_Cumulative_002.zip."
+  },
+  "historical_manifests": {
+    "003": {
+      "entries": 25,
+      "resolved_hashes_and_sizes": 25,
+      "sources": ["Matching root 004 members", "provenance/003 historical members"],
+      "missing": []
+    },
+    "002": {
+      "entries": 21,
+      "resolved_hashes_and_sizes": 21,
+      "sources": ["Unchanged root 004 members", "Existing revision 002 source archive"],
+      "scope_note": "Older README, canon/01_GREEN_ARC.md and canon/02_TEA_HOUSE_TRADITION.md remain available in 002; their replacement in the current cumulative selection is not a provenance gap.",
+      "missing": []
+    }
+  },
+  "territory_calculations": {
+    "radii_miles": [80, 130, 200],
+    "radius_increments_miles": [50, 70],
+    "rank_order": ["Red", "Orange", "Yellow", "Green", "Blue", "Violet"],
+    "percentage_shares": {
+      "small": [27, 33, 40, null, null, null],
+      "large": [11, 13, 16, 18, 20, 22],
+      "capital": [11, 13, 16, 18, 20, 22]
+    },
+    "column_totals_percent": [100, 100, 100],
+    "gross_areas_square_miles_rounded": [20106.19, 53092.92, 125663.71],
+    "gross_rank_areas_square_miles_rounded": {
+      "small": [5428.67, 6635.04, 8042.48, null, null, null],
+      "large": [5840.22, 6902.08, 8494.87, 9556.72, 10618.58, 11680.44],
+      "capital": [13823.01, 16336.28, 20106.19, 22619.47, 25132.74, 27646.02]
+    },
+    "all_listed_gross_values_match": true,
+    "gross_red_orange_yellow_areas_increase": true,
+    "net_inequality": "N_large/N_small > max(27/11,33/13,40/16) = 33/13; N_capital > N_large",
+    "net_ratio_threshold": 2.5384615384615383,
+    "city65_urban_footprint_square_miles": 49,
+    "city65_footprint_status": "Author-selected 7 by 7 miles",
+    "city44_urban_footprint_square_miles": 49,
+    "city44_footprint_status": "Illustrative and provisional; not locked",
+    "city65_derived_net_check_square_miles": 20057.1929829747,
+    "city65_derived_rank_area_checks_square_miles": [5415.4421054032, 6618.8736843817, 8022.8771931899],
+    "derived_value_limit": "The City 65 net checks are arithmetic audit results only. They do not assign borders, usable acreage, urban footprints elsewhere, production or revenue."
+  },
+  "retained_rounding_correction": {
+    "source": "canon/06_D06_EXPEDITION.md",
+    "exact_route_miles": 13.924806,
+    "conventional_two_decimal_rounding": 13.92,
+    "unchanged_source_approximation": 13.93,
+    "handling": "Preserve original source and retain the prior active exact-distance and rounding correction; do not reintroduce the source approximation as corrected arithmetic."
+  },
+  "failures": []
+}

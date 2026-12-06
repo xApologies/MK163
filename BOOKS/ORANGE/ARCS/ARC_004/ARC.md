@@ -18,13 +18,13 @@ Repeated noble kidnapping and ransom cases require discreet investigation. City 
 
 ## Major events
 
-Spring Blossom Gala → invitation to the daughter’s own tea house → approximately a week and a half of downtime → Registry examinations and recruitment → D06 upper Yellow delve → tea party. Tentative hangover/recovery beats stay tentative; no new dates, chapters or dialogue. [Complete cumulative 002 record](../../BOOK_MACRO_OUTLINE.md) preserves every supplied detail. [Relative ledger](../../../../CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) records ordering without absolute assignments.
+Spring Blossom Gala → invitation → approximate downtime → Registry examinations/recruitment → D06 upper Yellow delve → three-day City44 Tea Ring → City39 Estate Gala → City65 private interview → City40/City21 workshop checks → palace shrug closure. Tentative hangover/recovery beats stay tentative; no new dates, chapters or dialogue. [Complete controlling cumulative 004 record](../../BOOK_MACRO_OUTLINE.md) preserves every supplied detail. [Relative ledger](../../../../CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) records ordering without absolute assignments.
 
-[Complete author-selected Green Arc record](../../BOOK_MACRO_OUTLINE.md#green-arc) owns all supplied details, qualifications and exclusions. This contract is navigation in addition to that full record; no omitted scene is implied.
+[Complete author-selected Green Arc record](../../BOOK_MACRO_OUTLINE.md#green-arc-current) owns all supplied details, qualifications and exclusions. This contract is navigation in addition to that full record; no omitted scene is implied.
 
 ## Exit state
 
-Current writing position is the daughter’s tea-party opening after the gala, certifications and D06 delve. Dungeon stories and new credentials offer social rapport; no clue or testimony is assigned. Green remains unfinished and no later investigative result is advanced.
+Green closes at the City21 palace: illi recounts her first delve, the King silently looks toward Kaira, and Kaira casually shrugs. The completed relative investigation supports a hypothesis of cooperation by certain noble houses, not general noble guilt. City39’s identified younger Green noble son is an early Blue questioning subject; no Blue outcome is selected.
 
 ## Dependencies
 
@@ -32,6 +32,8 @@ Current writing position is the daughter’s tea-party opening after the gala, c
 
 ## Status
 
-Outlined at macro level. The Day 1801 opening anchor remains; cumulative 002 selects the relative sequence through tea-party opening only. Absolute dates, chapters, dialogue and unselected scene realization remain OPEN. [Yellow closure owner](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md).
+Outlined at macro level. The Day 1801 opening anchor remains; cumulative 004 completes the relative macro sequence through the palace shrug. Blue is next, not drafted. Absolute dates, chapters, dialogue and unselected scene realization remain OPEN. [Yellow closure owner](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md).
 
 [Tea House Tradition](../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/CULTURE/TEA_HOUSE_TRADITION.md) · [illi Native Expression](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/ILLI_NATIVE_GENESIS_EXPRESSION.md) · [Accord Registry Result](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ILLI_ACCORD_REGISTRY_CERTIFICATION.md) · [Kaira Certifications](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) · [D06 Expedition](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_D06_EXPEDITION.md)
+
+[Full testimony and inference limits](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Territorial allocation](../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) · [Scoped supersessions](../../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)

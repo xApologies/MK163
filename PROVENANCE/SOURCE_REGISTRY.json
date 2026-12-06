@@ -742,6 +742,15 @@
       "source_mapping": "PROVENANCE/WORKSHOP/ORANGE_GREEN_002/SOURCE_MAP.json",
       "scope": "All six cumulative records through tea-party opening, relative continuity only; D06 sources and maps; no upstream writes.",
       "validation": "CHECKPOINTS/ORANGE_GREEN_002/VALIDATION.json"
+    },
+    {
+      "id": "MK163_ORANGE_GREEN_CUMULATIVE_004",
+      "baseline": "3d04d242351ff7e9227db3345f29c5ef233d11e2",
+      "archive": "MK163_Orange_Green_Arc_Cumulative_004_COMPLETE.zip",
+      "archive_sha256": "9c9e777b3cbb5c632b51ebbbb6784eb2ac58f1aeb18dac3a0a332125455ad2c7",
+      "source_mapping": "PROVENANCE/WORKSHOP/ORANGE_GREEN_004/SOURCE_MAP.json",
+      "scope": "Complete Green macro through palace shrug, no new absolute dates; preserve002 exam/D06 owners and004 source/003history.",
+      "validation": "CHECKPOINTS/ORANGE_GREEN_004/VALIDATION.json"
     }
   ]
 }

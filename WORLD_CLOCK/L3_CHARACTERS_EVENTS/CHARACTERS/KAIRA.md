@@ -1,3 +1,19 @@
+# Green 004 character and economic continuity
+
+Kaira white skin/hair from Affliction, Awakening remade healthy biology, Sprite bond further enhanced Genesis expression including alien vertical-slit eyes; symmetry gives exotic beauty. Social reactions vary: fascination, admiration, jealousy, class prejudice, recognition of accomplishments and unusual entourage. Commoner, not hidden noble. Young noble admirer at City39 one-sided, Kaira quietly rebuffs, illi amused and participates; identity and future role open.
+
+Current approximate age is approaching27; illi roughly32 conditional on earlier age. Exact ages/birthdays remain OPEN; no dated prior age is replaced.
+
+[Original eye reference](../../../PROVENANCE/WORKSHOP/ORANGE_GREEN_004/ORIGINAL/references/character/909D0A9B-0E03-47CE-911B-075E72332D71.webp). Visual appearance does not establish new abilities or biological mechanisms.
+
+[Complete author source](../../../PROVENANCE/WORKSHOP/ORANGE_GREEN_004/ORIGINAL/canon/10_CHARACTER_SOCIAL_CONTINUITY.md) · [Scoped audit](../../../CHECKPOINTS/ORANGE_GREEN_004/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — historical only where explicitly superseded
+
+Only the explicit cumulative 004 selections above supersede prior wording in their stated scope. Earlier tea-party-opening/City39-planned frontier and retainer proposals are historical. Unrelated details, sources and OPEN dependencies remain.
+
 # Book Orange Green certification progression · cumulative 002
 
 [Complete recertification and Helkir score records](../EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) selects **Blue Support 77/91** and **Violet Helkir 80/91** through the companions’ contributions. Sprite and Vaelith perform all healing; Kaira personally performs none. Her earlier Day 905 Green Support 54/91 remains the historical first result, not overwritten. Nyx remains male Vaeryn and independent of Sprite. Cardsmith identity remains; credentials do not guarantee unlimited simultaneous roles or personal healing mastery. No absolute dates selected.
