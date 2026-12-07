@@ -1,0 +1,113 @@
+[
+  {
+    "file_name": "Companion(8).zip",
+    "file_id": "file_0000000099608212b644a755a9642598",
+    "library_file_id": "libfile_3005e169b88081918aba4402c94406c9",
+    "current_version_number": 0,
+    "size_bytes": 113875584,
+    "source_sha256": "67b54e482a0ea4671b718816ad62492ff1ea9dc3d22a94912559ce2f402a9edd",
+    "selected_members": [
+      {
+        "source_member": "MK163_GREEN_DOMAIN_COMPANION_001/companions/D11/data/environment_nodes_001.csv",
+        "package_path": "sources/attachments/D11_companion/environment_nodes_001.csv",
+        "bytes": 1012558,
+        "sha256": "d62b177c33e54914bb8f574f69b10790dbfb3909b9cbbfe00f867db30d62a87e"
+      },
+      {
+        "source_member": "MK163_GREEN_DOMAIN_COMPANION_001/companions/D11/data/environment_passages_001.csv",
+        "package_path": "sources/attachments/D11_companion/environment_passages_001.csv",
+        "bytes": 600411,
+        "sha256": "2a5fd6e67dddd552e62477eeaeb29ba4e00d11a1b764a146e4f38638554cca09"
+      },
+      {
+        "source_member": "MK163_GREEN_DOMAIN_COMPANION_001/companions/D11/data/environment_regions_001.csv",
+        "package_path": "sources/attachments/D11_companion/environment_regions_001.csv",
+        "bytes": 28040,
+        "sha256": "1f4ac6465d1e0be914f88adefbc3d74ce0989a0fbb6483c059ad5b2af421160c"
+      },
+      {
+        "source_member": "MK163_GREEN_DOMAIN_COMPANION_001/companions/D11/data/environment_summary_001.json",
+        "package_path": "sources/attachments/D11_companion/environment_summary_001.json",
+        "bytes": 1143,
+        "sha256": "7943061cb2e3e552d1cf8a90cf041860e4c33f9331ec5024eaca850981827d7a"
+      },
+      {
+        "source_member": "MK163_GREEN_DOMAIN_COMPANION_001/companions/D11/data/environment_waterways_001.csv",
+        "package_path": "sources/attachments/D11_companion/environment_waterways_001.csv",
+        "bytes": 15070,
+        "sha256": "ccc08fc2b3dcaf0f836a1cd9de8d2ffa1b5a556114a2d42527ec1637ddc34f33"
+      }
+    ],
+    "role": "SELECTED_UNMODIFIED_D11_REFERENCE_DATA_NOT_FULL_ARCHIVE"
+  },
+  {
+    "file_name": "G03(5).zip",
+    "file_id": "file_00000000ff688212aacfc6e902cdb199",
+    "library_file_id": "libfile_d23d4eb301e88191803c3e6e8a6a9d24",
+    "current_version_number": 0,
+    "size_bytes": 8843758,
+    "source_sha256": "2f4ed5fd05e4552f451570b2951b3fdc2fcd22ed0a809ab8a2390d6e196314ed",
+    "selected_members": [
+      {
+        "source_member": "MK163_D11_ATLAS_001/data/dungeon_graph.json",
+        "package_path": "sources/attachments/D11_atlas/data/dungeon_graph.json",
+        "bytes": 534165,
+        "sha256": "3e2685263e31213c9342469778464e57d0e139a4ce85d309479b9787c0a0b077"
+      },
+      {
+        "source_member": "MK163_D11_ATLAS_001/data/nodes.csv",
+        "package_path": "sources/attachments/D11_atlas/data/nodes.csv",
+        "bytes": 38068,
+        "sha256": "a544736f0f9455d215f4a36bbd4ad70269fa29592dc7dc6320092af1fa860c7b"
+      },
+      {
+        "source_member": "MK163_D11_ATLAS_001/data/edges.csv",
+        "package_path": "sources/attachments/D11_atlas/data/edges.csv",
+        "bytes": 122814,
+        "sha256": "7fc37dfc5c6c61b610fb54734dd76e8be42fe72d2b530b4c54f7fe7b532689c4"
+      },
+      {
+        "source_member": "MK163_D11_ATLAS_001/data/stratum_connections.csv",
+        "package_path": "sources/attachments/D11_atlas/data/stratum_connections.csv",
+        "bytes": 1446,
+        "sha256": "73718d8d2632039df750cc6c4a649552d6ece2d9618db3df09bf53576f08b35d"
+      },
+      {
+        "source_member": "MK163_D11_ATLAS_001/data/VALIDATION.json",
+        "package_path": "sources/attachments/D11_atlas/data/VALIDATION.json",
+        "bytes": 2968,
+        "sha256": "c858d52cf5660f7da1f0caec8ff567270a915f99a0458eace60e8d40c22e1395"
+      },
+      {
+        "source_member": "MK163_D11_ATLAS_001/config/dungeon_spec.json",
+        "package_path": "sources/attachments/D11_atlas/config/dungeon_spec.json",
+        "bytes": 3934,
+        "sha256": "12139643801805feec9038c5de05973b5621eb4181ab2d14a24814d4cf9954fd"
+      },
+      {
+        "source_member": "MK163_D11_ATLAS_001/AUTHOR_DECISIONS_AND_SCOPE.md",
+        "package_path": "sources/attachments/D11_atlas/AUTHOR_DECISIONS_AND_SCOPE.md",
+        "bytes": 5899,
+        "sha256": "883d7a76361f0658e622bfbf4cbbed2af19e00c0e11d76723ddfe4de35a5664e"
+      },
+      {
+        "source_member": "MK163_D11_ATLAS_001/DATA_DICTIONARY.md",
+        "package_path": "sources/attachments/D11_atlas/DATA_DICTIONARY.md",
+        "bytes": 7300,
+        "sha256": "22509887f8f7dd927b3fa6dce96eefd92b0ed2c1c118cfa1b4f943b72eb198ba"
+      }
+    ],
+    "role": "SELECTED_UNMODIFIED_D11_REFERENCE_DATA_NOT_FULL_ARCHIVE"
+  },
+  {
+    "file_name": "IMG_5485(1).jpg",
+    "file_id": "file_0000000022308212ac41fbcc46d241b5",
+    "library_file_id": "libfile_571020001e1c81918a9d1a76024c44af",
+    "current_version_number": 0,
+    "size_bytes": 145723,
+    "source_sha256": "328b52833bec5a10c157576c792fd577c0543ace45c8b7fc2a206d764015524f",
+    "selected_members": [],
+    "package_path": "sources/attachments/BINDING_CIRCLE_AUTHOR_SKETCH.jpg",
+    "role": "ORIGINAL_UNMODIFIED_AUTHOR_SKETCH"
+  }
+]

@@ -1,3 +1,55 @@
+# Current passive armor Ain and standard recipes · 2026-12-06
+
+**Approved decisions D-26–D-34; preserved material/design boundaries.** The standard armor reference has five passive Ain. An **Ain** is a persistent property established through **Aineth**; the resulting object is an **Aenith**. Passive operation does not mean circle-free manufacture or universal immunity. Use the reusable prepared closed sigil / Binding Circle described by [the enchanting owner](ENCHANTING_AINETH.md), retaining the compatible direct Architect alternative and coherent-system fabrication rule.
+
+## Five passive functions
+
+| Standard Ain | Selected function and boundary |
+|---|---|
+| Gravitational Load Reduction | Reduces experienced gravitational load; not absolute weightlessness or a fixed mass-reduction percentage. |
+| Inertial Decoupling | Makes acceleration and handling easier; separate from load reduction and protection. |
+| Impact Attenuation | Reduces transmitted physical impact without guaranteeing complete absorption or immunity. |
+| Structural Reinforcement | Protects the armor's structural integrity; not indestructibility or automatic self-repair. |
+| Genesis Energy Attenuation | Reduces harmful Genesis-energy exposure; not total immunity. |
+
+All five operate passively once fabricated. **Thermal Negation is not a sixth standard armor Ain**; historical custom examples retain only their historical optional scope. The weapon's passive conditional Impact Recoupling and active Impact Amplification belong to [weapon engineering](GENESIS_WEAPONS_AND_IMPULSE.md), not automatic extra armor functions. No new damage multiplier, recoil solution or physical law is selected.
+
+## Approved standard crystal recipes
+
+Each pair means **(number of 25 mm cubes, number of 7 mm cubes)** for the named basin. A dash denotes no listed crystal input in that color for that recipe; it does not set unpriced vaen or additional Dust to zero. Exact cube masses, retail rates and unrounded component values remain in their existing owners and the [current approved recipe data](data/EQUIPMENT_CRYSTAL_RECIPES.csv).
+
+| Passive armor Ain | Red | Orange | Yellow | Green | Blue | Violet | Derived crystal subtotal, ELN |
+|---|---|---|---|---|---|---|---:|
+| Gravitational Load Reduction | (6,2) | — | — | — | (5,3) | — | **2,148.09** |
+| Inertial Decoupling | — | (3,1) | — | (4,1) | (4,1) | — | **2,446.71** |
+| Impact Attenuation | — | (3,2) | — | (3,2) | (3,2) | — | **1,884.11** |
+| Structural Reinforcement | — | — | (2,1) | (3,2) | — | (3,0) | **3,462.33** |
+| Genesis Energy Attenuation | (3,2) | — | — | (2,1) | (3,2) | (4,0) | **5,305.46** |
+
+The selected Inertial Decoupling small Blue count is **one**. Impact Attenuation uses **three large and two small each** in Orange, Green and Blue. Structural Reinforcement uses **three large and no small Violet**; Genesis Energy Attenuation uses **four large and no small Violet**. These quantities supersede earlier workshop count trials; no change is made to the protected cube calibration.
+
+The all-five reference totals **51 large cubes and 22 small cubes**, with **15,246.70 ELN in crystal materials only**. Sum exact terms before rounding; separately rounded displayed rows may differ from the aggregate by a cent. This is a reference comparison, **not** a mandatory five-property bundle, complete suit price or price of every robe. Base armor, routine service, vaen, additional Dust, custom hardware and inscription are excluded. Unknown required inputs remain **OPEN/TBD, not zero**. No universal per-property fee or compulsory combined discount is inferred.
+
+## Robe scope and mass-dependent material use
+
+Ordinary commercial chainmail robes still include **only their selected mass/load reduction by default**. Other protective Ain may be bought separately where compatible with the material. Five layers do not correspond to five separate functions. The current addition does not assign new defensive performance to Kaira's existing personal robe, her spontaneous chromatic transformation, earlier commissions or previously completed garments.
+
+**Approved principle:** required enchanting resources depend on actual target mass and intended modification. Lighter one-/two-layer robes can use fewer crystals than a five-layer robe. Layer count alone is not an equation; “garment grade” versus “combat grade” does not govern the distinction. The full GLR reference remains the selected five-layer comparison. The approximately **300-pound** illustration indicates a substantial metal garment before enchanting, not a certified mass, new ring count or solved engineering specification.
+
+**Working proposal, not an approved universal light-robe recipe:** Red **two 25 mm + one 7 mm**, Blue **one 25 mm + two 7 mm**. This costs **458.18 ELN** in crystals at unchanged retail unit prices: about **78.67% less**, or 21.33% of the full reference, not exactly a two-thirds reduction. It is retained only in the [provenance recipe table](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/data/ENCHANTMENT_RECIPES.csv), outside the approved standard recipe data. Exact one-/two-layer applicability, three-/four-layer recipes, actual-mass equation, vaen/Dust inputs and final prices remain OPEN. No interpolation or `layers/5` scaling law is selected.
+
+Higher-layer garments retain intended opacity, controlled drape, everyday wear, durability and very light wearing experience after load reduction, within the established material and weave qualifications. Lower layers may need underclothes. Kaira's originals are limited specialty garments, with copies spreading the identity; no new buyer, sales outcome, production rate or date follows. Existing rust resistance, ring elasticity, five→four→three relief, magnetic closures and fitted hooded silhouette remain; none is evidence of immunity, perfect drape, indestructibility or automatic self-repair. The abstract shirt Offset-Lattice graph still does not solve the robe's genuinely three-dimensional interlayer weave.
+
+A folded robe may occupy the central target anchor while suitable cubes/vaen and any required Dust occupy the surrounding resource anchors. The supplied sketch has **six anchors total: one central and five peripheral**; position colors do not require matching crystal colors. A trained operator uses the prepared table; a master designs its sigil. The apparatus is reusable with appropriate setup/maintenance and consumed inputs. Routine service is **100–200 ELN**, with **150 only a working benchmark**; the [economy owner](../ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md) preserves full conditional cost comparisons, avoids counting the old complete 150 allowance twice, and separates per-piece labor from enterprise payroll.
+
+[Crystal standards and material forms](GENESIS_CRYSTALS_DUST_AND_VAEN.md) · [Approved recipe data](data/EQUIPMENT_CRYSTAL_RECIPES.csv) · [Original accumulated model](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/ACCUMULATED_MODEL.md) · [Decision ledger](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/DECISION_LEDGER.md) · [Unresolved inputs](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/OPEN_ITEMS.md) · [Integration audit](../../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier records — preserved within their original scope
+
+The December 6 standard equipment recipes and mass-dependent resource principle supersede only older blanket recipe/cost deferrals in that scope. They do not retrospectively add protective Ain to ordinary robes, alter dated commissions, solve material topology or select missing device/garment quantities. Prior source detail and all nonconflicting mechanisms below remain.
+
 # Blue Arc · commercial Chainmail Robe
 
 The commercial five-layer garment is an opaque, hooded robe of interlinked, self-closing Genesis-infused iron rings, with localized five/four/three-layer relief and magnetic slit closures. It retains a robe silhouette. Standard enhancement provides mass reduction. Customers may obtain compatible enhancements independently. Their limits depend on material structure, with exact capacity, physical protection values, mass and three-dimensional weave OPEN. Healers, backline summoners and ranged specialists are likely users. Kaira’s singular chromatic robe and decorative gala copies have separate material histories.

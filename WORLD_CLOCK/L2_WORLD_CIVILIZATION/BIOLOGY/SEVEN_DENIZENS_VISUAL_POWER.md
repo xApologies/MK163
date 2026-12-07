@@ -1,3 +1,15 @@
+# Current generic native-capability cross-reference · 2026-12-06
+
+The [current generic inheritance table](../../L1_FANTASY/OPERATIONAL_DOMAINS.md), from [AERA `870f792d5d90004947acb315db26c091b14ff890`](https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md), replaces the earlier three-selected/six-Dragon generic references: Dragons have Dimensional Geometry and Chirality, third specialization OPEN; Yellow Primordials have Resonance and Elemental Transduction; Orange Vaelith have Coherence/Decoherence only. Leviathan Genesis Expression and Unicorn direct field weaving remain; Sprite Resolution is untouched. Restoration is Coherence, not a separate Orange Regeneration/Rebirth discipline.
+
+This D-02/D-05/D-06 framework-summary correction preserves **all existing visual references, humanoid forms, raw-output ranking, primary structural emphases and Sprite mechanics** below. Capability allocation is not automatic mastery or a change in physical appearance. Character-specific realized access, dated events and realm syllabi are not rewritten; any conflicting story application remains OPEN for author reconciliation. Native Dragon Chirality enforcement and composite Resonance legality remain OPEN under the inherited standalone-manufacture prohibition.
+
+[Integration scope](../../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md).
+
+---
+
+## Earlier complete records — generic capability wording superseded only as stated
+
 # Native capability cross-reference · 2026-11-23
 
 The historical six-Dragon-generalist statement below is superseded by [three accessible Dragon native capabilities](../../L1_FANTASY/OPERATIONAL_DOMAINS.md), with differing individual specializations. Unicorn Genesis Field Topology, Primordial Resonance and Leviathan Genesis Expression are the other selected assignments. Sprite Resolution and Vaelith topology/coherence remain.

@@ -1,0 +1,4 @@
+package,recipe_ids,cubes_25_mm,cubes_7_mm,raw_material_value_eln_unrounded,raw_material_value_eln_display,status,exclusions
+Massive weapon passive reference,GLR;ID;IR,33,11,7041.513191855,7041.51,DERIVED,Base item; service; vaen; additional Dust; custom engraving and supply hardware
+Massive weapon all four reference,GLR;ID;IR;IA,46,18,9177.709460865,9177.71,DERIVED,Base item; service; vaen; additional Dust; custom engraving and supply hardware
+Armor all five reference,GLR;ID;ATT;SR;GEA,51,22,15246.703639386,15246.70,DERIVED,Base item; service; vaen; additional Dust; custom engraving and supply hardware

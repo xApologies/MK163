@@ -1,3 +1,19 @@
+# Current catalogue, transferable Cards and price scope — 2026-12-06
+
+The governing [AERA L1 master](https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L1/SHAPINGS/SHAPINGS_MASTER.csv) contains 328 records (218 Individual, 106 Summon, four Prime), 11 columns. This update neither copies a second active master nor changes any ID, rank or basin assignment. Proposed basins/repertoires retain status. Four standard Primes remain Rank 5/six basins; ordinary standards use 2–5. Rank, basin count, interface quality and actual draw are separate. Fire Orb/Fireball ROB, Genesis Shield OYGB, CSR OYBV and Beam YG remain standard; character-engineered reductions stay in their existing dated owners. Fire Orb and Fire Projectile are separate operations; General Metal Manipulation is Rank 3. Standalone Chirality Card/Binding manufacture remains forbidden; composite Resonance/native Dragon enforcement remains OPEN.
+
+The current [MK163 Shaping Card price owner](../L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CARD_CLASS_PRICES.md) uses Rank 1–5. Historical Foundational/Common/etc labels no longer name its active price ranks. The six single-basin **access interfaces** below retain 100 ELN each / 600 ELN total as a scope-pending reference, not six Rank 1 Shaping Cards or a newly approved 6,600 ELN kit. They gain no catalogue IDs or solved charging implementation here.
+
+Cards can be owned by employers and lent to trained workers. A smithy can own thermal/general metal manipulation Cards; each smith need not buy them personally. Possession, loan or activation does not confer mastery. Flight is a major civilian use, without a new discounted price or rank change. An active Card exclusively occupies its actual personal basin set across Card/Binding/native interfaces; inactivity releases the lock. Control, compatible access, fatigue and existing concurrency limits remain. [Personal Binding acquisition prices](../L2_WORLD_CIVILIZATION/ECONOMY/PERSONAL_BINDING_RANK_PRICES.md) describe permanent installations, not object Ain service.
+
+The [operational owner](OPERATIONAL_DOMAINS.md) identifies current generic AERA realm inheritance; all dated character Cards, access, Genesis Systems and earlier story selections remain unchanged. [Checkpoint decisions and source audit](../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md).
+
+---
+
+## Earlier record — scoped history retained
+
+Only the explicit equipment/economy selections supersede earlier wording in their stated scope. Unrelated facts and original source evidence remain unchanged.
+
 # MK163 Genesis Systems · author planning only
 
 [Genesis Systems planning](GENESIS_SYSTEMS_PLANNING.md) is the single active owner for four book-level coupled-Card concepts and their component/basin allocations. These are MK163 author selections with introduction arcs, topology, interface implementation, manufacturing and mastery OPEN; they are not new catalogue entries, independent conventional Shapings or universal AERA mechanics. Existing basin exclusivity remains: each complete system occupies all six personal basins once and cannot coexist with another complete system, ordinary active Cards or White Genesis Collapse. Kaira directs the topology; other practitioners contribute Shapings. No retired special Black Card or sixfold Neon subsystem is revived.

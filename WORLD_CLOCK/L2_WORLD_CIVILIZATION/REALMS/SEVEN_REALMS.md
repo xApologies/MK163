@@ -1,3 +1,15 @@
+# Current generic native-allocation reference · 2026-12-06
+
+Use the [current generic operational inheritance table](../../L1_FANTASY/OPERATIONAL_DOMAINS.md), pinned to [AERA `870f792d5d90004947acb315db26c091b14ff890`](https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md): Red Dragon Dimensional Geometry/Chirality with third specialization OPEN; Orange Vaelith Coherence/Decoherence only; Yellow Primordial Resonance/Elemental Transduction; Green Sprite Resolution unchanged; Blue Leviathan Genesis Expression; Violet Unicorn direct Genesis Field Topology weaving. This is a generic capability allocation, distinct from the unchanged primary structural-emphasis table and interpretive vaen pathways below. No color-to-basin exclusivity is selected.
+
+The equipment/economy D-02/D-05/D-06 consistency correction preserves all realm-entry permissions, ordinary travel boundaries, Black-bond exceptions, consent, Nyx's native Green eligibility, chronology, sources and mathematical/prophetic distinctions. It changes no character's realized access, dated event or realm syllabus by inference. Where a concrete MK163 story application conflicts with the newer generic framework, reconciliation remains **OPEN**. The [current standalone Chirality rule and its unresolved composite/native scope](../../L1_FANTASY/OPERATIONAL_DOMAINS.md) do not silently rewrite a battle or other selected story event.
+
+[Integration audit](../../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md).
+
+---
+
+## Earlier complete records — all nonconflicting selections preserved
+
 # Black Singularity travel exception · 2026-11-21
 
 The ordinary rule remains: White Realm humans can enter each chromatic realm; chromatic natives can visit White and their own realm but ordinarily cannot enter another chromatic realm. **Once bonded to Kaira as the Black Singularity**, her Black Sprite, Black Vaelith, Black Dragon, Black Unicorn, Black Primordial and Black Leviathan gain the specific exception to accompany her into other chromatic realms. Eligibility begins only when each bond forms, preserves agency/consent and does not compel attendance. No general race privilege, citizenship change, transfer mechanism or realm time ratio is inferred.

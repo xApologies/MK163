@@ -1,0 +1,46 @@
+{
+  "dungeon_id": "D11",
+  "upload_alias": "G03",
+  "nodes": 236,
+  "passages": 490,
+  "regions": 36,
+  "water_features": 28,
+  "difficulty_counts": {
+    "hard": 88,
+    "low": 125,
+    "medium": 277
+  },
+  "region_types": {
+    "crystal_field": 4,
+    "eldris_formation": 4,
+    "genesis_forest": 8,
+    "geological_zone": 12,
+    "natural_velis": 4,
+    "vaen_formation": 4
+  },
+  "water_types": {
+    "cascade_candidate": 4,
+    "partly_flooded_passage": 4,
+    "river": 4,
+    "subterranean_lake": 8,
+    "subterranean_stream": 8
+  },
+  "source_graph_sha256": "3e2685263e31213c9342469778464e57d0e139a4ce85d309479b9787c0a0b077",
+  "status": "AUTHORED_ENVIRONMENTAL_PROPOSAL",
+  "ecology_status_counts": {
+    "ordinary_invertebrates": {
+      "POSSIBLE_NOT_LOCALLY_ASSIGNED": 82,
+      "PROPOSED_LOCAL_HABITAT": 154
+    },
+    "genesis_expressed_invertebrates": {
+      "POSSIBLE_NOT_LOCALLY_ASSIGNED": 132,
+      "PROPOSED_LOCAL_HABITAT": 104
+    },
+    "other_resident_fauna": {
+      "ABSENT_AUTHOR_CONSTRAINT": 236
+    }
+  },
+  "survey_observations_created": false,
+  "story_days_created": false,
+  "fixed_encounters_created": false
+}

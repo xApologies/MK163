@@ -1,3 +1,15 @@
+# Current generic Orange-native inheritance · 2026-12-06
+
+The inherited [AERA native assignment at `870f792d5d90004947acb315db26c091b14ff890`](https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md) selects **Coherence and Decoherence only** for Vaelith. Restoration belongs to Coherence; **Regeneration and Rebirth are not separate current generic disciplines**. Biological branching/repair language in earlier evidence remains an anatomical description under Coherence, not a restored additional discipline. The primary **Topology** emphasis, four-part distributed living system, shell, anatomy, energetic reproduction and consent remain unchanged.
+
+This D-05 correction updates generic inheritance only. It adds no resurrection, immortality, completed healing, extra access or new mechanism to a specific companion. Earlier explicit MK163 character applications remain source-scoped and any conflicting application is **OPEN for author reconciliation**. In particular, the selected Day 1800 formal second Black Binding and the **OPEN city-restoration chronology/mechanism dependency** immediately below are unchanged; no pre-Binding reciprocal amplification or resolved restoration is inferred. Later Paragon healing remains in its existing narrative scope.
+
+[Operational inheritance and boundaries](../../L1_FANTASY/OPERATIONAL_DOMAINS.md) · [Source decisions](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/DECISION_LEDGER.md) · [Integration audit](../../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md).
+
+---
+
+## Earlier complete records — preserved with the generic inheritance scope above
+
 # Book Orange city-restoration dependency · checkpoint 013
 
 Formal second Black Binding is now selected for Day 1800 after return to the White Realm. This supersedes the earlier in-Orange-Realm bond placement. The living city, distributed Genesis-energy nexus, recursive ELDRIS-origin corruption, independent consent and objective of helping heal the city remain selected. The earlier bond-before-amplified-restoration sequence is an explicitly OPEN dependency: restoration chronology and mechanism require author reconciliation. Do not assert pre-Binding reciprocal amplification, invent a substitute, or claim that this checkpoint resolves the city restoration.

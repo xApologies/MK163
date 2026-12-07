@@ -1,0 +1,222 @@
+{
+  "status": "PASS",
+  "included_validator": {
+    "result": "PASS",
+    "checks": 1062,
+    "repository_sources_verified": 32,
+    "catalogue_records": 328,
+    "recipes": 8,
+    "ordinary_crystal_buyback_example_eln": "5880",
+    "weapon_passive_crystals_eln": "7041.51",
+    "weapon_all_four_crystals_eln": "9177.71",
+    "armor_all_five_crystals_eln": "15246.70",
+    "manifest_checked": true
+  },
+  "independent_checks": 239,
+  "original_failure": {
+    "check": "Complete manifest coverage",
+    "cause": "Windows backslashes in str(Path.relative_to()) differ from POSIX manifest paths; all earlier source/arithmetic checks pass.",
+    "patch_before": "str(p.relative_to(P))",
+    "patch_after": "p.relative_to(P).as_posix()",
+    "original_sha256": "fe53788644599638e3a41e263bc3236c2a79f9238db8b5a996798531fc2bfc53",
+    "source_script_modified": false
+  },
+  "manifest_entries": 70,
+  "repository_sources": 32,
+  "actual_MK163_baseline_files_verified": 16,
+  "attachments_verified": 14,
+  "baseline": "3f627d14775814c1394f691cd2d5f65bc5647425",
+  "recipe_totals": [
+    {
+      "recipe_id": "GLR",
+      "name": "Gravitational Load Reduction",
+      "cubes_25_mm": "11",
+      "cubes_7_mm": "5",
+      "crystal_mass_g": "1485.788967284",
+      "raw_material_value_eln_unrounded": "2148.094784761",
+      "raw_material_value_eln_display": "2148.09",
+      "status": "APPROVED",
+      "service_included": "false",
+      "vaen_and_dust_costs": "TBD_NOT_ZERO"
+    },
+    {
+      "recipe_id": "ID",
+      "name": "Inertial Decoupling",
+      "cubes_25_mm": "11",
+      "cubes_7_mm": "3",
+      "crystal_mass_g": "1712.839816516",
+      "raw_material_value_eln_unrounded": "2446.709203547",
+      "raw_material_value_eln_display": "2446.71",
+      "status": "APPROVED",
+      "service_included": "false",
+      "vaen_and_dust_costs": "TBD_NOT_ZERO"
+    },
+    {
+      "recipe_id": "IR",
+      "name": "Impact Recoupling",
+      "cubes_25_mm": "11",
+      "cubes_7_mm": "3",
+      "crystal_mass_g": "1712.839816516",
+      "raw_material_value_eln_unrounded": "2446.709203547",
+      "raw_material_value_eln_display": "2446.71",
+      "status": "APPROVED",
+      "service_included": "false",
+      "vaen_and_dust_costs": "TBD_NOT_ZERO"
+    },
+    {
+      "recipe_id": "IA",
+      "name": "Impact Amplification",
+      "cubes_25_mm": "13",
+      "cubes_7_mm": "7",
+      "crystal_mass_g": "1856.701272260",
+      "raw_material_value_eln_unrounded": "2136.196269010",
+      "raw_material_value_eln_display": "2136.20",
+      "status": "APPROVED",
+      "service_included": "false",
+      "vaen_and_dust_costs": "TBD_NOT_ZERO"
+    },
+    {
+      "recipe_id": "ATT",
+      "name": "Impact Attenuation",
+      "cubes_25_mm": "9",
+      "cubes_7_mm": "6",
+      "crystal_mass_g": "1388.859215964",
+      "raw_material_value_eln_unrounded": "1884.114909351",
+      "raw_material_value_eln_display": "1884.11",
+      "status": "APPROVED",
+      "service_included": "false",
+      "vaen_and_dust_costs": "TBD_NOT_ZERO"
+    },
+    {
+      "recipe_id": "SR",
+      "name": "Structural Reinforcement",
+      "cubes_25_mm": "8",
+      "cubes_7_mm": "3",
+      "crystal_mass_g": "1326.997506229",
+      "raw_material_value_eln_unrounded": "3462.326725484",
+      "raw_material_value_eln_display": "3462.33",
+      "status": "APPROVED",
+      "service_included": "false",
+      "vaen_and_dust_costs": "TBD_NOT_ZERO"
+    },
+    {
+      "recipe_id": "GEA",
+      "name": "Genesis Energy Attenuation",
+      "cubes_25_mm": "12",
+      "cubes_7_mm": "5",
+      "crystal_mass_g": "1891.645318245",
+      "raw_material_value_eln_unrounded": "5305.458016243",
+      "raw_material_value_eln_display": "5305.46",
+      "status": "APPROVED",
+      "service_included": "false",
+      "vaen_and_dust_costs": "TBD_NOT_ZERO"
+    },
+    {
+      "recipe_id": "GLR_LIGHT_PROPOSAL",
+      "name": "Reduced robe Gravitational Load Reduction proposal",
+      "cubes_25_mm": "3",
+      "cubes_7_mm": "3",
+      "crystal_mass_g": "383.822054372",
+      "raw_material_value_eln_unrounded": "458.180805058",
+      "raw_material_value_eln_display": "458.18",
+      "status": "WORKING_PROPOSAL",
+      "service_included": "false",
+      "vaen_and_dust_costs": "TBD_NOT_ZERO"
+    }
+  ],
+  "package_totals": [
+    {
+      "package": "Massive weapon passive reference",
+      "recipe_ids": "GLR;ID;IR",
+      "cubes_25_mm": "33",
+      "cubes_7_mm": "11",
+      "raw_material_value_eln_unrounded": "7041.513191855",
+      "raw_material_value_eln_display": "7041.51",
+      "status": "DERIVED",
+      "exclusions": "Base item; service; vaen; additional Dust; custom engraving and supply hardware"
+    },
+    {
+      "package": "Massive weapon all four reference",
+      "recipe_ids": "GLR;ID;IR;IA",
+      "cubes_25_mm": "46",
+      "cubes_7_mm": "18",
+      "raw_material_value_eln_unrounded": "9177.709460865",
+      "raw_material_value_eln_display": "9177.71",
+      "status": "DERIVED",
+      "exclusions": "Base item; service; vaen; additional Dust; custom engraving and supply hardware"
+    },
+    {
+      "package": "Armor all five reference",
+      "recipe_ids": "GLR;ID;ATT;SR;GEA",
+      "cubes_25_mm": "51",
+      "cubes_7_mm": "22",
+      "raw_material_value_eln_unrounded": "15246.703639386",
+      "raw_material_value_eln_display": "15246.70",
+      "status": "DERIVED",
+      "exclusions": "Base item; service; vaen; additional Dust; custom engraving and supply hardware"
+    }
+  ],
+  "light_recipe_reduction_percent": "78.67",
+  "D11": {
+    "nodes": 236,
+    "passages": 490,
+    "interstratum_connections": 36,
+    "cycles": 255,
+    "regions": 36,
+    "water_features": 28,
+    "crystal_nodes": 26,
+    "status": "PROPOSED environmental locations; no yield, stock, route or narrative date selected"
+  },
+  "prior_duplicate_paths": {
+    "sources/attachments/D11_companion/environment_nodes_001.csv": [],
+    "sources/attachments/D11_companion/environment_passages_001.csv": [],
+    "sources/attachments/D11_companion/environment_regions_001.csv": [],
+    "sources/attachments/D11_companion/environment_summary_001.json": [],
+    "sources/attachments/D11_companion/environment_waterways_001.csv": [],
+    "sources/attachments/D11_atlas/data/dungeon_graph.json": [],
+    "sources/attachments/D11_atlas/data/nodes.csv": [],
+    "sources/attachments/D11_atlas/data/edges.csv": [],
+    "sources/attachments/D11_atlas/data/stratum_connections.csv": [],
+    "sources/attachments/D11_atlas/data/VALIDATION.json": [],
+    "sources/attachments/D11_atlas/config/dungeon_spec.json": [],
+    "sources/attachments/D11_atlas/AUTHOR_DECISIONS_AND_SCOPE.md": [],
+    "sources/attachments/D11_atlas/DATA_DICTIONARY.md": [],
+    "sources/attachments/BINDING_CIRCLE_AUTHOR_SKETCH.jpg": [
+      "PROVENANCE/SOURCE_DOCUMENTS/IMAGES/IMG_5485.jpg"
+    ]
+  },
+  "currency": "1 Red eln = 180 ahm",
+  "income_monthly": [
+    310,
+    580,
+    890,
+    1290,
+    3000,
+    5100
+  ],
+  "mass_H": [
+    1,
+    13,
+    143,
+    1001,
+    5005,
+    15015
+  ],
+  "charging_C": [
+    1,
+    3,
+    9,
+    18,
+    36,
+    72
+  ],
+  "open_boundaries": [
+    "Reduced light-robe recipe and 150 ELN service benchmark are working proposals.",
+    "Recipe totals exclude base item, service, vaen, additional Dust and custom work.",
+    "Robe quotes are conditional, not new definitive tariffs.",
+    "Ordinary crystal buyback40%; Dust/White buyback and access-Card600 scope remain OPEN.",
+    "Yellow49 ELN/100g historical contract and35+7+7 shares preserved; no invented prospective shares.",
+    "AERA catalogue and sources are references only; no AERA update performed."
+  ],
+  "nonblocking_source_limit": "D11 scope document retains its historical pre-companion OPEN frontier; later companion data is proposed evidence, not a contradiction requiring source rewriting."
+}

@@ -15,3 +15,7 @@ Detailed current records follow. Do not substitute the old LIVE_MODEL_001 summar
 - [Shared fatigue, basin access and cross-interface constraints](FATIGUE_AND_CROSS_INTERFACE_CONCURRENCY.md)
 - [ER Foam — spatially locked tactile topology](ER_FOAM_PROJECTION.md)
 - [Eight prophecies — complete source manuscripts and MK163 realization](PROPHECIES/FRAMEWORK_AND_CORRESPONDENCE.md)
+
+## Equipment/economy checkpoint
+
+[Current Shaping catalogue and access-Card scope](GENESIS_CARDS.md) · [Personal installation versus object manufacture](BINDING_CIRCLES_AND_INSTALLATION.md) · [Scoped generic realm inheritance](OPERATIONAL_DOMAINS.md) · [Audit](../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md).

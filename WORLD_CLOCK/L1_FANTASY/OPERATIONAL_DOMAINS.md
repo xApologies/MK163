@@ -1,3 +1,26 @@
+# Current generic AERA inheritance · equipment/economy checkpoint 2026-12-06
+
+**Scope: D-02, D-05 and D-06, generic framework consistency only.** The equipment/economy handoff preserves the published AERA catalogue and realm corrections at commit `870f792d5d90004947acb315db26c091b14ff890`. Its [native assignment owner](https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md) now supplies these inherited defaults:
+
+| Native population | Current generic capability allocation |
+|---|---|
+| Red Dragons | Dimensional Geometry, including CSR flight, and Chirality; third specialization **OPEN** |
+| Orange Vaelith | Coherence and Decoherence only; restoration belongs to Coherence, not separate Regeneration or Rebirth disciplines |
+| Yellow Primordials | Resonance and Elemental Transduction, moved from Red; no redundant separate Structural Augmentation discipline |
+| Green Sprites | Resolution and existing collective mechanics unchanged |
+| Blue Leviathans | Genesis Expression |
+| Violet Unicorns | Genesis Field Topology through direct field weaving, not an individual catalogue Shaping |
+
+These allocations do not change the existing **primary structural-emphasis table**, L0 chain, energy-basin identities, prophecies, six-stage lifecycle or realm travel permissions. There is no color-to-basin exclusivity. Natural native populations are not identical to the catalogue's artificial miniature summons.
+
+[Current AERA operations](https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L1/OPERATIONS.md) distinguish L1 Chirality void/unmaking from the unchanged L0 structural vocabulary. Standalone Chirality is forbidden, including standalone Card and Binding manufacture; **composite Resonance legality and native Dragon enforcement remain OPEN**. Do not infer blanket legality, broaden the prohibition to the composite, or cancel an established story event. The published 328-row catalogue, ranks and basin assignments are preserved upstream; this checkpoint installs no replacement rows in MK163.
+
+The earlier November native-access descriptions below remain complete evidence. They do not override this current **generic inheritance summary**. Applying changed generic defaults to a particular character's acquired/native access, dated event, planned battle, companion or realm syllabus remains **OPEN where it would conflict with an explicit MK163 selection**; none is retroactively rewritten here. The existing Orange city-restoration/Binding dependency remains OPEN. [Package decision ledger](../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/DECISION_LEDGER.md) · [Integration scope](../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md).
+
+---
+
+## Earlier complete records — generic allocation superseded only in the stated scope
+
 # MK163 realm emphases versus the universal operational taxonomy
 
 **Book Red consolidation · 2026-11-07.** ## Upstream chain retained

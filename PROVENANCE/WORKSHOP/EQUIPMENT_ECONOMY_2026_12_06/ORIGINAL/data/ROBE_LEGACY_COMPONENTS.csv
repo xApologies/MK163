@@ -1,0 +1,7 @@
+layers,ring_material_eln,reference_labor_eln,old_complete_mass_reduction_allowance_eln,reference_margin_eln,historical_total_eln,status,scope
+1,170,140,150,100,560,PRESERVED,Historical components; old all-in total superseded for new material-plus-service model
+2,340,180,150,100,770,PRESERVED,Historical components; old all-in total superseded for new material-plus-service model
+3,510,220,150,100,980,PRESERVED,Historical components; old all-in total superseded for new material-plus-service model
+4,680,260,150,100,1190,PRESERVED,Historical components; old all-in total superseded for new material-plus-service model
+5,850,300,150,100,1400,PRESERVED,Historical components; old all-in total superseded for new material-plus-service model
+5,850,300,150,250,1550,PRESERVED,"Original reference; later Registry wholesale 1550 / retail 1700, pending scoped repricing"

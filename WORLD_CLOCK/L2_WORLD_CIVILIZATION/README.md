@@ -1,3 +1,17 @@
+# Equipment and economy checkpoint · 2026-12-06
+
+MK163 now uses selected Rank 1–5 Shaping Card/personal Binding prices, revised conventional weapon/leather benchmarks, 40% independent R–V crystal buyback, seven approved equipment crystal recipes and reusable prepared-sigil enchanting. Service of 100–200 ELN is approved; 150 ELN and the reduced lighter-robe recipe remain working benchmarks/proposals. Crystal subtotals exclude unpriced inputs; historical Yellow contracts, access-Card 600-ELN scope and final robe tariffs remain OPEN. No dated transaction, story day or calendar changes.
+
+Book Orange Green remains closed at the City 21 palace shrug. City 52/4, City 40/8 and City 21/8 staffing, all prior day rows, Day 1801 boundary, certifications 54/77/80, D06 timing and Yellow restoration dependency are preserved. AERA's 328-row catalogue is inherited at commit `870f792` without modification or a competing local master. AERA and MK-ULTRA are not updated by this MK163 task.
+
+[Card prices](ECONOMY/GENESIS_CARD_CLASS_PRICES.md) · [Personal Bindings](ECONOMY/PERSONAL_BINDING_RANK_PRICES.md) · [Crystal market](ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md) · [Armor and robe economics](ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md) · [Aineth](TECHNOLOGY/ENCHANTING_AINETH.md) · [Integration audit](../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — scoped history retained
+
+Only the explicit equipment/economy selections supersede earlier wording in their stated scope. Unrelated facts and original source evidence remain unchanged.
+
 # Cumulative 004 additions
 
 [Stabilized territories](GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) · [Commercial forestry](AGRICULTURE/COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md) · [Tea Rings](CULTURE/TEA_HOUSE_TRADITION.md)

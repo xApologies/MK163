@@ -1,0 +1,632 @@
+{
+  "archive_sha256": "ef4ae51581be402ee5874cb25f433367647767d75b397875a7a3b1fa304fe2b8",
+  "baseline": "3f627d14775814c1394f691cd2d5f65bc5647425",
+  "files": [
+    {
+      "package_path": "ACCUMULATED_MODEL.md",
+      "sha256": "5a7c1c89e5becaf0c1774c06a688f17e2412556e6fb40c65c24ff159d7b5f5b4",
+      "bytes": 36808,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/ACCUMULATED_MODEL.md"
+    },
+    {
+      "package_path": "data/CARD_BINDING_PRICES.csv",
+      "sha256": "c2db989c07f4d947216142b515e552c443ef443417011fe77710b9edf763bab3",
+      "bytes": 734,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/data/CARD_BINDING_PRICES.csv"
+    },
+    {
+      "package_path": "data/CRYSTAL_MARKET.csv",
+      "sha256": "90e6d8fe73c0fe276dcb7b82d87125a60ce32fe5de48be27d9b0aadabd3b9874",
+      "bytes": 1067,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/data/CRYSTAL_MARKET.csv"
+    },
+    {
+      "package_path": "data/CRYSTAL_STANDARDS.csv",
+      "sha256": "5a8ddc445952db9aa9baa8d7c89e083c6fc7c26f07e8980acb4f7a3bc256df79",
+      "bytes": 1262,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/data/CRYSTAL_STANDARDS.csv"
+    },
+    {
+      "package_path": "data/D11_CRYSTAL_LOCATIONS.csv",
+      "sha256": "60291fe9c6c5dc3560a532d21d91e1049b45b1a0dfb7ec89179444926d302fb3",
+      "bytes": 868,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/data/D11_CRYSTAL_LOCATIONS.csv"
+    },
+    {
+      "package_path": "data/ENCHANTMENT_RECIPES.csv",
+      "sha256": "450ee5aedc5e30006cf6085d1bc1d4f3e4775aef1864bbfa1af2d08f59f663d5",
+      "bytes": 2156,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/data/ENCHANTMENT_RECIPES.csv"
+    },
+    {
+      "package_path": "data/EQUIPMENT_BASE_PRICES.csv",
+      "sha256": "7982d4c4570695781f25c07983023ed856388d287ca57007c9cd7e080c901fac",
+      "bytes": 1365,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/data/EQUIPMENT_BASE_PRICES.csv"
+    },
+    {
+      "package_path": "data/HARVEST_EXAMPLE.csv",
+      "sha256": "b3a3f8c39257d8007a2718703dd18e47f6a406fd73044dbb12e02ac0c65565ad",
+      "bytes": 104,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/data/HARVEST_EXAMPLE.csv"
+    },
+    {
+      "package_path": "data/INCOME_REFERENCE.csv",
+      "sha256": "adf1da269fdbdf61a672ed25ac390dbe314c082bcda3ecf2044af4d60efe87f2",
+      "bytes": 240,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/data/INCOME_REFERENCE.csv"
+    },
+    {
+      "package_path": "data/PACKAGE_TOTALS.csv",
+      "sha256": "6233537b0091360df2d1619d57248f87d670fe95f90836ee86277920e4dc0dae",
+      "bytes": 610,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/data/PACKAGE_TOTALS.csv"
+    },
+    {
+      "package_path": "data/RECIPE_TOTALS.csv",
+      "sha256": "f61f5936d53dee76e2d1156cc3b8622cff01bd1f95e81632164974a6e7615ac9",
+      "bytes": 984,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/data/RECIPE_TOTALS.csv"
+    },
+    {
+      "package_path": "data/ROBE_LEGACY_COMPONENTS.csv",
+      "sha256": "2337e2fdcef12ed3b5e03a9207cf81206be6dee25bc6a7455a18a92182ec7699",
+      "bytes": 864,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/data/ROBE_LEGACY_COMPONENTS.csv"
+    },
+    {
+      "package_path": "data/ROBE_SCENARIOS.csv",
+      "sha256": "309a2c4737fbfb80db25ff46e85f5bd7f9f088e542cf71243d6a739af268b400",
+      "bytes": 1773,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/data/ROBE_SCENARIOS.csv"
+    },
+    {
+      "package_path": "DECISION_LEDGER.md",
+      "sha256": "fdae4abc32331fa9e38b823bfde1b0ccd03fc9a16ca2b2bd9101cc358cbe7ea5",
+      "bytes": 16653,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/DECISION_LEDGER.md"
+    },
+    {
+      "package_path": "executable.md",
+      "sha256": "867f37d9274d56526e6e0f195b7f3ed149d1daa5f8610ffe779b9faa7addda23",
+      "bytes": 17269,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/executable.md"
+    },
+    {
+      "package_path": "model/checkpoint.json",
+      "sha256": "ce5e39b63e28ee7a4b46eff4d14e7dae4aeb5019e1536f66db8fabfffc671d9e",
+      "bytes": 26337,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/model/checkpoint.json"
+    },
+    {
+      "package_path": "OPEN_ITEMS.md",
+      "sha256": "65d3b04a00b91669a66bbcc6bbe86578b1aba13578f0a3331f8319a52d0c3199",
+      "bytes": 9528,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/OPEN_ITEMS.md"
+    },
+    {
+      "package_path": "README.md",
+      "sha256": "36f7ddec95d8dd8b3f6517e7c1a0f11d867930e3da3dd66205687747090dfab3",
+      "bytes": 4417,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/README.md"
+    },
+    {
+      "package_path": "REPOSITORY_UPDATE_MAP.md",
+      "sha256": "a3779a2b56b6da2ca5e11c45a088bc1cb55d26cc03d91c44a77a3207f9412dd5",
+      "bytes": 16508,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/REPOSITORY_UPDATE_MAP.md"
+    },
+    {
+      "package_path": "scripts/audit_checkpoint.py",
+      "sha256": "fe53788644599638e3a41e263bc3236c2a79f9238db8b5a996798531fc2bfc53",
+      "bytes": 11389,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/scripts/audit_checkpoint.py"
+    },
+    {
+      "package_path": "SHA256SUMS.txt",
+      "sha256": "d5d628725f0c5c08d0e8c9a8a1fbf5062ec801b99c0aa87db0495af573dc47fa",
+      "bytes": 8520,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/SHA256SUMS.txt"
+    },
+    {
+      "package_path": "SOURCE_REGISTER.md",
+      "sha256": "02c3365978e5de6b1d1473d3937f1dd69142c1dd918af296918eafb518fa33eb",
+      "bytes": 10321,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/SOURCE_REGISTER.md"
+    },
+    {
+      "package_path": "sources/attachment_manifest.json",
+      "sha256": "b142e171f6609d77195045237ec43a74f48f61243208d7a131383fdf6c442e11",
+      "bytes": 5134,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/sources/attachment_manifest.json"
+    },
+    {
+      "package_path": "sources/attachments/BINDING_CIRCLE_AUTHOR_SKETCH.jpg",
+      "sha256": "328b52833bec5a10c157576c792fd577c0543ace45c8b7fc2a206d764015524f",
+      "bytes": 145723,
+      "storage": "EXISTING_EXACT_BYTES",
+      "path": "PROVENANCE/SOURCE_DOCUMENTS/IMAGES/IMG_5485.jpg"
+    },
+    {
+      "package_path": "sources/attachments/D11_atlas/AUTHOR_DECISIONS_AND_SCOPE.md",
+      "sha256": "883d7a76361f0658e622bfbf4cbbed2af19e00c0e11d76723ddfe4de35a5664e",
+      "bytes": 5899,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/sources/attachments/D11_atlas/AUTHOR_DECISIONS_AND_SCOPE.md"
+    },
+    {
+      "package_path": "sources/attachments/D11_atlas/config/dungeon_spec.json",
+      "sha256": "12139643801805feec9038c5de05973b5621eb4181ab2d14a24814d4cf9954fd",
+      "bytes": 3934,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/sources/attachments/D11_atlas/config/dungeon_spec.json"
+    },
+    {
+      "package_path": "sources/attachments/D11_atlas/data/dungeon_graph.json",
+      "sha256": "3e2685263e31213c9342469778464e57d0e139a4ce85d309479b9787c0a0b077",
+      "bytes": 534165,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/sources/attachments/D11_atlas/data/dungeon_graph.json"
+    },
+    {
+      "package_path": "sources/attachments/D11_atlas/data/edges.csv",
+      "sha256": "7fc37dfc5c6c61b610fb54734dd76e8be42fe72d2b530b4c54f7fe7b532689c4",
+      "bytes": 122814,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/sources/attachments/D11_atlas/data/edges.csv"
+    },
+    {
+      "package_path": "sources/attachments/D11_atlas/data/nodes.csv",
+      "sha256": "a544736f0f9455d215f4a36bbd4ad70269fa29592dc7dc6320092af1fa860c7b",
+      "bytes": 38068,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/sources/attachments/D11_atlas/data/nodes.csv"
+    },
+    {
+      "package_path": "sources/attachments/D11_atlas/data/stratum_connections.csv",
+      "sha256": "73718d8d2632039df750cc6c4a649552d6ece2d9618db3df09bf53576f08b35d",
+      "bytes": 1446,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/sources/attachments/D11_atlas/data/stratum_connections.csv"
+    },
+    {
+      "package_path": "sources/attachments/D11_atlas/data/VALIDATION.json",
+      "sha256": "c858d52cf5660f7da1f0caec8ff567270a915f99a0458eace60e8d40c22e1395",
+      "bytes": 2968,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/sources/attachments/D11_atlas/data/VALIDATION.json"
+    },
+    {
+      "package_path": "sources/attachments/D11_atlas/DATA_DICTIONARY.md",
+      "sha256": "22509887f8f7dd927b3fa6dce96eefd92b0ed2c1c118cfa1b4f943b72eb198ba",
+      "bytes": 7300,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/sources/attachments/D11_atlas/DATA_DICTIONARY.md"
+    },
+    {
+      "package_path": "sources/attachments/D11_companion/environment_nodes_001.csv",
+      "sha256": "d62b177c33e54914bb8f574f69b10790dbfb3909b9cbbfe00f867db30d62a87e",
+      "bytes": 1012558,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/sources/attachments/D11_companion/environment_nodes_001.csv"
+    },
+    {
+      "package_path": "sources/attachments/D11_companion/environment_passages_001.csv",
+      "sha256": "2a5fd6e67dddd552e62477eeaeb29ba4e00d11a1b764a146e4f38638554cca09",
+      "bytes": 600411,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/sources/attachments/D11_companion/environment_passages_001.csv"
+    },
+    {
+      "package_path": "sources/attachments/D11_companion/environment_regions_001.csv",
+      "sha256": "1f4ac6465d1e0be914f88adefbc3d74ce0989a0fbb6483c059ad5b2af421160c",
+      "bytes": 28040,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/sources/attachments/D11_companion/environment_regions_001.csv"
+    },
+    {
+      "package_path": "sources/attachments/D11_companion/environment_summary_001.json",
+      "sha256": "7943061cb2e3e552d1cf8a90cf041860e4c33f9331ec5024eaca850981827d7a",
+      "bytes": 1143,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/sources/attachments/D11_companion/environment_summary_001.json"
+    },
+    {
+      "package_path": "sources/attachments/D11_companion/environment_waterways_001.csv",
+      "sha256": "ccc08fc2b3dcaf0f836a1cd9de8d2ffa1b5a556114a2d42527ec1637ddc34f33",
+      "bytes": 15070,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/sources/attachments/D11_companion/environment_waterways_001.csv"
+    },
+    {
+      "package_path": "sources/repositories/AERA/AGENTS.reference.txt",
+      "sha256": "7127a27151ea550b112dcaf5699a9e8b8780d840164cc6b076716bb1c3a15e6f",
+      "bytes": 1678,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/AERA",
+      "commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "path": "AGENTS.md",
+      "git_blob_sha": "3a7b063126f20ade865c97640d519993baa48748",
+      "url": "https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/AGENTS.md"
+    },
+    {
+      "package_path": "sources/repositories/AERA/L1/INTERFACES/02_BINDING_CIRCLES.md",
+      "sha256": "cfef3a7cbcadeaf1263c699af58964bc583a7ea8728b8b7ac68641b4a767e645",
+      "bytes": 3113,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/AERA",
+      "commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "path": "L1/INTERFACES/02_BINDING_CIRCLES.md",
+      "git_blob_sha": "f83cd2710e70e54332a9b5e9b742cf6eb314d7d5",
+      "url": "https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L1/INTERFACES/02_BINDING_CIRCLES.md"
+    },
+    {
+      "package_path": "sources/repositories/AERA/L1/NEUROGENESIS/04_LONGEVITY.md",
+      "sha256": "03e0b8761e1a487399734ab842a48d5da2554d40c244413d933e5700966dbcd7",
+      "bytes": 1296,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/AERA",
+      "commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "path": "L1/NEUROGENESIS/04_LONGEVITY.md",
+      "git_blob_sha": "40abfa1ba1066d30a0c349ddd0eb16c634bcf213",
+      "url": "https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L1/NEUROGENESIS/04_LONGEVITY.md"
+    },
+    {
+      "package_path": "sources/repositories/AERA/L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "sha256": "253a403c6238a76cfd91cca7a0e698f45811ccd98edb75936d110995a1e27166",
+      "bytes": 4126,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/AERA",
+      "commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "path": "L1/SHAPINGS/AUTHORITY_AND_OPEN.md",
+      "git_blob_sha": "c35cb604e6f4ad855a6a8358d94549eac54d3440",
+      "url": "https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L1/SHAPINGS/AUTHORITY_AND_OPEN.md"
+    },
+    {
+      "package_path": "sources/repositories/AERA/L1/SHAPINGS/CATALOGUE_RULES.md",
+      "sha256": "3e7c06bdb18650004de4a9fdcba8cfbd0c1d4e4c15d32a7c02201646f5eb2375",
+      "bytes": 8236,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/AERA",
+      "commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "path": "L1/SHAPINGS/CATALOGUE_RULES.md",
+      "git_blob_sha": "b210462e3bee54982a078043f6bf1a385cf0ec41",
+      "url": "https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L1/SHAPINGS/CATALOGUE_RULES.md"
+    },
+    {
+      "package_path": "sources/repositories/AERA/L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "sha256": "544b0b14ddfbbdafb51fc563635fe58b27c77d0f88a6c3b29387aec26cde20d3",
+      "bytes": 2919,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/AERA",
+      "commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "path": "L1/SHAPINGS/PRICING_AND_SCHEMA.md",
+      "git_blob_sha": "434c9d6b9c7063f35c2d0c83200756230daf7fcb",
+      "url": "https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L1/SHAPINGS/PRICING_AND_SCHEMA.md"
+    },
+    {
+      "package_path": "sources/repositories/AERA/L1/SHAPINGS/README.md",
+      "sha256": "8f8f8f7856c7090fa6aa4cd400d9f545801ad31acad2ba12aeed9089d9a130bd",
+      "bytes": 2783,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/AERA",
+      "commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "path": "L1/SHAPINGS/README.md",
+      "git_blob_sha": "9849a0d05927d317db7affa3cab505ffb171e75d",
+      "url": "https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L1/SHAPINGS/README.md"
+    },
+    {
+      "package_path": "sources/repositories/AERA/L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "sha256": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832",
+      "bytes": 48778,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/AERA",
+      "commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "path": "L1/SHAPINGS/SHAPINGS_MASTER.csv",
+      "git_blob_sha": "690499727edb0b69f48f61059994554151abd888",
+      "url": "https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L1/SHAPINGS/SHAPINGS_MASTER.csv"
+    },
+    {
+      "package_path": "sources/repositories/AERA/L2/ENCHANTING/01_IDENTITY_AND_FABRICATION.md",
+      "sha256": "f9aaaa386038d9cef44c3d82f2beddde62fedb06e5c46280c7011acb842d89a9",
+      "bytes": 2416,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/AERA",
+      "commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "path": "L2/ENCHANTING/01_IDENTITY_AND_FABRICATION.md",
+      "git_blob_sha": "ea14c1b23154afc24e4feb21ae70bbe86b1c2768",
+      "url": "https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/ENCHANTING/01_IDENTITY_AND_FABRICATION.md"
+    },
+    {
+      "package_path": "sources/repositories/AERA/L2/ENCHANTING/02_FOUR_CONFIGURATIONS.md",
+      "sha256": "4f015ae309fb7a2ce24e519244df5b68b89a85490b6d36fc1e40112e237ce24c",
+      "bytes": 2309,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/AERA",
+      "commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "path": "L2/ENCHANTING/02_FOUR_CONFIGURATIONS.md",
+      "git_blob_sha": "1cf1489002924049af6f377cd8bbe0e1c5310d3f",
+      "url": "https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/ENCHANTING/02_FOUR_CONFIGURATIONS.md"
+    },
+    {
+      "package_path": "sources/repositories/AERA/L2/ENCHANTING/03_ENERGY_SOURCES_AND_SCOPE.md",
+      "sha256": "5517b9c4a94dd02c80f2630b23e6048a8c1d23670dbd771ed72b2d5227606c6d",
+      "bytes": 2045,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/AERA",
+      "commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "path": "L2/ENCHANTING/03_ENERGY_SOURCES_AND_SCOPE.md",
+      "git_blob_sha": "25e649036b865d8f38d5457ea0da206878a923f5",
+      "url": "https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/ENCHANTING/03_ENERGY_SOURCES_AND_SCOPE.md"
+    },
+    {
+      "package_path": "sources/repositories/AERA/L2/ENVIRONMENT/04_STORMS_AND_DOMAI.md",
+      "sha256": "a1059b6f7084ddf3bebea0ff40a36224b27ac648f0e92c5b64c83abee4ca40d6",
+      "bytes": 4886,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/AERA",
+      "commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "path": "L2/ENVIRONMENT/04_STORMS_AND_DOMAI.md",
+      "git_blob_sha": "c54e412b02f97bc968b4753ac17f433defde0b38",
+      "url": "https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/ENVIRONMENT/04_STORMS_AND_DOMAI.md"
+    },
+    {
+      "package_path": "sources/repositories/AERA/L2/ENVIRONMENT/07_GENESIS_MINES.md",
+      "sha256": "87d8e84c936b2f6991064e9876505c928dcb21e746b8b0d9ea5d76d53ff3c3df",
+      "bytes": 4318,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/AERA",
+      "commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "path": "L2/ENVIRONMENT/07_GENESIS_MINES.md",
+      "git_blob_sha": "029a7209a6f0a3c70a9f08b7e8b3ba392f041ab7",
+      "url": "https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/ENVIRONMENT/07_GENESIS_MINES.md"
+    },
+    {
+      "package_path": "sources/repositories/AERA/L2/SIGILS_ARCHITECTS_VELIS.md",
+      "sha256": "9c6b12be08af4bdcc1e22f1a68dc179b0b27a2fb9e756fb5c2d3a68edc1001c2",
+      "bytes": 3385,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/AERA",
+      "commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "path": "L2/SIGILS_ARCHITECTS_VELIS.md",
+      "git_blob_sha": "99687c982dcf4159066918d4bf832d94750ab2d2",
+      "url": "https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/SIGILS_ARCHITECTS_VELIS.md"
+    },
+    {
+      "package_path": "sources/repositories/AERA/L2/TECHNOLOGY/DIMENSIONAL_RINGS.md",
+      "sha256": "9467d68d00927596f53ce136ff333baf9ab921130631f340c981692518a6ba61",
+      "bytes": 5089,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/AERA",
+      "commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "path": "L2/TECHNOLOGY/DIMENSIONAL_RINGS.md",
+      "git_blob_sha": "45686cdee9deb7484367064d565117732a0a545a",
+      "url": "https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/TECHNOLOGY/DIMENSIONAL_RINGS.md"
+    },
+    {
+      "package_path": "sources/repositories/AERA/L2/TECHNOLOGY/GENESIS_ENHANCED_WEAPONS.md",
+      "sha256": "b1abfa8047ed6aab97897cd281f8d1aad6aeda9a182da2251548f4179aca7833",
+      "bytes": 2030,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/AERA",
+      "commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "path": "L2/TECHNOLOGY/GENESIS_ENHANCED_WEAPONS.md",
+      "git_blob_sha": "c24c8b8ac956422775d1635c0cce8fe27fbefe7b",
+      "url": "https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/TECHNOLOGY/GENESIS_ENHANCED_WEAPONS.md"
+    },
+    {
+      "package_path": "sources/repositories/MK163/AGENTS.reference.txt",
+      "sha256": "b599cf7ced1bfce3abea04828ce2993034d811c42740f422a6ca1010fe6ccdf8",
+      "bytes": 54584,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/MK163",
+      "commit": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "path": "AGENTS.md",
+      "git_blob_sha": "785fa7741962cbfefae1c43f54473488599989ef",
+      "url": "https://github.com/xApologies/MK163/blob/3f627d14775814c1394f691cd2d5f65bc5647425/AGENTS.md"
+    },
+    {
+      "package_path": "sources/repositories/MK163/PROVENANCE/WORKSHOP/DIPLOMATIC_POUCH_015_2026_11_10/014/ALL_12_MASS_AND_CRYSTAL_PRICE_RECORDS.csv",
+      "sha256": "b0a752fa4376eefea26ff056829f5b0d0cf4af7643080f5f44bc5abc99013084",
+      "bytes": 1148,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/MK163",
+      "commit": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "path": "PROVENANCE/WORKSHOP/DIPLOMATIC_POUCH_015_2026_11_10/014/ALL_12_MASS_AND_CRYSTAL_PRICE_RECORDS.csv",
+      "git_blob_sha": "a540fa0d1d3ec17d1398a0f3982ceb7890030cda",
+      "url": "https://github.com/xApologies/MK163/blob/3f627d14775814c1394f691cd2d5f65bc5647425/PROVENANCE/WORKSHOP/DIPLOMATIC_POUCH_015_2026_11_10/014/ALL_12_MASS_AND_CRYSTAL_PRICE_RECORDS.csv"
+    },
+    {
+      "package_path": "sources/repositories/MK163/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md",
+      "sha256": "48347cee0196c87d27d72d62eb31a5ac362252594e114479fc0a630b976d8272",
+      "bytes": 32639,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/MK163",
+      "commit": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md",
+      "git_blob_sha": "96dfb52879d57579e3c55101f8fcec1293508698",
+      "url": "https://github.com/xApologies/MK163/blob/3f627d14775814c1394f691cd2d5f65bc5647425/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md"
+    },
+    {
+      "package_path": "sources/repositories/MK163/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CHROMATIC_INDIVIDUAL_INCOME_SCALE.md",
+      "sha256": "e536bc49ea3792ab1f3a9830cd4f335a12f5dc2ef5cd7a0411c58e8a72ed138a",
+      "bytes": 4119,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/MK163",
+      "commit": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CHROMATIC_INDIVIDUAL_INCOME_SCALE.md",
+      "git_blob_sha": "29e5d04c2732a9dcf9fbba2cd0a3f6e14254aa27",
+      "url": "https://github.com/xApologies/MK163/blob/3f627d14775814c1394f691cd2d5f65bc5647425/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CHROMATIC_INDIVIDUAL_INCOME_SCALE.md"
+    },
+    {
+      "package_path": "sources/repositories/MK163/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md",
+      "sha256": "8176a95afade71edb58c345df4e0fbc73df4c1cdd16f9f233dc6f0be1ddaa2a1",
+      "bytes": 33855,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/MK163",
+      "commit": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md",
+      "git_blob_sha": "fc15ec3e01e9feb23a0b20fc1552fba95a650667",
+      "url": "https://github.com/xApologies/MK163/blob/3f627d14775814c1394f691cd2d5f65bc5647425/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md"
+    },
+    {
+      "package_path": "sources/repositories/MK163/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CARD_CLASS_PRICES.md",
+      "sha256": "b77343b2d8c0bf46baba52c2f67e4627c5c0062301997fb0c1088f2c722100c7",
+      "bytes": 3667,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/MK163",
+      "commit": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CARD_CLASS_PRICES.md",
+      "git_blob_sha": "722d4480421a01bc889d0bb0caf23b496626122f",
+      "url": "https://github.com/xApologies/MK163/blob/3f627d14775814c1394f691cd2d5f65bc5647425/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CARD_CLASS_PRICES.md"
+    },
+    {
+      "package_path": "sources/repositories/MK163/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md",
+      "sha256": "cd45901cd5d9132b126c4772c41969d110c4470650d52ecd519ef4c99993b303",
+      "bytes": 4736,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/MK163",
+      "commit": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md",
+      "git_blob_sha": "1caddb357a439facced54eea5d6142b013594067",
+      "url": "https://github.com/xApologies/MK163/blob/3f627d14775814c1394f691cd2d5f65bc5647425/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md"
+    },
+    {
+      "package_path": "sources/repositories/MK163/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/MELEE_WEAPON_BASE_PRICES.md",
+      "sha256": "b5420862708985c7dcdeefbc04eb3c4391291214bb50b22d298b1619f693591c",
+      "bytes": 1846,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/MK163",
+      "commit": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/MELEE_WEAPON_BASE_PRICES.md",
+      "git_blob_sha": "c03fb550aa0c1e57b6467148b865409273554989",
+      "url": "https://github.com/xApologies/MK163/blob/3f627d14775814c1394f691cd2d5f65bc5647425/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/MELEE_WEAPON_BASE_PRICES.md"
+    },
+    {
+      "package_path": "sources/repositories/MK163/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/WHITE_DUST_CROWN_POLITICAL_ECONOMY.md",
+      "sha256": "86d489a9cda97a849b4b398011e476c6a84f8f1cb44ce3a4ab6ea8ad5a4371c0",
+      "bytes": 7472,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/MK163",
+      "commit": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/WHITE_DUST_CROWN_POLITICAL_ECONOMY.md",
+      "git_blob_sha": "bc89a3872a3a1a764f4fc1d0c974ce51abf04f87",
+      "url": "https://github.com/xApologies/MK163/blob/3f627d14775814c1394f691cd2d5f65bc5647425/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/WHITE_DUST_CROWN_POLITICAL_ECONOMY.md"
+    },
+    {
+      "package_path": "sources/repositories/MK163/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/GENESIS_MINES.md",
+      "sha256": "6f5339ba1e6b74fd11eab0dd103ea73ecb1987b2b654ba360a75250b5e0dea80",
+      "bytes": 13860,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/MK163",
+      "commit": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/GENESIS_MINES.md",
+      "git_blob_sha": "44331052740d3b5418d60d303c322fa682529263",
+      "url": "https://github.com/xApologies/MK163/blob/3f627d14775814c1394f691cd2d5f65bc5647425/WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/GENESIS_MINES.md"
+    },
+    {
+      "package_path": "sources/repositories/MK163/WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ARMOR_MATERIALS_AND_ENHANCEMENT.md",
+      "sha256": "75c12a090e61e042eab6dc06c2d968ce38b4347ab6dc29af76c44d4feec22d59",
+      "bytes": 12214,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/MK163",
+      "commit": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ARMOR_MATERIALS_AND_ENHANCEMENT.md",
+      "git_blob_sha": "b3088bfce80359955ee40083c7a9f2655a467080",
+      "url": "https://github.com/xApologies/MK163/blob/3f627d14775814c1394f691cd2d5f65bc5647425/WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ARMOR_MATERIALS_AND_ENHANCEMENT.md"
+    },
+    {
+      "package_path": "sources/repositories/MK163/WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/DIAMOND_CHARGING.md",
+      "sha256": "90ebf609e7cf2b2ea56dbc70a6912cc3a4d1e07651d6141df0de7e1904961a4c",
+      "bytes": 17440,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/MK163",
+      "commit": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/DIAMOND_CHARGING.md",
+      "git_blob_sha": "e1b76ced9b5d5130df1e705afd895a84fe5fc637",
+      "url": "https://github.com/xApologies/MK163/blob/3f627d14775814c1394f691cd2d5f65bc5647425/WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/DIAMOND_CHARGING.md"
+    },
+    {
+      "package_path": "sources/repositories/MK163/WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/DIMENSIONAL_STORAGE.md",
+      "sha256": "74b611dd6812c2cab6890595710cb8f31bb21b689467d2d403af214263b79139",
+      "bytes": 16997,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/MK163",
+      "commit": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/DIMENSIONAL_STORAGE.md",
+      "git_blob_sha": "2d08612885a6e7ba8f3ba3b9c284cacadc3fb145",
+      "url": "https://github.com/xApologies/MK163/blob/3f627d14775814c1394f691cd2d5f65bc5647425/WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/DIMENSIONAL_STORAGE.md"
+    },
+    {
+      "package_path": "sources/repositories/MK163/WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ENCHANTING_AINETH.md",
+      "sha256": "b9db4038d643b57fdcf325a2edfb1ca9c7b171bbbd0c1120f1fc3c6718ddb337",
+      "bytes": 20482,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/MK163",
+      "commit": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ENCHANTING_AINETH.md",
+      "git_blob_sha": "a6c4112d5fbc5a97f0ea8f20a4c2071d0bbc6828",
+      "url": "https://github.com/xApologies/MK163/blob/3f627d14775814c1394f691cd2d5f65bc5647425/WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ENCHANTING_AINETH.md"
+    },
+    {
+      "package_path": "sources/repositories/MK163/WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/GENESIS_CRYSTALS_DUST_AND_VAEN.md",
+      "sha256": "b1eac4f9aa407c8124c68165f00306e57e2f715470198412ae9db12b27d1654a",
+      "bytes": 36475,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/MK163",
+      "commit": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/GENESIS_CRYSTALS_DUST_AND_VAEN.md",
+      "git_blob_sha": "5a85ee2afd50007a950d6874dc44a65a3ba57f3c",
+      "url": "https://github.com/xApologies/MK163/blob/3f627d14775814c1394f691cd2d5f65bc5647425/WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/GENESIS_CRYSTALS_DUST_AND_VAEN.md"
+    },
+    {
+      "package_path": "sources/repositories/MK163/WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/GENESIS_WEAPONS_AND_IMPULSE.md",
+      "sha256": "f357649a3be9bf7bb82161247c7ee060fc8a0360e77857edf7124a0b7b189da9",
+      "bytes": 3872,
+      "storage": "PINNED_GIT_REFERENCE",
+      "repository": "xApologies/MK163",
+      "commit": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/GENESIS_WEAPONS_AND_IMPULSE.md",
+      "git_blob_sha": "95e8d1fa99c1e27cd64541e43ccfbb6c1839cca8",
+      "url": "https://github.com/xApologies/MK163/blob/3f627d14775814c1394f691cd2d5f65bc5647425/WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/GENESIS_WEAPONS_AND_IMPULSE.md"
+    },
+    {
+      "package_path": "sources/repository_manifest.json",
+      "sha256": "2ba93503ea9ca52f0246091d0a357c42c025e7b31423c9b4f63b47fd5c85ec41",
+      "bytes": 19941,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/sources/repository_manifest.json"
+    },
+    {
+      "package_path": "VALIDATION.md",
+      "sha256": "4aeee305de81eae4e464e943049b53fe2b6e80c92d7b832a62e4be8f6068f9e6",
+      "bytes": 2988,
+      "storage": "NEW_EXACT_BYTES",
+      "path": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/VALIDATION.md"
+    }
+  ],
+  "scope": "All 71 supplied members accounted for: 32 already-published repository snapshots referenced by immutable Git identities, existing sketch reused, no competing repository mirror."
+}

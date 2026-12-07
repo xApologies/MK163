@@ -1,3 +1,21 @@
+# Crown-controlled primary crystal supply · MK163 economy
+
+**APPROVED — equipment/economy workshop, 2026-12-06.** In MK163, the Crown controls ordinary Red–Violet Genesis mines and supplies the public exchange. Mine output is the principal ordinary commercial crystal supply. This is a world-specific ownership/control and supply selection, not a universal requirement imposed on AERA or a new mining yield equation.
+
+Independent dungeon harvesters sell ordinary crystals for **40% of unchanged retail**, through the [crystal market](../ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md). The Crown's primary mine supply is a separate transaction, not paid through that harvester buyback. [Currency and exchange](../ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md) preserves the exceptional White supply, private-harvest possibilities, historical Yellow contract and Dust/White buyback questions.
+
+The full mechanism below remains current: exactly one ordinary basin is isolated in a local prism-like environmental projection; oscillation continues at finite crystalline equilibrium without additional net growth, and harvesting permits later replenishment. No universal replenishment period, extraction quantity, stock, worker quota or monetary return is selected. The new Crown policy narrows only the earlier unassigned economic-regulation scope; other safety, treatment, lifetime, yield and local-operation questions remain OPEN.
+
+No ordinary White or Black mine is created. White's mature-domai-core source and rare failed/incomplete-domai exception remain separate from ordinary mines. Crown supply dominance for White material does not become absolute ownership of every private find.
+
+Equipment and economy checkpoint · 2026-12-06. Decisions D-10, D-11, D-14. [Complete model](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/ACCUMULATED_MODEL.md) · [Decision ledger](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/DECISION_LEDGER.md) · [OPEN items](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/OPEN_ITEMS.md) · [Integration audit](../../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md).
+
+---
+
+## Established mine mechanism and author evidence — preserved in full
+
+The mechanism and qualifications below remain in force; the earlier broad economic-regulation deferral is now qualified only by the specific Crown supply and independent-harvester decisions above.
+
 # Genesis Mines — one basin, continuing oscillation, finite growth equilibrium
 
 **Project:** MK163  

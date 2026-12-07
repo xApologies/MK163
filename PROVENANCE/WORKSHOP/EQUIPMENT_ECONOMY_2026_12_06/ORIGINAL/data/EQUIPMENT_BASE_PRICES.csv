@@ -1,0 +1,12 @@
+category,item,base_price_eln,status,scope
+weapon,Standard sword,105,APPROVED,"Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+weapon,Large waraxe,90,APPROVED,"Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+weapon,Warmaul,60,APPROVED,"Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+weapon,Massive sword,495,APPROVED,"Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+weapon,Massive axe,495,APPROVED,"Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+weapon,Massive maul,495,APPROVED,"Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+armor,Light mycelium leather,150,APPROVED,"Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+armor,Medium mycelium leather,330,APPROVED,"Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+armor,Full mycelium leather,540,APPROVED,"Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+armor,Standard chainmail shirt,200,PRESERVED,"Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+comparison,Full leather plus chainmail shirt,740,DERIVED,"Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"

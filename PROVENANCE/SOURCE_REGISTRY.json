@@ -751,6 +751,16 @@
       "source_mapping": "PROVENANCE/WORKSHOP/ORANGE_GREEN_004/SOURCE_MAP.json",
       "scope": "Complete Green macro through palace shrug, no new absolute dates; preserve002 exam/D06 owners and004 source/003history.",
       "validation": "CHECKPOINTS/ORANGE_GREEN_004/VALIDATION.json"
+    },
+    {
+      "id": "EQUIPMENT_ECONOMY_2026_12_06",
+      "integrated_date": "2026-12-07",
+      "scope": "MK163 only: equipment/economy and scoped generic inheritance; no AERA write",
+      "baseline": "3f627d14775814c1394f691cd2d5f65bc5647425",
+      "aera_reviewed_commit": "870f792d5d90004947acb315db26c091b14ff890",
+      "archive_sha256": "ef4ae51581be402ee5874cb25f433367647767d75b397875a7a3b1fa304fe2b8",
+      "source_map": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/SOURCE_MAP.json",
+      "integration_report": "CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md"
     }
   ]
 }

@@ -1,0 +1,368 @@
+[
+  {
+    "id": "D-01",
+    "status": "PRESERVED",
+    "decision": "Put reusable mechanisms in AERA and concrete MK163 prices, Crown institutions and story implementation in MK163.",
+    "scope": "Current workshop; preserve repository separation.",
+    "owners": [
+      "CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md"
+    ],
+    "disposition": "PRESERVED / SCOPED INHERITANCE"
+  },
+  {
+    "id": "D-02",
+    "status": "PRESERVED",
+    "decision": "Retain the published 328-entry shaping master, IDs, ranks/basin assignments with their individual statuses, and realm corrections.",
+    "scope": "AERA `L1/SHAPINGS/SHAPINGS_MASTER.csv` and associated current rules. Do not reapply an older compact checkpoint.",
+    "owners": [
+      "WORLD_CLOCK/L1_FANTASY/GENESIS_CARDS.md"
+    ],
+    "disposition": "PRESERVED / SCOPED INHERITANCE"
+  },
+  {
+    "id": "D-03",
+    "status": "APPROVED",
+    "decision": "Use Rank 1–5 labels. Rank is not a count of energy basins; use the published shaping rank and the selected acquisition-price table.",
+    "scope": "Current workshop / latest user correction.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CARD_CLASS_PRICES.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-04",
+    "status": "PRESERVED",
+    "decision": "Four standard Primes are Rank 5 and require all six basins. Protected standard Fire Orb, Genesis Shield and CSR basin records remain unchanged.",
+    "scope": "Published catalogue. Engineered variants do not replace generalized standards.",
+    "owners": [
+      "WORLD_CLOCK/L1_FANTASY/GENESIS_CARDS.md"
+    ],
+    "disposition": "PRESERVED / SCOPED INHERITANCE"
+  },
+  {
+    "id": "D-05",
+    "status": "PRESERVED",
+    "decision": "Elemental Transduction belongs to Yellow; Orange retains Coherence and Decoherence, with Regeneration and Rebirth removed as separate disciplines.",
+    "scope": "Published realm corrections.",
+    "owners": [
+      "WORLD_CLOCK/L1_FANTASY/OPERATIONAL_DOMAINS.md"
+    ],
+    "disposition": "PRESERVED / SCOPED INHERITANCE"
+  },
+  {
+    "id": "D-06",
+    "status": "PRESERVED",
+    "decision": "Standalone Chirality is forbidden, including standalone Chirality Binding/Card manufacture.",
+    "scope": "Published AERA rule. Composite Resonance legality and native enforcement remain OPEN.",
+    "owners": [
+      "WORLD_CLOCK/L1_FANTASY/GENESIS_CARDS.md"
+    ],
+    "disposition": "PRESERVED / SCOPED INHERITANCE"
+  },
+  {
+    "id": "D-07",
+    "status": "PRESERVED",
+    "decision": "Cube sizes remain 25 mm and 7 mm; mass calibration, per-cube records and current retail per gram/kg remain intact.",
+    "scope": "User repeatedly protected the existing mathematics.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/GENESIS_CRYSTALS_DUST_AND_VAEN.md"
+    ],
+    "disposition": "PRESERVED / SCOPED INHERITANCE"
+  },
+  {
+    "id": "D-08",
+    "status": "APPROVED",
+    "decision": "Smaller custom cuts and multiple cubes at an anchor can meet a particular sigil design.",
+    "scope": "Current workshop. No new universal fractional-cube tariff.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/GENESIS_CRYSTALS_DUST_AND_VAEN.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-09",
+    "status": "APPROVED",
+    "decision": "Crystals and dust are the same structured Genesis energy in different physical structures.",
+    "scope": "Current workshop: fine crystalline powder versus a continuous crystal structure.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/GENESIS_CRYSTALS_DUST_AND_VAEN.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-10",
+    "status": "APPROVED",
+    "decision": "Crown-controlled Genesis mines supply the ordinary exchange market. Independent crystal harvesters receive 40% of retail.",
+    "scope": "Current workshop / latest Crown clarification. The Crown is a supplier, not a harvester paid this buyback.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md",
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/GENESIS_MINES.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-11",
+    "status": "APPROVED",
+    "decision": "White is unusually rare: domai-core harvest and rare failed domai formation, with Crown military dominance at higher chromatic levels and some lower-level noble/vaelum harvesting.",
+    "scope": "Current workshop. Do not infer exclusive legal ownership of every White fragment.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-12",
+    "status": "APPROVED",
+    "decision": "Dungeon harvesting supports vaelum livelihoods; proceeds are shared and some inputs may be retained for commissions.",
+    "scope": "Current workshop. No mandatory sold fraction or solo income assumption.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-13",
+    "status": "APPROVED",
+    "decision": "Use Yellow-district income as the ordinary economic calibration; Red/Orange savings remain constrained and wealthy buyers can purchase sooner.",
+    "scope": "Current workshop. Savings examples are illustrations, not enforced progression gates.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CHROMATIC_INDIVIDUAL_INCOME_SCALE.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-14",
+    "status": "PRESERVED",
+    "decision": "Current currency, income and world calendar remain unchanged.",
+    "scope": "Existing MK163 economic baseline.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md"
+    ],
+    "disposition": "PRESERVED / SCOPED INHERITANCE"
+  },
+  {
+    "id": "D-15",
+    "status": "APPROVED",
+    "decision": "Childhood/puberty proceed normally, aging slows in early adulthood and accelerates near the end of life.",
+    "scope": "Current workshop. Exact age curve remains unspecified; preserve existing category-specific longevity ranges.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/LONGEVITY.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-16",
+    "status": "APPROVED",
+    "decision": "Dimensional storage has finite bandwidth independent of selection radius and operating energy; high-energy Genesis structures consume more bandwidth per mass.",
+    "scope": "Current workshop. Crystals and dust share this structural principle.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/DIMENSIONAL_STORAGE.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-17",
+    "status": "APPROVED",
+    "decision": "MK163 dimensional carrying items are rings and bracelets; expedition loads also use backpacks.",
+    "scope": "Current workshop. Do not delete broader AERA forms merely because MK163 uses two.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/DIMENSIONAL_STORAGE.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-18",
+    "status": "APPROVED",
+    "decision": "Losing an unrecoverable loot-bearing device can lose an expedition's accessible haul.",
+    "scope": "Current workshop. This does not establish a new magical rule for what happens inside storage when its bearer dies.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/DIMENSIONAL_STORAGE.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-19",
+    "status": "APPROVED",
+    "decision": "Cards can be owned by employers and lent to trained workers. Active Cards exclusively occupy their specified basins, blocking conflicting Card/Binding use; inactivity releases that lock.",
+    "scope": "Current workshop and preserved interface rules.",
+    "owners": [
+      "WORLD_CLOCK/L1_FANTASY/GENESIS_CARDS.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-20",
+    "status": "APPROVED",
+    "decision": "Personal Bindings are permanent installations and do not inherently impose a Card-style exclusive basin lock.",
+    "scope": "Current workshop. Preserve compatible access, control, fatigue and active-Card restrictions.",
+    "owners": [
+      "WORLD_CLOCK/L1_FANTASY/BINDING_CIRCLES_AND_INSTALLATION.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-21",
+    "status": "APPROVED",
+    "decision": "Use the recovered final Rank 1–5 Card and personal Binding purchase tables below.",
+    "scope": "Selected current-workshop outcome. Individual engineered Cards are not catalogue standards.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CARD_CLASS_PRICES.md",
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/PERSONAL_BINDING_RANK_PRICES.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-22",
+    "status": "OPEN",
+    "decision": "The existing six access-Card charging kit is not automatically repriced by the new Shaping Card table.",
+    "scope": "MK163 economic dependencies: six single-basin interfaces at 100 ELN each / 600 total. Interface scope requires a later decision.",
+    "owners": [
+      "WORLD_CLOCK/L1_FANTASY/GENESIS_CARDS.md",
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CARD_CLASS_PRICES.md"
+    ],
+    "disposition": "RETAINED OPEN"
+  },
+  {
+    "id": "D-23",
+    "status": "APPROVED",
+    "decision": "Use the selected 3× conventional weapon/armor schedule, with the chainmail shirt restored to its original 200 ELN.",
+    "scope": "Current workshop / latest shirt correction.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/MELEE_WEAPON_BASE_PRICES.md",
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-24",
+    "status": "APPROVED",
+    "decision": "Gravitational Load Reduction, Inertial Decoupling and Impact Recoupling are passive; Impact Amplification is active.",
+    "scope": "Current workshop / latest activation correction.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/GENESIS_WEAPONS_AND_IMPULSE.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-25",
+    "status": "APPROVED",
+    "decision": "The three massive weapon types share the user-final crystal recipes below.",
+    "scope": "Current workshop. Base equipment, vaen, service and custom work are separate components.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/GENESIS_WEAPONS_AND_IMPULSE.md",
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/data/EQUIPMENT_CRYSTAL_RECIPES.csv"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-26",
+    "status": "APPROVED",
+    "decision": "Standard armor properties are passive: load reduction, inertial decoupling, impact attenuation, structural reinforcement and Genesis energy attenuation.",
+    "scope": "Current workshop. Thermal Negation is not part of this standard set.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ARMOR_MATERIALS_AND_ENHANCEMENT.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-27",
+    "status": "APPROVED",
+    "decision": "Enchanting uses a reusable prepared closed sigil / Binding Circle.",
+    "scope": "Latest user correction supersedes the earlier passive/no-circle suggestion.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ENCHANTING_AINETH.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-28",
+    "status": "APPROVED",
+    "decision": "A trained operator can place target/resources and run a prepared table. A master designs the sigil.",
+    "scope": "Current workshop's technician analogy. Correct operation still requires knowledge.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ENCHANTING_AINETH.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-29",
+    "status": "APPROVED",
+    "decision": "Four uses of shared sigil technology are cardsmithing, personal binding, alchemical transduction and object enchanting.",
+    "scope": "Current workshop. These are professional uses, not four power ranks.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/SIGIL_ENGINEERING.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-30",
+    "status": "APPROVED",
+    "decision": "Three energy-supply mechanisms: personal Genesis input; finite Genesis diamond/crystal reserve; embedded-crystal chromatic conduit.",
+    "scope": "Current workshop. Touch/pressure are possible controls, not this taxonomy.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ENCHANTING_AINETH.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-31",
+    "status": "PRESERVED",
+    "decision": "Intrinsic, activated, finite-reservoir and chromatic-conduit configurations can be combined.",
+    "scope": "Existing enchanting classification. Do not confuse these four configurations with the three supply mechanisms.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ENCHANTING_AINETH.md"
+    ],
+    "disposition": "PRESERVED / SCOPED INHERITANCE"
+  },
+  {
+    "id": "D-32",
+    "status": "APPROVED",
+    "decision": "Routine prepared-sigil service can cost 100–200 ELN, separately from consumed resources.",
+    "scope": "Current workshop. The 150 ELN example is a WORKING_PROPOSAL.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ENCHANTING_AINETH.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-33",
+    "status": "APPROVED",
+    "decision": "Enchantment material demand depends on actual item mass and the intended modification, allowing lower resource use for lighter robes.",
+    "scope": "Latest user correction. No invented garment-grade/combat-grade distinction.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ARMOR_MATERIALS_AND_ENHANCEMENT.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-34",
+    "status": "APPROVED",
+    "decision": "Five-layer originals can be expensive limited specialty garments; one–five-layer copies make the identity more widely available.",
+    "scope": "Current workshop. Do not automatically add all five armor properties to a robe.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md"
+    ],
+    "disposition": "INTEGRATED"
+  },
+  {
+    "id": "D-35",
+    "status": "PRESERVED",
+    "decision": "Initial original-robe workshop capacity is four smiths × three robes each per month = twelve per month.",
+    "scope": "User's recalled source, retained subject to the active repository's wider enterprise chronology. Capacity is not actual sales.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md"
+    ],
+    "disposition": "PRESERVED / SCOPED INHERITANCE"
+  },
+  {
+    "id": "D-36",
+    "status": "PRESERVED",
+    "decision": "Retain historical transaction evidence and explicitly reconcile affected prospective economics.",
+    "scope": "Integration guardrail for the current price change; no invented replacement contracts or retrospective profits.",
+    "owners": [
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md",
+      "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md"
+    ],
+    "disposition": "PRESERVED / SCOPED INHERITANCE"
+  }
+]

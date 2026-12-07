@@ -1,0 +1,5 @@
+stratum,region_id,node_count,nodes,assignment_status,stock_kg,yield_kg_per_visit,note
+R,R-CRYSTAL_FIELD-01,4,R002|R004|R005|R017,PROPOSED_GREEN_DOMAIN_COMPANION_001,,,"Location proposal only; node coverage is not area, ore volume, harvest chance or replenishment rate"
+O,O-CRYSTAL_FIELD-01,6,O007|O010|O011|O014|O026|O027,PROPOSED_GREEN_DOMAIN_COMPANION_001,,,"Location proposal only; node coverage is not area, ore volume, harvest chance or replenishment rate"
+Y,Y-CRYSTAL_FIELD-01,7,Y040|Y048|Y050|Y051|Y052|Y059|Y061,PROPOSED_GREEN_DOMAIN_COMPANION_001,,,"Location proposal only; node coverage is not area, ore volume, harvest chance or replenishment rate"
+G,G-CRYSTAL_FIELD-01,9,G021|G023|G030|G034|G038|G039|G050|G059|G065,PROPOSED_GREEN_DOMAIN_COMPANION_001,,,"Location proposal only; node coverage is not area, ore volume, harvest chance or replenishment rate"

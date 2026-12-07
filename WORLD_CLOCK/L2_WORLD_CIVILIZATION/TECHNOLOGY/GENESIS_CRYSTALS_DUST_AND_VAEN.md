@@ -1,3 +1,22 @@
+# Resource morphology and prepared anchors — equipment checkpoint 2026-12-06
+
+Genesis crystals are structured Genesis energy; Genesis Dust is the same resource in fine crystalline morphology. Morphology does not erase differences in recipe roles, processing, structural geometry or market scope. Pulverizing crystals does not bypass [dimensional storage bandwidth](DIMENSIONAL_STORAGE.md). `vaen` remain specialized identity-bearing materials, not merely high energy, and charged diamonds remain distinct reservoirs rather than substitutes for required intrinsic crystal structure.
+
+The existing standard cubes are unchanged: 25 mm = 2.5 cm edges and 15.625 cm³ volume; 7 mm = 0.7 cm edges and 0.343 cm³ volume. The twelve source records, Red masses of 100 g / 2.1952 g, six discrete H calibrations and separate C charging factors below remain exact. White cube mass/density and physical energy density remain OPEN. Calculations use full recorded decimal unit values and round only displayed money; no cutting or specialist markup is hidden in raw crystal values.
+
+Smaller custom cuts and multiple cubes at a designated anchor can satisfy the particular prepared sigil. These choices do not establish a universal fractional-cube tariff or one-to-one position-color requirement. In the [six-anchor sketch](../../../PROVENANCE/SOURCE_DOCUMENTS/IMAGES/IMG_5485.jpg), the central violet position is the target and five peripheral positions hold selected resources. Colors identify positions, not required basin colors; this is an explanatory arrangement rather than a mandatory six-anchor design. Black strokes represent ru’ne. Appropriate crystal/vaen sets and recipe-required Dust are placed according to the actual design; designated inputs may be consumed while the prepared apparatus remains reusable.
+
+The approved [equipment recipe table](data/EQUIPMENT_CRYSTAL_RECIPES.csv) uses exact 25 mm / 7 mm counts and unrounded values. The [twelve-record source](../../../PROVENANCE/WORKSHOP/DIPLOMATIC_POUCH_015_2026_11_10/014/ALL_12_MASS_AND_CRYSTAL_PRICE_RECORDS.csv) and retail ladder remain unchanged. Vaen identity/quantity/price, additional Dust, processing/cutting costs and final manufacture quotes remain OPEN, not zero. White scarcity and exceptional failed-domai formation are preserved; no White mine or new White Dust price is introduced.
+
+
+[Accumulated model](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/ACCUMULATED_MODEL.md) · [Decision ledger](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/DECISION_LEDGER.md) · [Integration audit](../../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — preserved in full
+
+The morphology clarification supersedes only any reading of earlier “distinct resources” wording as a claim that Dust is a different fundamental energy. Recipe roles, commodities, diamonds and vaen remain distinct; all protected mass and charging constants remain unchanged. All unrelated detail and original evidence remain in force.
+
 # Exceptional Cabal use · overcharged crystals
 
 Book White Yellow discovers a Cabal sigil that stores energy lethally extracted from a living person in Genesis crystals, producing **overcharged Genesis crystals**. [Sigil engineering](SIGIL_ENGINEERING.md) owns this exceptional technology and its OPEN implementation. No creation of raw crystal structure, general recharge method, new mass/price, capacity or golem use is selected. All ordinary natural-crystal, diamond, dust and vaen distinctions below remain in force. [Exact author selection](../../../PROVENANCE/WORKSHOP/BOOK_BLUE_VIOLET_WHITE_2026_11_21/WHITE_001/BOOK_WHITE_MACRO_OUTLINE.md)

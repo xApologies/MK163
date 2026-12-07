@@ -1,3 +1,23 @@
+# Finite resource storage bandwidth — equipment checkpoint 2026-12-06
+
+The projected radius is the external distance at which an object can be selected for storage. It is not the ring's internal storage capacity. The existing recursive topology, selection, conservation and retrieval model is preserved.
+
+The approved addition is a **finite storage bandwidth**. Structured Genesis resources impose a greater storage demand per unit mass than ordinary equipment, and higher-energy basin structures impose more demand than lower-energy ones. This applies to both crystals and Dust. The demand is separate from projection reach, external physical load and energy used to operate the device.
+
+The example of storing **20 kg Red versus 5 kg Violet** illustrates the intended relationship. It does not select an exact fourfold multiplier, a universal device capacity or an intermediate-basin curve. Exact capacity, resource coefficients, pricing, mixed-load allocation and numerical performance remain open.
+
+MK163 uses **rings and bracelets**. Preserve the existing general statement that a comparable bracelet can hold roughly two to three times a ring's capacity; this is not a universal comparison between every bracelet and every higher-quality ring. Lower-quality devices are cheaper and more limited; White-quality devices are expensive capital. Affluence can buy access early, while many beginners rely on backpacks and shared loads.
+
+Dungeon hauling uses carried expedition equipment or dimensional devices. A vaelum may buy a shared device carried by one member. If that member falls and the group cannot recover the item, the expedition may lose the cargo. This is a logistical risk, not a new rule that death destroys storage or makes it automatically available to another person. Multiple devices add expense and capacity. No caravan throughput is assumed inside the dungeon.
+
+[Accumulated model](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/ACCUMULATED_MODEL.md) · [Decision ledger](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/DECISION_LEDGER.md) · [Integration audit](../../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — preserved in full
+
+The new qualitative finite-bandwidth rule supplements the preserved topology/reach model; no device acquisition, death rule, numerical capacity or calendar change is selected. All unrelated detail and original evidence remain in force.
+
 # Dimensional Rings and Bracelets — mechanism, access and relative capacity
 
 **Project:** MK163  

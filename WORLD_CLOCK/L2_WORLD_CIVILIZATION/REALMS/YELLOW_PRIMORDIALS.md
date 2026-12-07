@@ -1,3 +1,15 @@
+# Current generic Yellow-native inheritance · 2026-12-06
+
+The inherited [AERA native assignment at `870f792d5d90004947acb315db26c091b14ff890`](https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md) selects **Resonance and Elemental Transduction** for Primordials; Elemental Transduction moves from Red in the generic allocation. Structural Augmentation is not a separate redundant discipline. **Persistence** remains the primary structural emphasis. Inorganic, Organic and Process remain distinct natural families; the catalogue's artificial miniature summoned manifestations do not replace native biology or prescribe every individual's anatomy and repertoire.
+
+This D-05 consistency update adds no newly realized Shaping to Kaira, a companion or an earlier encounter. Existing native access, dated events, Yellow realm syllabus, fifth bond, flux/velis journey and all selected outcomes remain unchanged. Any conflict between a generic default and a specific earlier MK163 selection stays **OPEN for author reconciliation**. Standalone Chirality Card/Binding manufacture is forbidden; the composite Resonance legality question remains **OPEN**, with no inferred permission or wider ban.
+
+[Generic operational scope](../../L1_FANTASY/OPERATIONAL_DOMAINS.md) · [Source decisions](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/DECISION_LEDGER.md) · [Integration audit](../../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md).
+
+---
+
+## Earlier complete records — preserved with the generic inheritance scope above
+
 # Yellow realm flux and Primordial capability · 2026-11-23
 
 **Resonance** is the selected native capability: self-augmentation, reinforced structure, strength, speed, jumping and durability. This does not replace Yellow’s primary **Persistence** emphasis or the Inorganic, Organic and Process families. [Native capability versus primary emphasis](../../L1_FANTASY/OPERATIONAL_DOMAINS.md)

@@ -1,3 +1,17 @@
+# Personal installation and prepared object manufacture — 2026-12-06
+
+Personal Bindings are permanent installations occupying their existing finite installed bandwidth. Presence of a Binding does not impose a Card-style exclusive basin lock; compatible supply, attention, control, fatigue and any active Card restriction still apply. [Rank 1–5 personal Binding prices](../L2_WORLD_CIVILIZATION/ECONOMY/PERSONAL_BINDING_RANK_PRICES.md) are acquisition baselines, not object-enchantment service or inferred per-basin costs.
+
+A prepared closed Binding Circle can target a person or an object. Passive object properties still use the circle during prepared manufacture; “passive” describes subsequent behavior, not absence of fabrication. [Aineth](../L2_WORLD_CIVILIZATION/TECHNOLOGY/ENCHANTING_AINETH.md) owns reusable apparatus, designated consumed inputs, trained operation, coherent-system unit and the separate direct Architect alternative. A master designs the table; an operator needs training to use it. Multiple cubes/custom cuts and proper vaen/Dust depend on the actual sigil. No standalone Chirality Binding/Card manufacture is authorized; composite Resonance and native enforcement remain OPEN under [published AERA authority](https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L1/SHAPINGS/AUTHORITY_AND_OPEN.md).
+
+The current checkpoint does not alter the charging matrix, aen, PSSP, ordinary Card exclusivity, original anchor example or the distinction between required crystal structure and supplemental diamond energy. [Source and integration audit](../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md).
+
+---
+
+## Earlier record — scoped history retained
+
+Only the explicit equipment/economy selections supersede earlier wording in their stated scope. Unrelated facts and original source evidence remain unchanged.
+
 # Supplemental diamond energy versus structural crystal input
 
 Natural Genesis crystals supply intrinsic basin-specific structure as well as energy. If installation or fabrication requires that structure, charged diamonds **do not replace it**. Diamond reserves may supply additional energy to supported sigil/Binding Circle arrangements, potentially extending operation duration/output where engineered; no unlimited or automatically safe overclocking. Designated crystal/resource inputs can still be consumed by installation. Physical installation instruments, installed personal architecture and active manifolds remain distinct.

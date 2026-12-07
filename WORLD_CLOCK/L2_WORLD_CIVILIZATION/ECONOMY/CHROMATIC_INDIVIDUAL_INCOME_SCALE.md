@@ -1,3 +1,19 @@
+# Equipment affordability calibration · Yellow reference, unchanged incomes
+
+**APPROVED / PRESERVED — 2026-12-06.** The workshop uses **Yellow district individual income, 890 ELN/month**, as its primary economic calibration. Red and Orange reference earners face more constrained entry-level purchasing, while wealthy buyers may purchase sooner. This does not change the current **310 / 580 / 890 / 1290 / 3000 / 5100 ELN** Red–Violet monthly schedule or its eleven-accounting-month annualization below.
+
+Housing, food and clothing are central recurring needs. Genesis agriculture supplies readily available diverse vegetarian food, without selecting a new food-price schedule or complete household budget. Actual expenses determine saving capacity; do not impose a fixed savings fraction or guaranteed purchase date. Six-month or multi-year savings examples are narrative affordability illustrations, not mandatory progression gates. Employer-owned Cards, shared expedition equipment and retained crafting materials can affect who must purchase what, without changing incomes or creating an automatic discount.
+
+Extended lifespans make longer saving periods plausible but do not guarantee lifespan, earnings, mastery or wealth. This calibration changes no calendar, currency conversion, rent, wage, biological longevity range or specific character account. The current [Card](GENESIS_CARD_CLASS_PRICES.md), [personal Binding](PERSONAL_BINDING_RANK_PRICES.md), [crystal](GENESIS_CRYSTAL_MARKET_PRICES.md) and equipment owners supply distinct price references; do not alter income to force affordability.
+
+Equipment and economy checkpoint · 2026-12-06. Decisions D-13, D-14. [Complete model](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/ACCUMULATED_MODEL.md) · [Decision ledger](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/DECISION_LEDGER.md) · [OPEN items](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/OPEN_ITEMS.md) · [Integration audit](../../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md).
+
+---
+
+## Current income schedule and earlier evidence — unchanged
+
+The complete preceding record follows. The new calibration adds purchasing context only; the cumulative 016–020 schedule remains the governing income table and its own historical supersessions remain intact.
+
 # Current individual income · cumulative 016–020
 
 The approved Red→Violet individual monthly schedule is **310 / 580 / 890 / 1290 / 3000 / 5100 eln**. It supersedes 100/200/400/1200/3000/5000 and the old integer multiplier ladder only. The final uncommitted Yellow 890 decision supersedes drafts 730 and 850; Green is 1290, not 1200. Successive increments are 270, 310, 400, 1710, 2100.

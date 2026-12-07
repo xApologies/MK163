@@ -1,3 +1,20 @@
+# Reusable prepared sigils and routine service — equipment checkpoint 2026-12-06
+
+A complete closed sigil/Binding Circle is reusable engineered apparatus. An enchanter places the object (a robe can be folded) at the target anchor and the correct crystals/vaen/required Dust at designated resource positions, checks compatibility/setup, then activates. Designated consumables are spent in restructuring; the properly built sigil remains for later work with maintenance. A master designs the geometry; a trained operator can repeatedly run the established table without redesigning its mathematics. The technician analogy does not waive training or process instructions.
+
+Cardsmithing targets Cards; personal Binding practice installs selected architecture in a person; alchemy transduces materials/products; Aineth establishes persistent object properties. These are four professional applications of shared prepared-sigil technology, not power ranks. Physical ru’ne, complete sigils, arrays and natural/Architect velis retain their existing distinctions. Direct Architect fabrication remains a separate inherited route. The sketch's center plus five surrounding anchors is explanatory, not a universal geometry.
+
+Current routine prepared-enchanting service is 100–200 ELN; 150 ELN is a **working benchmark**, with crystals, vaen, required Dust and custom work separate. Earlier fixed 150 ELN complete-enchantment/service statements below are historical in that pricing scope. [Aineth](ENCHANTING_AINETH.md) owns the full preparation, coherent-system and supply distinctions; [robe economics](../ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md) replaces the old all-in 150 ELN allowance once in conditional new calculations. Ring manufacturing, negotiated orders, per-piece labor and actual enterprise salaries are not multiplied by the new equipment adjustment.
+
+
+[Accumulated model](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/ACCUMULATED_MODEL.md) · [Decision ledger](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/DECISION_LEDGER.md) · [Integration audit](../../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — preserved in full
+
+Only the explicit equipment/economy selections of December 6 supersede earlier wording in their stated scope. Historical prices, source quotations and dated transactions are preserved; new generic benchmarks do not rewrite them. All unrelated detail and original evidence remain in force.
+
 # Two selected manufacturing applications · 2026-11-29
 
 [Paper manufacturing](PAPER_MANUFACTURING.md) uses bounded growth, opposing planar compression with physical drainage, and a separate thermal drying table. [Phase Printing](PHASE_PRINTING.md) uses one shared upward base field and reusable blocks whose physical orthogonal ru’ne constrain local output geometry. Blocks are not separately powered; their inscription is not necessarily the resulting glyph. A manual lever restrains the paper before activation. No intelligent sorting, manuscript reading or automatic typesetting is selected for these processes; this is not a general automation ban. Existing natural/engineered taxonomy and unrelated arrays remain unchanged.

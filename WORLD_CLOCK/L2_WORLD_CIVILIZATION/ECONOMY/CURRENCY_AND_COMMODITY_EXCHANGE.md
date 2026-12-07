@@ -1,3 +1,25 @@
+# Current equipment/economy exchange scope · 2026-12-06
+
+**APPROVED / PRESERVED.** In MK163, the Crown controls ordinary Red–Violet [Genesis Mines](../ENVIRONMENT/GENESIS_MINES.md) and supplies the public exchange as its primary commercial crystal source. Independent dungeon harvesters are a separate source: their ordinary crystal buyback is **40% of the unchanged retail reference**, as detailed in [current crystal prices](GENESIS_CRYSTAL_MARKET_PRICES.md). Crown primary supply is not remunerated through that independent-harvester rule. Mining output, extraction/replenishment rates and expedition yields remain unselected.
+
+White remains exceptionally rare. Mature domai cores supply ordinary White material, with the established rare failed/incomplete-domai-forming-collapse exception preserved. Breaking a mature core triggers unraveling. Crown-associated forces generally dominate dangerous Yellow-through-Violet domai harvests while vaelum and some noble houses exploit Red/Orange opportunities; elite private teams can also harvest. Practical dominance is not an absolute legal monopoly over every White fragment. Preserve the King's selected trade, contract and reward uses, intermittent availability and the fact that wealth does not guarantee supply. No ordinary White mines, White cube mass, new White Dust price or universal White buyback is selected.
+
+The finalized **Rank 1–5** acquisition schedules belong to [Genesis Shaping Card prices](GENESIS_CARD_CLASS_PRICES.md) and [personal Binding prices](PERSONAL_BINDING_RANK_PRICES.md). They are separate from crystal retail, charged-diamond trading, object Ain service and actual energy draw. Employers may own and lend Cards to trained staff; personal ownership is not mandatory for every worker.
+
+**O-09 OPEN — access kit:** the existing six single-basin access-Card reference remains **100 ELN each / 600 ELN total**, explicitly pending scope reconciliation. It is not automatically six Rank 1 Shaping Cards, and **6,600 ELN is not an approved replacement**. The old charging-work reference excludes diamond blanks, tools and fees; no access catalogue rows, profitable-business proof or charging implementation is invented.
+
+**O-03 / O-04 / O-13 OPEN:** Dust and White buyback are unselected. The historical Yellow 49 ELN/100 g contract and 35+7+7 shares are preserved with their prospective application unresolved under the new 24 ELN/100 g ordinary crystal benchmark. No past contract, negotiated commission, payment or narrative account balance is repriced.
+
+All currency denominations, **1 Red eln = 180 ahm**, crystal retail rates, diamond charge states, charging times/thresholds and income values remain unchanged. Crystals, Dust, diamond containers and stored diamond energy remain distinct economic cases; resource morphology does not invent an exchange parity. The full earlier currency, charging and author-source record remains below.
+
+Equipment and economy checkpoint · 2026-12-06. Decisions D-10–D-14, D-19, D-21, D-22, D-36. [Complete model](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/ACCUMULATED_MODEL.md) · [Decision ledger](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/DECISION_LEDGER.md) · [OPEN items](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/OPEN_ITEMS.md) · [Integration audit](../../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md).
+
+---
+
+## Earlier economic records — preserved in full
+
+Only the new generic crystal-buyback and Shaping-interface purchase schedules supersede earlier benchmarks in their stated scopes. Historical contract and access-kit dependencies remain OPEN as identified above; unrelated current and source-qualified rules remain in force.
+
 # Green 004 character and economic continuity
 
 White Dust: mature domai heart/core sole ordinary White crystal source; breaking core triggers unraveling. Preserve rare incomplete-domai crystal exception from Kaira's history. Crown generally leaves Red/Orange to adventurers/noble houses, intervenes Yellow+, dominates supply without exclusive ownership; elite noble strike teams can harvest. King uses scarce material for trade, contracts, rewards; expensive and intermittently available, wealth not guarantee. Younger nobles may not yet be Awakened. No new price, frequency or yield. Preserve existing economic owners.

@@ -1,0 +1,9 @@
+recipe_id,name,cubes_25_mm,cubes_7_mm,crystal_mass_g,raw_material_value_eln_unrounded,raw_material_value_eln_display,status,service_included,vaen_and_dust_costs
+GLR,Gravitational Load Reduction,11,5,1485.788967284,2148.094784761,2148.09,APPROVED,false,TBD_NOT_ZERO
+ID,Inertial Decoupling,11,3,1712.839816516,2446.709203547,2446.71,APPROVED,false,TBD_NOT_ZERO
+IR,Impact Recoupling,11,3,1712.839816516,2446.709203547,2446.71,APPROVED,false,TBD_NOT_ZERO
+IA,Impact Amplification,13,7,1856.701272260,2136.196269010,2136.20,APPROVED,false,TBD_NOT_ZERO
+ATT,Impact Attenuation,9,6,1388.859215964,1884.114909351,1884.11,APPROVED,false,TBD_NOT_ZERO
+SR,Structural Reinforcement,8,3,1326.997506229,3462.326725484,3462.33,APPROVED,false,TBD_NOT_ZERO
+GEA,Genesis Energy Attenuation,12,5,1891.645318245,5305.458016243,5305.46,APPROVED,false,TBD_NOT_ZERO
+GLR_LIGHT_PROPOSAL,Reduced robe Gravitational Load Reduction proposal,3,3,383.822054372,458.180805058,458.18,WORKING_PROPOSAL,false,TBD_NOT_ZERO

@@ -1,0 +1,845 @@
+{
+  "checkpoint_id": "AERA_MK163_ACCUMULATED_2026_12_06",
+  "date": "2026-12-06",
+  "timezone": "America/Chicago",
+  "purpose": "Accumulated Codex handoff: current published Shaping baseline plus new approved equipment/economy workshop decisions.",
+  "repository_writes_performed": false,
+  "repositories": {
+    "AERA": {
+      "remote": "https://github.com/xApologies/AERA",
+      "branch": "main",
+      "verified_commit": "870f792d5d90004947acb315db26c091b14ff890"
+    },
+    "MK163": {
+      "remote": "https://github.com/xApologies/MK163",
+      "branch": "main",
+      "verified_commit": "3f627d14775814c1394f691cd2d5f65bc5647425"
+    }
+  },
+  "authority": "Latest explicit user correction governs its scope. Preserved sources retain unrelated facts. Derived arithmetic does not select new canon; working proposals and nulls remain open.",
+  "status_definitions": {
+    "APPROVED": "Final workshop decision to integrate",
+    "PRESERVED": "Verified existing source or protected baseline",
+    "DERIVED": "Arithmetic only, with assumptions stated",
+    "DERIVED_CONDITIONAL": "Scenario arithmetic, not a selected final quote",
+    "WORKING_PROPOSAL": "Useful unfinalized design example",
+    "OPEN": "No value or rule selected"
+  },
+  "catalogue_baseline": {
+    "repository": "xApologies/AERA",
+    "path": "L1/SHAPINGS/SHAPINGS_MASTER.csv",
+    "sha256": "6c26f926c5caaf3bab8dee82891060d2cf200c6741a9f918ff2480c402b07832",
+    "git_blob_sha": "690499727edb0b69f48f61059994554151abd888",
+    "row_count": 328,
+    "kind_counts": {
+      "Individual": 218,
+      "Summon": 106,
+      "Prime": 4
+    },
+    "columns": [
+      "id",
+      "name",
+      "discipline",
+      "kind",
+      "architecture",
+      "rank",
+      "basin_count",
+      "basins",
+      "inherent_abilities",
+      "notes",
+      "status"
+    ],
+    "mode": "REFERENCE_ONLY_PRESERVE_CURRENT_STATUSES_NO_REPLACEMENT"
+  },
+  "crystal_standards": [
+    {
+      "basin": "Red",
+      "edge_mm": 25,
+      "volume_cm3": "15.625",
+      "mass_g": "100.0",
+      "retail_eln_per_kg": "200",
+      "recorded_raw_material_value_eln": "20.0",
+      "mass_calibration_H": "1",
+      "charging_calibration_C": "1",
+      "status": "PRESERVED",
+      "source": "PINNED_MK163_TWELVE_ROW_REFERENCE"
+    },
+    {
+      "basin": "Red",
+      "edge_mm": 7,
+      "volume_cm3": "0.343",
+      "mass_g": "2.1952",
+      "retail_eln_per_kg": "200",
+      "recorded_raw_material_value_eln": "0.43904",
+      "mass_calibration_H": "1",
+      "charging_calibration_C": "1",
+      "status": "PRESERVED",
+      "source": "PINNED_MK163_TWELVE_ROW_REFERENCE"
+    },
+    {
+      "basin": "Orange",
+      "edge_mm": 25,
+      "volume_cm3": "15.625",
+      "mass_g": "122.278867046",
+      "retail_eln_per_kg": "350",
+      "recorded_raw_material_value_eln": "42.797603466",
+      "mass_calibration_H": "13",
+      "charging_calibration_C": "3",
+      "status": "PRESERVED",
+      "source": "PINNED_MK163_TWELVE_ROW_REFERENCE"
+    },
+    {
+      "basin": "Orange",
+      "edge_mm": 7,
+      "volume_cm3": "0.343",
+      "mass_g": "2.684265689",
+      "retail_eln_per_kg": "350",
+      "recorded_raw_material_value_eln": "0.939492991",
+      "mass_calibration_H": "13",
+      "charging_calibration_C": "3",
+      "status": "PRESERVED",
+      "source": "PINNED_MK163_TWELVE_ROW_REFERENCE"
+    },
+    {
+      "basin": "Yellow",
+      "edge_mm": 25,
+      "volume_cm3": "15.625",
+      "mass_g": "143.106720749",
+      "retail_eln_per_kg": "600",
+      "recorded_raw_material_value_eln": "85.86403245",
+      "mass_calibration_H": "143",
+      "charging_calibration_C": "9",
+      "status": "PRESERVED",
+      "source": "PINNED_MK163_TWELVE_ROW_REFERENCE"
+    },
+    {
+      "basin": "Yellow",
+      "edge_mm": 7,
+      "volume_cm3": "0.343",
+      "mass_g": "3.141478734",
+      "retail_eln_per_kg": "600",
+      "recorded_raw_material_value_eln": "1.88488724",
+      "mass_calibration_H": "143",
+      "charging_calibration_C": "9",
+      "status": "PRESERVED",
+      "source": "PINNED_MK163_TWELVE_ROW_REFERENCE"
+    },
+    {
+      "basin": "Green",
+      "edge_mm": 25,
+      "volume_cm3": "15.625",
+      "mass_g": "160.00868155",
+      "retail_eln_per_kg": "1100",
+      "recorded_raw_material_value_eln": "176.009549705",
+      "mass_calibration_H": "1001",
+      "charging_calibration_C": "18",
+      "status": "PRESERVED",
+      "source": "PINNED_MK163_TWELVE_ROW_REFERENCE"
+    },
+    {
+      "basin": "Green",
+      "edge_mm": 7,
+      "volume_cm3": "0.343",
+      "mass_g": "3.512510577",
+      "retail_eln_per_kg": "1100",
+      "recorded_raw_material_value_eln": "3.863761635",
+      "mass_calibration_H": "1001",
+      "charging_calibration_C": "18",
+      "status": "PRESERVED",
+      "source": "PINNED_MK163_TWELVE_ROW_REFERENCE"
+    },
+    {
+      "basin": "Blue",
+      "edge_mm": 25,
+      "volume_cm3": "15.625",
+      "mass_g": "173.988081636",
+      "retail_eln_per_kg": "2300",
+      "recorded_raw_material_value_eln": "400.172587764",
+      "mass_calibration_H": "5005",
+      "charging_calibration_C": "36",
+      "status": "PRESERVED",
+      "source": "PINNED_MK163_TWELVE_ROW_REFERENCE"
+    },
+    {
+      "basin": "Blue",
+      "edge_mm": 7,
+      "volume_cm3": "0.343",
+      "mass_g": "3.819386368",
+      "retail_eln_per_kg": "2300",
+      "recorded_raw_material_value_eln": "8.784588647",
+      "mass_calibration_H": "5005",
+      "charging_calibration_C": "36",
+      "status": "PRESERVED",
+      "source": "PINNED_MK163_TWELVE_ROW_REFERENCE"
+    },
+    {
+      "basin": "Violet",
+      "edge_mm": 25,
+      "volume_cm3": "15.625",
+      "mass_g": "183.530506731",
+      "retail_eln_per_kg": "5000",
+      "recorded_raw_material_value_eln": "917.652533653",
+      "mass_calibration_H": "15015",
+      "charging_calibration_C": "72",
+      "status": "PRESERVED",
+      "source": "PINNED_MK163_TWELVE_ROW_REFERENCE"
+    },
+    {
+      "basin": "Violet",
+      "edge_mm": 7,
+      "volume_cm3": "0.343",
+      "mass_g": "4.028861684",
+      "retail_eln_per_kg": "5000",
+      "recorded_raw_material_value_eln": "20.144308419",
+      "mass_calibration_H": "15015",
+      "charging_calibration_C": "72",
+      "status": "PRESERVED",
+      "source": "PINNED_MK163_TWELVE_ROW_REFERENCE"
+    }
+  ],
+  "crystal_market": [
+    {
+      "basin": "Red",
+      "retail_eln_per_kg": "200",
+      "independent_harvester_buyback_fraction": "0.40",
+      "independent_harvester_eln_per_kg": "80.0",
+      "retail_status": "PRESERVED",
+      "buyback_status": "APPROVED",
+      "scope": "Ordinary raw Genesis crystals; excludes Crown primary supply and unselected Dust/diamond schedules"
+    },
+    {
+      "basin": "Orange",
+      "retail_eln_per_kg": "350",
+      "independent_harvester_buyback_fraction": "0.40",
+      "independent_harvester_eln_per_kg": "140.0",
+      "retail_status": "PRESERVED",
+      "buyback_status": "APPROVED",
+      "scope": "Ordinary raw Genesis crystals; excludes Crown primary supply and unselected Dust/diamond schedules"
+    },
+    {
+      "basin": "Yellow",
+      "retail_eln_per_kg": "600",
+      "independent_harvester_buyback_fraction": "0.40",
+      "independent_harvester_eln_per_kg": "240.0",
+      "retail_status": "PRESERVED",
+      "buyback_status": "APPROVED",
+      "scope": "Ordinary raw Genesis crystals; excludes Crown primary supply and unselected Dust/diamond schedules"
+    },
+    {
+      "basin": "Green",
+      "retail_eln_per_kg": "1100",
+      "independent_harvester_buyback_fraction": "0.40",
+      "independent_harvester_eln_per_kg": "440.0",
+      "retail_status": "PRESERVED",
+      "buyback_status": "APPROVED",
+      "scope": "Ordinary raw Genesis crystals; excludes Crown primary supply and unselected Dust/diamond schedules"
+    },
+    {
+      "basin": "Blue",
+      "retail_eln_per_kg": "2300",
+      "independent_harvester_buyback_fraction": "0.40",
+      "independent_harvester_eln_per_kg": "920.0",
+      "retail_status": "PRESERVED",
+      "buyback_status": "APPROVED",
+      "scope": "Ordinary raw Genesis crystals; excludes Crown primary supply and unselected Dust/diamond schedules"
+    },
+    {
+      "basin": "Violet",
+      "retail_eln_per_kg": "5000",
+      "independent_harvester_buyback_fraction": "0.40",
+      "independent_harvester_eln_per_kg": "2000.0",
+      "retail_status": "PRESERVED",
+      "buyback_status": "APPROVED",
+      "scope": "Ordinary raw Genesis crystals; excludes Crown primary supply and unselected Dust/diamond schedules"
+    },
+    {
+      "basin": "White",
+      "retail_eln_per_kg": "31000",
+      "independent_harvester_buyback_fraction": "",
+      "independent_harvester_eln_per_kg": "",
+      "retail_status": "PRESERVED",
+      "buyback_status": "OPEN",
+      "scope": "Exceptional supply; no new White buyback or White Dust price selected"
+    }
+  ],
+  "card_binding_prices": [
+    {
+      "rank": 1,
+      "genesis_card_eln": 1100,
+      "permanent_personal_binding_eln": 2300,
+      "status": "APPROVED",
+      "scope": "MK163 standard Shaping interfaces; no basin-count multiplier; not object Ain fees or access-interface repricing"
+    },
+    {
+      "rank": 2,
+      "genesis_card_eln": 2200,
+      "permanent_personal_binding_eln": 4600,
+      "status": "APPROVED",
+      "scope": "MK163 standard Shaping interfaces; no basin-count multiplier; not object Ain fees or access-interface repricing"
+    },
+    {
+      "rank": 3,
+      "genesis_card_eln": 4350,
+      "permanent_personal_binding_eln": 8300,
+      "status": "APPROVED",
+      "scope": "MK163 standard Shaping interfaces; no basin-count multiplier; not object Ain fees or access-interface repricing"
+    },
+    {
+      "rank": 4,
+      "genesis_card_eln": 8650,
+      "permanent_personal_binding_eln": 15200,
+      "status": "APPROVED",
+      "scope": "MK163 standard Shaping interfaces; no basin-count multiplier; not object Ain fees or access-interface repricing"
+    },
+    {
+      "rank": 5,
+      "genesis_card_eln": 17200,
+      "permanent_personal_binding_eln": 29000,
+      "status": "APPROVED",
+      "scope": "MK163 standard Shaping interfaces; no basin-count multiplier; not object Ain fees or access-interface repricing"
+    }
+  ],
+  "equipment_base_prices": [
+    {
+      "category": "weapon",
+      "item": "Standard sword",
+      "base_price_eln": 105,
+      "status": "APPROVED",
+      "scope": "Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+    },
+    {
+      "category": "weapon",
+      "item": "Large waraxe",
+      "base_price_eln": 90,
+      "status": "APPROVED",
+      "scope": "Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+    },
+    {
+      "category": "weapon",
+      "item": "Warmaul",
+      "base_price_eln": 60,
+      "status": "APPROVED",
+      "scope": "Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+    },
+    {
+      "category": "weapon",
+      "item": "Massive sword",
+      "base_price_eln": 495,
+      "status": "APPROVED",
+      "scope": "Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+    },
+    {
+      "category": "weapon",
+      "item": "Massive axe",
+      "base_price_eln": 495,
+      "status": "APPROVED",
+      "scope": "Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+    },
+    {
+      "category": "weapon",
+      "item": "Massive maul",
+      "base_price_eln": 495,
+      "status": "APPROVED",
+      "scope": "Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+    },
+    {
+      "category": "armor",
+      "item": "Light mycelium leather",
+      "base_price_eln": 150,
+      "status": "APPROVED",
+      "scope": "Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+    },
+    {
+      "category": "armor",
+      "item": "Medium mycelium leather",
+      "base_price_eln": 330,
+      "status": "APPROVED",
+      "scope": "Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+    },
+    {
+      "category": "armor",
+      "item": "Full mycelium leather",
+      "base_price_eln": 540,
+      "status": "APPROVED",
+      "scope": "Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+    },
+    {
+      "category": "armor",
+      "item": "Standard chainmail shirt",
+      "base_price_eln": 200,
+      "status": "PRESERVED",
+      "scope": "Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+    },
+    {
+      "category": "comparison",
+      "item": "Full leather plus chainmail shirt",
+      "base_price_eln": 740,
+      "status": "DERIVED",
+      "scope": "Unenchanted base item; 740 comparison is arithmetic sum, not a new bundle offer"
+    }
+  ],
+  "income_reference": [
+    {
+      "district": "Red",
+      "monthly_eln": 310,
+      "accounting_months_per_year": 11,
+      "annual_eln": 3410,
+      "status": "PRESERVED"
+    },
+    {
+      "district": "Orange",
+      "monthly_eln": 580,
+      "accounting_months_per_year": 11,
+      "annual_eln": 6380,
+      "status": "PRESERVED"
+    },
+    {
+      "district": "Yellow",
+      "monthly_eln": 890,
+      "accounting_months_per_year": 11,
+      "annual_eln": 9790,
+      "status": "PRESERVED"
+    },
+    {
+      "district": "Green",
+      "monthly_eln": 1290,
+      "accounting_months_per_year": 11,
+      "annual_eln": 14190,
+      "status": "PRESERVED"
+    },
+    {
+      "district": "Blue",
+      "monthly_eln": 3000,
+      "accounting_months_per_year": 11,
+      "annual_eln": 33000,
+      "status": "PRESERVED"
+    },
+    {
+      "district": "Violet",
+      "monthly_eln": 5100,
+      "accounting_months_per_year": 11,
+      "annual_eln": 56100,
+      "status": "PRESERVED"
+    }
+  ],
+  "enchantment_recipes": [
+    {
+      "id": "GLR",
+      "name": "Gravitational Load Reduction",
+      "operation": "PASSIVE",
+      "scope": "Full standard massive weapon / reference armor or five-layer robe mass",
+      "status": "APPROVED",
+      "counts": {
+        "Red": [
+          6,
+          2
+        ],
+        "Blue": [
+          5,
+          3
+        ]
+      },
+      "crystal_material_eln_unrounded": "2148.094784761",
+      "crystal_material_eln_display": "2148.09",
+      "vaen_requirements": null,
+      "additional_dust_g": null,
+      "effect_strength": null,
+      "counts_25_mm": 11,
+      "counts_7_mm": 5,
+      "crystal_mass_g": "1485.788967284"
+    },
+    {
+      "id": "ID",
+      "name": "Inertial Decoupling",
+      "operation": "PASSIVE",
+      "scope": "Massive weapon and reference armor",
+      "status": "APPROVED",
+      "counts": {
+        "Orange": [
+          3,
+          1
+        ],
+        "Green": [
+          4,
+          1
+        ],
+        "Blue": [
+          4,
+          1
+        ]
+      },
+      "crystal_material_eln_unrounded": "2446.709203547",
+      "crystal_material_eln_display": "2446.71",
+      "vaen_requirements": null,
+      "additional_dust_g": null,
+      "effect_strength": null,
+      "counts_25_mm": 11,
+      "counts_7_mm": 3,
+      "crystal_mass_g": "1712.839816516"
+    },
+    {
+      "id": "IR",
+      "name": "Impact Recoupling",
+      "operation": "PASSIVE_CONDITIONAL",
+      "scope": "Massive weapon; automatic impact condition",
+      "status": "APPROVED",
+      "counts": {
+        "Orange": [
+          3,
+          1
+        ],
+        "Green": [
+          4,
+          1
+        ],
+        "Blue": [
+          4,
+          1
+        ]
+      },
+      "crystal_material_eln_unrounded": "2446.709203547",
+      "crystal_material_eln_display": "2446.71",
+      "vaen_requirements": null,
+      "additional_dust_g": null,
+      "effect_strength": null,
+      "counts_25_mm": 11,
+      "counts_7_mm": 3,
+      "crystal_mass_g": "1712.839816516"
+    },
+    {
+      "id": "IA",
+      "name": "Impact Amplification",
+      "operation": "ACTIVATED",
+      "scope": "Optional specialty massive weapon system",
+      "status": "APPROVED",
+      "counts": {
+        "Red": [
+          2,
+          1
+        ],
+        "Orange": [
+          3,
+          2
+        ],
+        "Yellow": [
+          4,
+          2
+        ],
+        "Blue": [
+          4,
+          2
+        ]
+      },
+      "crystal_material_eln_unrounded": "2136.196269010",
+      "crystal_material_eln_display": "2136.20",
+      "vaen_requirements": null,
+      "additional_dust_g": null,
+      "effect_strength": null,
+      "counts_25_mm": 13,
+      "counts_7_mm": 7,
+      "crystal_mass_g": "1856.701272260"
+    },
+    {
+      "id": "ATT",
+      "name": "Impact Attenuation",
+      "operation": "PASSIVE",
+      "scope": "Reference armor",
+      "status": "APPROVED",
+      "counts": {
+        "Orange": [
+          3,
+          2
+        ],
+        "Green": [
+          3,
+          2
+        ],
+        "Blue": [
+          3,
+          2
+        ]
+      },
+      "crystal_material_eln_unrounded": "1884.114909351",
+      "crystal_material_eln_display": "1884.11",
+      "vaen_requirements": null,
+      "additional_dust_g": null,
+      "effect_strength": null,
+      "counts_25_mm": 9,
+      "counts_7_mm": 6,
+      "crystal_mass_g": "1388.859215964"
+    },
+    {
+      "id": "SR",
+      "name": "Structural Reinforcement",
+      "operation": "PASSIVE",
+      "scope": "Reference armor",
+      "status": "APPROVED",
+      "counts": {
+        "Yellow": [
+          2,
+          1
+        ],
+        "Green": [
+          3,
+          2
+        ],
+        "Violet": [
+          3,
+          0
+        ]
+      },
+      "crystal_material_eln_unrounded": "3462.326725484",
+      "crystal_material_eln_display": "3462.33",
+      "vaen_requirements": null,
+      "additional_dust_g": null,
+      "effect_strength": null,
+      "counts_25_mm": 8,
+      "counts_7_mm": 3,
+      "crystal_mass_g": "1326.997506229"
+    },
+    {
+      "id": "GEA",
+      "name": "Genesis Energy Attenuation",
+      "operation": "PASSIVE",
+      "scope": "Reference armor",
+      "status": "APPROVED",
+      "counts": {
+        "Red": [
+          3,
+          2
+        ],
+        "Green": [
+          2,
+          1
+        ],
+        "Blue": [
+          3,
+          2
+        ],
+        "Violet": [
+          4,
+          0
+        ]
+      },
+      "crystal_material_eln_unrounded": "5305.458016243",
+      "crystal_material_eln_display": "5305.46",
+      "vaen_requirements": null,
+      "additional_dust_g": null,
+      "effect_strength": null,
+      "counts_25_mm": 12,
+      "counts_7_mm": 5,
+      "crystal_mass_g": "1891.645318245"
+    },
+    {
+      "id": "GLR_LIGHT_PROPOSAL",
+      "name": "Reduced robe Gravitational Load Reduction proposal",
+      "operation": "PASSIVE",
+      "scope": "Working lighter one-/two-layer robe example; no universal per-layer engineering law",
+      "status": "WORKING_PROPOSAL",
+      "counts": {
+        "Red": [
+          2,
+          1
+        ],
+        "Blue": [
+          1,
+          2
+        ]
+      },
+      "crystal_material_eln_unrounded": "458.180805058",
+      "crystal_material_eln_display": "458.18",
+      "vaen_requirements": null,
+      "additional_dust_g": null,
+      "effect_strength": null,
+      "counts_25_mm": 3,
+      "counts_7_mm": 3,
+      "crystal_mass_g": "383.822054372"
+    }
+  ],
+  "package_totals": [
+    {
+      "package": "Massive weapon passive reference",
+      "recipe_ids": "GLR;ID;IR",
+      "cubes_25_mm": 33,
+      "cubes_7_mm": 11,
+      "raw_material_value_eln_unrounded": "7041.513191855",
+      "raw_material_value_eln_display": "7041.51",
+      "status": "DERIVED",
+      "exclusions": "Base item; service; vaen; additional Dust; custom engraving and supply hardware"
+    },
+    {
+      "package": "Massive weapon all four reference",
+      "recipe_ids": "GLR;ID;IR;IA",
+      "cubes_25_mm": 46,
+      "cubes_7_mm": 18,
+      "raw_material_value_eln_unrounded": "9177.709460865",
+      "raw_material_value_eln_display": "9177.71",
+      "status": "DERIVED",
+      "exclusions": "Base item; service; vaen; additional Dust; custom engraving and supply hardware"
+    },
+    {
+      "package": "Armor all five reference",
+      "recipe_ids": "GLR;ID;ATT;SR;GEA",
+      "cubes_25_mm": 51,
+      "cubes_7_mm": 22,
+      "raw_material_value_eln_unrounded": "15246.703639386",
+      "raw_material_value_eln_display": "15246.70",
+      "status": "DERIVED",
+      "exclusions": "Base item; service; vaen; additional Dust; custom engraving and supply hardware"
+    }
+  ],
+  "routine_enchanting_service": {
+    "approved_range_eln": [
+      100,
+      200
+    ],
+    "range_status": "APPROVED",
+    "working_benchmark_eln": 150,
+    "benchmark_status": "WORKING_PROPOSAL",
+    "consumables_included": false,
+    "unit": "Prepared coherent-system operation; exact multi-system bundling remains unselected"
+  },
+  "robe_scenarios": [
+    {
+      "scenario": "One-layer copy / reduced proposal",
+      "old_total_eln": 560,
+      "remove_old_allowance_eln": 150,
+      "recipe_id": "GLR_LIGHT_PROPOSAL",
+      "new_crystal_material_eln_unrounded": "458.180805058",
+      "service_low_eln": 100,
+      "service_working_eln": 150,
+      "service_high_eln": 200,
+      "conditional_low_eln": "968.18",
+      "conditional_working_eln": "1018.18",
+      "conditional_high_eln": "1068.18",
+      "status": "WORKING_PROPOSAL",
+      "unpriced_extras": "Any required vaen/additional Dust/custom work remain TBD; not zero",
+      "note": "Retains source component assumptions; not an approved final retail schedule or historical transaction rewrite"
+    },
+    {
+      "scenario": "Two-layer copy / reduced proposal",
+      "old_total_eln": 770,
+      "remove_old_allowance_eln": 150,
+      "recipe_id": "GLR_LIGHT_PROPOSAL",
+      "new_crystal_material_eln_unrounded": "458.180805058",
+      "service_low_eln": 100,
+      "service_working_eln": 150,
+      "service_high_eln": 200,
+      "conditional_low_eln": "1178.18",
+      "conditional_working_eln": "1228.18",
+      "conditional_high_eln": "1278.18",
+      "status": "WORKING_PROPOSAL",
+      "unpriced_extras": "Any required vaen/additional Dust/custom work remain TBD; not zero",
+      "note": "Retains source component assumptions; not an approved final retail schedule or historical transaction rewrite"
+    },
+    {
+      "scenario": "Five-layer standard copy / full reference",
+      "old_total_eln": 1400,
+      "remove_old_allowance_eln": 150,
+      "recipe_id": "GLR",
+      "new_crystal_material_eln_unrounded": "2148.094784761",
+      "service_low_eln": 100,
+      "service_working_eln": 150,
+      "service_high_eln": 200,
+      "conditional_low_eln": "3498.09",
+      "conditional_working_eln": "3548.09",
+      "conditional_high_eln": "3598.09",
+      "status": "DERIVED_CONDITIONAL",
+      "unpriced_extras": "Any required vaen/additional Dust/custom work remain TBD; not zero",
+      "note": "Retains source component assumptions; not an approved final retail schedule or historical transaction rewrite"
+    },
+    {
+      "scenario": "Five-layer original wholesale / full reference",
+      "old_total_eln": 1550,
+      "remove_old_allowance_eln": 150,
+      "recipe_id": "GLR",
+      "new_crystal_material_eln_unrounded": "2148.094784761",
+      "service_low_eln": 100,
+      "service_working_eln": 150,
+      "service_high_eln": 200,
+      "conditional_low_eln": "3648.09",
+      "conditional_working_eln": "3698.09",
+      "conditional_high_eln": "3748.09",
+      "status": "DERIVED_CONDITIONAL",
+      "unpriced_extras": "Any required vaen/additional Dust/custom work remain TBD; not zero",
+      "note": "Retains source component assumptions; not an approved final retail schedule or historical transaction rewrite"
+    },
+    {
+      "scenario": "Five-layer original Registry retail / full reference",
+      "old_total_eln": 1700,
+      "remove_old_allowance_eln": 150,
+      "recipe_id": "GLR",
+      "new_crystal_material_eln_unrounded": "2148.094784761",
+      "service_low_eln": 100,
+      "service_working_eln": 150,
+      "service_high_eln": 200,
+      "conditional_low_eln": "3798.09",
+      "conditional_working_eln": "3848.09",
+      "conditional_high_eln": "3898.09",
+      "status": "DERIVED_CONDITIONAL",
+      "unpriced_extras": "Any required vaen/additional Dust/custom work remain TBD; not zero",
+      "note": "Retains source component assumptions; not an approved final retail schedule or historical transaction rewrite"
+    }
+  ],
+  "storage": {
+    "forms_MK163": [
+      "ring",
+      "bracelet"
+    ],
+    "capacity_rule": "Finite recursive storage bandwidth; structured Genesis resources demand more per mass; demand rises Red to Violet. Projection reach is external selection distance.",
+    "status": "APPROVED",
+    "dust_and_crystal_same_resource_morphology": true,
+    "exact_basin_multipliers": null,
+    "device_capacity_kg": null,
+    "illustration_only": {
+      "red_kg": 20,
+      "violet_kg": 5
+    },
+    "preserved_bracelet_relative_capacity": "Generally about 2–3 times a comparable ring; not universal across every quality."
+  },
+  "harvest_example": {
+    "rows": [
+      {
+        "basin": "Yellow",
+        "harvest_kg": 20,
+        "sale_eln_per_kg": "240.0",
+        "gross_eln": "4800.0"
+      },
+      {
+        "basin": "Orange",
+        "harvest_kg": 6,
+        "sale_eln_per_kg": "140.0",
+        "gross_eln": "840.0"
+      },
+      {
+        "basin": "Red",
+        "harvest_kg": 3,
+        "sale_eln_per_kg": "80.0",
+        "gross_eln": "240.0"
+      }
+    ],
+    "gross_eln": "5880.0",
+    "participants_example": 7,
+    "equal_share_before_expenses_eln": "840",
+    "status": "DERIVED",
+    "scope": "Illustration only; no fixed yield, mandatory party size or guaranteed equal contract shares"
+  },
+  "open_parameters": {
+    "ordinary_dust_buyback_scope": null,
+    "white_buyback": null,
+    "white_cube_mass_g": null,
+    "average_binding_dust_g": null,
+    "card_consumable_g_by_rank": null,
+    "binding_consumable_g_by_rank": null,
+    "vaen_by_recipe": null,
+    "exact_per_layer_robe_recipes": null,
+    "final_robe_retail_schedule": null,
+    "dimensional_device_prices": null,
+    "dungeon_harvest_yields": null,
+    "replenishment_intervals": null,
+    "historical_yellow_contract_reconciliation": null,
+    "six_basin_access_card_price_scope": null
+  },
+  "source_manifest": "sources/repository_manifest.json",
+  "attachment_manifest": "sources/attachment_manifest.json"
+}

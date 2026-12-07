@@ -1,3 +1,15 @@
+# Current generic Red-native inheritance · 2026-12-06
+
+The inherited [AERA native assignment at `870f792d5d90004947acb315db26c091b14ff890`](https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md) gives Dragons **Dimensional Geometry (including CSR flight) and Chirality**, with a **third specialization OPEN**. Elemental Transduction belongs to Yellow Primordials in the current generic allocation. Earlier three-selected/six-capability wording below is historical for this generic framework summary; it does not supply an answer for the third slot.
+
+The primary Red structural emphasis remains **Chirality**; morphology, pooled-energy reproduction, raw-output limits, individual specialization and skill requirements are preserved. Standalone Chirality Card/Binding manufacture is forbidden under current AERA; **native Dragon enforcement and composite Resonance legality remain OPEN**. No absolute immunity or universal mastery is inferred.
+
+This is the package D-02/D-05/D-06 inheritance consistency update, **not a retrospective character-access or narrative migration**. The selected Book Yellow faction-war outcome, Black Dragon egg/bond and all existing dates or training remain untouched. Any concrete story application conflicting with earlier explicit MK163 native-access selections requires author reconciliation and stays OPEN. [Generic allocation and scope](../../L1_FANTASY/OPERATIONAL_DOMAINS.md) · [Integration audit](../../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md).
+
+---
+
+## Earlier complete records — preserved with the generic inheritance scope above
+
 # Dragon native capabilities · author amendment 2026-11-23
 
 Every Dragon can access **Elemental Transduction**, **Dimensional Transduction / Dimensional Geometry** (including CSR, Continuous Spatial Resolution, for flight), and **Chirality**. Individuals specialize differently; these are not three mutually exclusive species. Dragon energy budgets are comparatively limited despite dangerous Chirality admissibility effects. This supersedes old six-Dragon-domain assignments and old exclusive individual-specialization limits, without granting automatic mastery.

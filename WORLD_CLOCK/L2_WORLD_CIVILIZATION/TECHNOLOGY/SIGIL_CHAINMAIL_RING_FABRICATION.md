@@ -1,3 +1,13 @@
+# Equipment-pricing boundary — 2026-12-06
+
+The new conventional weapon/leather prices and [routine Aineth service](ENCHANTING_AINETH.md) do not triple ring/labor rates, alter the special order of 300,000 rings for 1,000 ELN, revive the rejected 100 ELN surcharge, or rewrite its 11-day manufacturing schedule. [Current robe cost scenarios](../ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md) remove the old complete 150 ELN allowance once while retaining historical contracts pending reconciliation. All detailed ring fabrication, capacity and inspection rules below remain unchanged.
+
+---
+
+## Earlier record — preserved in full
+
+Only the explicit equipment/economy selections of December 6 supersede earlier wording in their stated scope. Historical prices, source quotations and dated transactions are preserved; new generic benchmarks do not rewrite them. All unrelated detail and original evidence remain in force.
+
 # Ring supplier and Orange client repairs
 
 The master mailwright’s shop fabricated the demonstration-shirt rings by sigil Transduction. Kaira sets/accepts component quality, rejects defects and uses a beginner Metal Manipulation Card to align and close rings. The Crown assesses her independent garment workmanship, not fabrication of these supplied rings. On Day 17 she orders compatible repair rings and obtains tools; rings arrive Day 19. Customer pieces may include steel or different metals; exact quantities and specs are OPEN. [Practical and seven domains](../PROFESSIONS/REGISTRY_BADGES_AND_CHAINMAIL_QUALIFICATION.md).

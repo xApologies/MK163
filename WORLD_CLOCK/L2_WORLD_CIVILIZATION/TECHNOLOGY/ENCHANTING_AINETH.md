@@ -1,3 +1,54 @@
+# Prepared enchanting and supply — equipment checkpoint 2026-12-06
+
+**Aineth** is enchanting; an **Ain** is the persistent property; an **Aenith** is the enchanted object. **ru’ne** are individual markings and pathways, while a complete prepared sigil is the closed functional structure. A Binding Circle is the generic prepared structure with anchors; it is not restricted to a permanent personal Binding.
+
+The final clarification is explicit: **passive object enchanting still uses a Binding Circle / prepared closed sigil during manufacture**. Passive describes how the resulting property behaves, not the absence of a fabrication circle. The earlier simplification “passive means no Binding Circle” is superseded.
+
+The enchanter puts the object on its target anchor—folding a robe if needed—places the appropriate crystal cubes and vaen at the designated resource anchors, adds any recipe-required Dust, checks the setup, and activates the prepared system. The designated consumables are used in the restructuring. The properly constructed sigil apparatus remains reusable, with ordinary maintenance and setup costs.
+
+The author sketch has **six anchors total: one violet central target and five peripheral anchors**. Its colors identify diagram positions; they do not assign those anchors to corresponding Genesis basin colors. A Red-colored position can hold another basin's cubes if that is what the sigil requires. The black strokes depict ru’ne. This is an explanatory sketch, not a universal six-anchor engineering specification. The exact image is already preserved as [the author sketch](../../../PROVENANCE/SOURCE_DOCUMENTS/IMAGES/IMG_5485.jpg); source mapping avoids a duplicate.
+
+A master designs or constructs the sigil. A trained operator can repeatedly prepare and run an established table without redesigning the mathematics for every customer. The author's technician comparison explains this division of labor. It does not establish that a novice can ignore training, material compatibility or the prepared operation's instructions.
+
+| Professional application | Target and purpose |
+| --- | --- |
+| Cardsmithing | Create or alter a Genesis Card |
+| Personal Binding practice | Restructure a person's Genesis field with the selected Binding |
+| Alchemy | Transduce materials or prepare an alchemical product |
+| Enchanting | Establish a persistent property in an object |
+
+These are four uses of prepared sigils, not four new energy basins or a hierarchy of ranks. Preserve the existing direct Architect fabrication route as a separate method. It is not automatically priced or supplied like a routine prepared-table service.
+
+### Service price
+
+Routine enchanting service is approved at **100–200 ELN** for use of the prepared setup and the trained operator's work. **150 ELN is the working costing benchmark within that range.** Consumable crystals, any required vaen or Dust, and custom work are additional unless a particular quote explicitly includes them. The routine fee accounts for use of the existing sigil and normal setup/operation; a new bespoke sigil design is a different commission.
+
+Preserve the current coherent-system rule: one operation can realize a coherent enchantment system. Independent systems can need separate resource sets and operations. Counting five named properties does not, by itself, prove five obligatory service fees. No package discount or mandatory multi-operation tariff is selected. [Existing fabrication owner](https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/ENCHANTING/01_IDENTITY_AND_FABRICATION.md)
+
+### Power supply and activated specialty equipment
+
+The workshop distinguished three supply mechanisms:
+
+| Mechanism | Function |
+| --- | --- |
+| Personal Genesis input | The user supplies energy into the item's operational sigil network |
+| Finite reserve | A suitable Genesis diamond or crystal supplies stored energy until depleted |
+| Chromatic conduit | Embedded crystals connect the designed sigil system to the required basin supply |
+
+Touch and pressure can be controls, but they are not the three supply mechanisms. A finite reserve and a conduit are not automatically interchangeable. Preserve the existing four combinable enchanting configurations—intrinsic, activated, finite-reservoir and chromatic-conduit—rather than replacing them with a competing three-button classification.
+
+Custom weapons can include crystal or diamond mounts and engraved operational sigils extending along the grip and weapon. The sigil smith connects the supply arrangement to the designed activated function. The workshop did not standardize their mount cost, engraving labor, activation gesture, reserve life or fatigue law.
+
+The [five current passive armor Ain](ARMOR_MATERIALS_AND_ENHANCEMENT.md) exclude Thermal Negation. Earlier custom thermal-negation/fire-resistance examples below remain proposed historical applications, not a sixth standard recipe. [Weapons](GENESIS_WEAPONS_AND_IMPULSE.md) have three passive functions and optional active amplification. The approved seven crystal recipes now have a [single data reference](data/EQUIPMENT_CRYSTAL_RECIPES.csv); no universal field mechanism, exact mass-scaling law or final all-inclusive robe tariff is implied.
+
+[Accumulated model](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/ACCUMULATED_MODEL.md) · [Decision ledger](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/DECISION_LEDGER.md) · [Integration audit](../../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier record — preserved in full
+
+Only the explicit equipment/economy selections of December 6 supersede earlier wording in their stated scope. Historical prices, source quotations and dated transactions are preserved; new generic benchmarks do not rewrite them. All unrelated detail and original evidence remain in force.
+
 > **Live Model 006 current authority — 2026-10-19:** Links new scoped applications while retaining inherited mechanics and unresolved physics. Only the explicitly identified changes supersede earlier statements. All prior record bytes and evidence remain below.
 
 ## Live Model 006 integration

@@ -1,3 +1,15 @@
+# Qualitative aging course — equipment/economy workshop 2026-12-06
+
+Childhood and puberty proceed normally. Aging slows in early adulthood, permitting a prolonged youthful appearance, then accelerates near the end of life. The discussion's ages 20–50 looking youthful are illustrative, not a fixed transformation curve or guaranteed death age. Long lives make extended saving plausible without selecting a compulsory savings rate or progression gate.
+
+All category-specific lifespan and advanced-maintenance ranges below remain unchanged. No combat skill, aen mastery, professional rank or biological equation is inferred. [Workshop selection D-15](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/DECISION_LEDGER.md); inherited [AERA longevity](https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L1/NEUROGENESIS/04_LONGEVITY.md).
+
+---
+
+## Earlier record — preserved in full
+
+This qualitative course supplements, rather than recalculates, the selected lifespan ranges. All unrelated detail and original evidence remain in force.
+
 # Longevity and multi-generational civilization
 
 **Project:** MK163  
