@@ -1,0 +1,105 @@
+{
+  "archive_filename": "MK163_AERA_Live_003.zip",
+  "archive_sha256": "817308458ca07c58d645c0d2b9d2b1f654cf7b1ed2ecfed10f4102729d880448",
+  "zip_crc_passed": true,
+  "supplied_manifest": false,
+  "supplied_validator": false,
+  "members": [
+    {
+      "archive_path": "PROVENANCE/Live_002_Executable.md",
+      "repository_path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/PROVENANCE/Live_002_Executable.md",
+      "sha256": "3daa2dbda1beabe7c09ab8629ea182e18f82f9cdb020b8e5badd05662c623aee",
+      "size_bytes": 1680
+    },
+    {
+      "archive_path": "Book_Orange/BLUE_RECOVERY.md",
+      "repository_path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/BLUE_RECOVERY.md",
+      "sha256": "12dad385de0cd8eae780313fdf0d441b1de6fc90bb0d463f6c12c87ff90acbfc",
+      "size_bytes": 2482
+    },
+    {
+      "archive_path": "Book_Orange/Executable.md",
+      "repository_path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/Executable.md",
+      "sha256": "d8d95e30a0fc48f62e23e5d3b9c93754da175de309edd9f73920b6795ca12847",
+      "size_bytes": 1369
+    },
+    {
+      "archive_path": "Book_Orange/GREEN_CONTINUITY.md",
+      "repository_path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/GREEN_CONTINUITY.md",
+      "sha256": "e59d34afcf67f1264815709bf32dda694b08db7f3e46d00dbbfb6a3ecaf8e966",
+      "size_bytes": 1575
+    },
+    {
+      "archive_path": "Book_Red/DAILY_PATCH.csv",
+      "repository_path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+      "sha256": "1afe7c2182d55a040500b6894b2381fe323fb0c802ab2de8d824d32ef9561f42",
+      "size_bytes": 1819
+    },
+    {
+      "archive_path": "Book_Red/DECISIONS.md",
+      "repository_path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+      "sha256": "1765249cca561b1f6123eb617d0cb60eb8cd07b4aaf6e936e8181c5e10ac7291",
+      "size_bytes": 2507
+    },
+    {
+      "archive_path": "Book_Red/Executable.md",
+      "repository_path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/Executable.md",
+      "sha256": "215827b8b73e8cf7f380738f013472e369a7eb3287df6ff9e6ce54072c343fb9",
+      "size_bytes": 2617
+    },
+    {
+      "archive_path": "Executable.md",
+      "repository_path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Executable.md",
+      "sha256": "48cec3feda795c1d3d8925d6ac59223d69e935ebbd95447e1dd70317f6c76bbb",
+      "size_bytes": 1501
+    },
+    {
+      "archive_path": "AERA/INTEGRATION.md",
+      "repository_path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/AERA/INTEGRATION.md",
+      "sha256": "68b60d880e5c0839624c2d10ef16f65d31975fd169b9593e62ff238440ef0984",
+      "size_bytes": 1086
+    },
+    {
+      "archive_path": "AERA/EQUIPMENT_FRAMEWORK.md",
+      "repository_path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/AERA/EQUIPMENT_FRAMEWORK.md",
+      "sha256": "dd98248ee3e17392775e6ae37cc36e9def67e161e5e13e6866b79fdba8f912e1",
+      "size_bytes": 3605
+    },
+    {
+      "archive_path": "AERA/EQUIPMENT_CATALOGUE.csv",
+      "repository_path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/AERA/EQUIPMENT_CATALOGUE.csv",
+      "sha256": "65dbd93596cd001e35ab182071e49bef91f0a7ca42eae9916e90d99ec4205f15",
+      "size_bytes": 1653
+    },
+    {
+      "archive_path": "MK163/EQUIPMENT_PRICES.csv",
+      "repository_path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/EQUIPMENT_PRICES.csv",
+      "sha256": "6e6b9112d8699697ab48988c158a2a915c8f168e4d90b5f58a8a0528695f4866",
+      "size_bytes": 1852
+    },
+    {
+      "archive_path": "MK163/INTEGRATION.md",
+      "repository_path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/INTEGRATION.md",
+      "sha256": "e5ac44771bf35b773ba2718d0131ceb6c47573305c8e3ebe3acdcb427b8ec2cc",
+      "size_bytes": 1088
+    },
+    {
+      "archive_path": "MK163/ORANGE_DELTA.md",
+      "repository_path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md",
+      "sha256": "bce8df66ea98baf2aafd35be67bc3c1e11e16383745176b8a26bdf8db9f01fd0",
+      "size_bytes": 1147
+    },
+    {
+      "archive_path": "MK163/ECONOMY.md",
+      "repository_path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ECONOMY.md",
+      "sha256": "3f56d4381edd21177d5eaeddc9ec4e2f4ae6544b93f2e667e8d9ae8c813ce210",
+      "size_bytes": 2160
+    },
+    {
+      "archive_path": "README.md",
+      "repository_path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/README.md",
+      "sha256": "442063b2ae44c4998d2391bf2dca658f58f76bf94268f32c0e896e1ff11aa7e2",
+      "size_bytes": 467
+    }
+  ]
+}

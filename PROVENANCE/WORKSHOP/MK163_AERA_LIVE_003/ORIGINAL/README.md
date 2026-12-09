@@ -1,0 +1,2 @@
+# Live 003 — cumulative two-repository handoff
+Start with Executable.md. Includes all seven Live 002 payloads (old root relocated to provenance), new Orange clarification, reusable AERA equipment catalogue and framework, and MK163 price schedule. This is a delta/integration package, not full repository clones. Source recovery limitations in original Orange file remain. Delegated prices are explicitly labeled. No repository changes executed by package creation.

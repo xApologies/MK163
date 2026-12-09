@@ -1,0 +1,120 @@
+{
+  "scope": "Explicit current-owner evidence alongside full source preservation and numerical audits",
+  "checks": [
+    {
+      "topic": "Complete selected economics/exclusions",
+      "owner": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/MELEE_WEAPON_BASE_PRICES.md",
+      "evidence": [
+        "Large waraxe 175 ELN (was 90)",
+        "large warmaul 160 (was 60)",
+        "No completed wand price selected.",
+        "Standard sword + light armor 255; with conventional shield 380."
+      ]
+    },
+    {
+      "topic": "Five distinct equipment constraints",
+      "owner": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/GENESIS_WEAPONS_AND_IMPULSE.md",
+      "evidence": [
+        "Installed bandwidth, operational throughput, energy availability, biological fatigue and equipment Genesis Saturation are distinct."
+      ]
+    },
+    {
+      "topic": "Qualitative Saturation and unresolved engineering",
+      "owner": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/GENESIS_WEAPONS_AND_IMPULSE.md",
+      "evidence": [
+        "massive weapon > stave > other standard weapon > wand",
+        "Threshold ordering",
+        "Shield placement",
+        "without casting a separate Shaping or knowing its geometry"
+      ]
+    },
+    {
+      "topic": "Craftsmanship and functional capacity",
+      "owner": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/GENESIS_WEAPONS_AND_IMPULSE.md",
+      "evidence": [
+        "craftsmanship variants, not ranks",
+        "staves are conventional melee weapons",
+        "wands generally support one Shaping",
+        "Fireball stays colloquial"
+      ]
+    },
+    {
+      "topic": "Production cost boundaries",
+      "owner": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ENCHANTING_AINETH.md",
+      "evidence": [
+        "Do not double-count service, labor, payroll or included base manufacture.",
+        "Earlier dated commissions and agreed payments remain intact."
+      ]
+    },
+    {
+      "topic": "Author-identified Blue development",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "evidence": [
+        "Cities 52, 70, 49, 69 and 50",
+        "City 21 → City 46 → City 49 → City 52 over three days",
+        "three parallel tracks"
+      ]
+    },
+    {
+      "topic": "Party and motivation",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "evidence": [
+        "joins **for fun while illi performs royal duties**",
+        "Orange Guardian",
+        "Yellow Offensive Specialist",
+        "Orange Offensive Specialist",
+        "Orange Helkir",
+        "Blue Support"
+      ]
+    },
+    {
+      "topic": "Current writing frontier and epistemic boundary",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "evidence": [
+        "Yellow-crystal / Genesis-dust discussion",
+        "not a literal transcript",
+        "No new absolute narrative dates"
+      ]
+    },
+    {
+      "topic": "Planning independent verification",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "evidence": [
+        "A: Orange + Green; B: Red; C: Yellow + Blue; D: Violet",
+        "author-selected plan",
+        "not a claim of completed manufacture"
+      ]
+    },
+    {
+      "topic": "Full pending recovery claims and preserved staffing",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "evidence": [
+        "Cities 37, 67, 66 and 35",
+        "60–70%",
+        "72 robes per month",
+        "City 52 / 4, City 40 / 8, City 21 / 8 = 20",
+        "six landed houses"
+      ]
+    },
+    {
+      "topic": "Green and inherited boundaries",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "evidence": [
+        "Day 1801",
+        "54/77/80",
+        "80 hours over three 31-hour days",
+        "Yellow restoration/Binding dependency"
+      ]
+    },
+    {
+      "topic": "Relative Blue index",
+      "owner": "CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "evidence": [
+        "OB-001",
+        "OB-007",
+        "not a new daily ledger",
+        "new absolute dates"
+      ]
+    }
+  ]
+}

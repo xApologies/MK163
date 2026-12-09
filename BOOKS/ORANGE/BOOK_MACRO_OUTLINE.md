@@ -1,3 +1,77 @@
+<a id="blue-arc-current"></a>
+
+# Book Orange Blue — Live 003 recovered continuation and author clarification
+
+**Status:** cumulative macro outline and source recovery, not drafted prose or a literal complete conversation transcript. Green remains closed at the City 21 palace shrug. Blue now continues through Kaira joining a new five-person vaelum and the **Yellow-crystal / Genesis-dust discussion**, where writing resumes after the equipment/economy workshop. No new absolute narrative dates, daily-ledger rows, expedition objective, destination, departure, outcome or Black portal are selected.
+
+The [latest author clarification](../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md) controls the new group's composition and Kaira's reason for joining. [Blue recovery](../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/BLUE_RECOVERY.md) distinguishes recovered author decisions from prior assistant summaries. Those recovery limits remain explicit below; no missing dialogue or testimony is reconstructed. [Integration and audit](../../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md).
+
+## Recovered author decisions — continuation after Green
+
+The recovery identifies author decisions dated **December 5, 16:57:43Z** for the primary cluster, City 52 choice and the King's facepalm; **17:00:24Z** for route, three-day travel, public audit and embedded agents; and **17:19:44Z** for the three parallel tracks. These are source-reported recovery timestamps, not narrative dates or verbatim quotations.
+
+1. The primary investigation cluster is **Cities 52, 70, 49, 69 and 50**, described by the recovery as the primary Green-theater cluster. illi chooses **City 52 because it has a dungeon**; the King facepalms. No dialogue is supplied. The previously identified younger Green noble son remains an early questioning subject, with no new questioning, testimony, confession, guilt or result selected.
+2. A **large royal caravan travels City 21 → City 46 → City 49 → City 52 over three days**, with a public royal audit and embedded Crown agents. This is a relative journey, not a new calendar assignment, exact hourly itinerary, universal speed or newly specified transport mechanism.
+3. Three parallel tracks continue: **illi interviews victims and nobility; Kaira researches, fabricates and tests the four-Card Amplification System; and Kaira undertakes independent dungeon delving**. These are development tracks, not a claim of completed manufacture, successful tests, a selected expedition result or the closure of an engineering question. Their detailed interleaving remains OPEN.
+
+Keep political domains, urban districts and dungeon ranks separate. The [current geographic crosswalk](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) places **City 52 in the Green political domain with B3, a Blue-ranked dungeon**, and **City 46 at the Green capital with V2, a Violet-ranked dungeon**. City 44's existing dungeon reference remains **D06 / Blue Domain G03, Green-ranked**. The recovered theater/cluster wording does not reassign cities or infer unverified political boundaries for other cluster members. City 67's cartel base, mountain-pass expansion into Blue and absence of Violet operations remain author knowledge, not automatic Crown or character knowledge.
+
+## City 52 storefront visit and the new vaelum — explicitly confirmed
+
+Kaira returns to her first independent city and original Chainmail Robe enterprise. At **City 52's Crown Accord Registry**, she checks her **Chainmail Robe storefront with its manager**. While there, she overhears a group recruiting and joins **for fun while illi performs royal duties**. She did not visit the Registry to deliberately seek employment. No manager name, new lease, staffing change, payment or sales result is supplied.
+
+The group is **new** and comprises four other people before Kaira joins:
+
+| Member | Selected role and rank |
+| --- | --- |
+| Leader | Orange Guardian |
+| Second member | Yellow Offensive Specialist |
+| Third member | Orange Offensive Specialist |
+| Fourth member | Orange Helkir |
+| Kaira, joining fifth | Blue Support |
+
+This is not the earlier Green D06 group or the disbanded Book Red tournament vaelum. No new member names, permanent-membership commitment or fifth pre-existing recruit is inferred. Kaira's existing **Blue Support 77/91** qualification remains; her **Violet Helkir 80/91 through the companions**, illi's **Green Offensive 54/91**, and the companions' independent identities are not replaced by these party roles.
+
+The current writing position is the **discussion of Yellow Genesis crystals and Genesis dust**. The equipment/economy development followed that discussion in the workshop. Exact dialogue, purpose of this new expedition, destination, outcome and any Black portal remain unselected. The discussion does not itself establish a completed delve or a new source of naturally deposited dust. The existing [D06 record](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_D06_EXPEDITION.md) retains its separate Yellow-crystal harvesting and dust-from-destroyed-ELDRIS facts; those earlier events are not replayed or assigned to the new group.
+
+## Existing verified planning and possessions — no new engineering closure
+
+The recovered assistant outline repeats the four component allocations **A: Orange + Green; B: Red; C: Yellow + Blue; D: Violet**. These allocations are independently verified as an existing **author-selected plan** in the [single Genesis Systems owner](../../WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md#book-orange--amplification-system-enhance) and its [original author record](../../PROVENANCE/WORKSHOP/CUMULATIVE_UPDATE_001_2026_11_25/ORIGINAL/02_GENESIS_SYSTEMS.md). They are retained as that planning decision, not promoted from an unverified assistant summary. Local component labels are not new catalogue IDs. A complete system still occupies all six personal basins, with existing concurrency restrictions; the current Blue research/fabrication/testing track selects no completed device, multiplier, tested result or mastery.
+
+The recovery's existing-Card list—**Absorption Shield, Genesis Beam and CSR Flight**—does not add new possessions or completed manufacture. The existing [Cardsmithing owner](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) preserves Kaira's individual Genesis Shield/legacy Absorption Shield designation and Beam milestones, and her [Book Red ending state](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md#white-006--book-red-ending-state) retains the CSR Card. Those historical implementations and names are not rewritten into new standard AERA recipes by this recovery.
+
+<a id="blue-recovery-verification-limits"></a>
+
+## Complete recovery-status record — preserve without unverified promotion
+
+The source is a cumulative recovery checkpoint, not a literal transcript. The following details remain available in full, with authority differentiated rather than silently converted into current events or production figures.
+
+| Recovered detail | Source status and current treatment |
+| --- | --- |
+| A royal council expands the investigation after the palace shrug; the King authorizes Green and Blue theaters with City 52 and City 44 footholds | Recovered summary; exact council dialogue unavailable. The broader continuing Crown investigation is already established, but this precise council/foothold formulation is retained pending source verification. It does not replace the direct recovered cluster, route and public-audit selections above or change political geography. |
+| Secondary investigation cluster Cities 37, 67, 66 and 35 | Earlier recovery summary, not one of the identified direct-author excerpts. Preserve as a pending-verification secondary cluster, without selecting visits, discovered guilt or character knowledge of the City 67 base. |
+| City 52 Violet District residence | Prior assistant outline at 17:23:34Z; pending verification. No current residence, address, acquisition or relocation event is selected from it. |
+| Municipal books and White nobility first, then six landed houses | Prior assistant/recovery sequence; pending verification. Do not invent audit findings, testimony, a completed interview order or six guilty houses. |
+| Approximately 60–70% Chainmail Robe adoption among Transductionists, not the whole population | Prior assistant recovery, unverified. Retain that exact population distinction and range as a recovery claim; no adoption statistic is promoted. |
+| Four additional City 52 smiths, increasing 4 → 8; City 40 and City 21 each eight; combined 24 | Prior assistant recovery, unverified. Current selected staffing remains **City 52 / 4, City 40 / 8, City 21 / 8 = 20**, with no new hires or expansion event. The recovered proposed 24 is not silently substituted for current canon. |
+| Target 72 robes per month | Prior recovery summary requiring production-source verification. No verified source was found establishing it. City 52's selected 12/month capacity and City 21's eight per ten-day cycle remain; City 40 monthly 24 and combined 60 remain prior extrapolations, not guaranteed sales. No revenue, wage or price is inferred here. |
+| Four-Card allocation A Orange+Green, B Red, C Yellow+Blue, D Violet | Recovered assistant configuration independently matches the earlier author-selected Genesis Systems plan linked above. The allocation is verified as planning only; topology, successful manufacture, performance and mastery remain OPEN. |
+| Existing Absorption Shield, Genesis Beam and CSR Flight Cards | Prior summary agrees with separately established Card/character records linked above. Preserve those records and their historical implementation scope; no new Card is manufactured in this checkpoint. |
+| Orange Guardian leader, Yellow Offensive, Orange Offensive, Orange Helkir, with Kaira Blue Support | Originally recovered summary; **now explicitly confirmed** by ORANGE_DELTA.md as four new group members plus Kaira fifth, with the City 52 storefront/recruiting context and joining for fun. No further party identity or outcome is added. |
+| Exact council/recruiting/crystal discussion dialogue, expedition objective/destination/outcome and Black portal | Not supplied or not selected. Retain the writing frontier without filling these gaps. No new Blue witness testimony or guilt is recovered. |
+
+## Green preservation and continuation boundaries
+
+The [complete Green 004 evidence owner](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md), [Green arc](ARCS/ARC_004/ARC.md), [Green relative ledger](../../CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) and all earlier daily rows remain unchanged. The supplied [Green continuity reference](../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/GREEN_CONTINUITY.md) was checked against those owners; no omitted witness clue required a repair. Preserve Day 1801 as the Green opening boundary, the 54/77/80 scores, D06's 80 hours over three 31-hour days, the palace shrug, the admirer/identified-son distinction, paid-ransom returns, the Yellow restoration/Binding dependency and the later Violet/White outcomes.
+
+[Current Blue arc contract](ARCS/ARC_005/ARC.md) · [Relative Blue continuity](../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Enterprise and selected staffing](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md).
+
+---
+
+## Retained preceding record — scoped Blue frontier supersession only
+
+All preceding Green, Yellow and earlier arc details below remain authoritative in their established scope. Only older statements that Blue's continuation or itinerary is entirely unselected are superseded by the current recovered selections. The specific City 52 recruitment is for fun, not a deliberate employment search; earlier general Support-work wording does not change that motivation. Unrelated book outcomes, dated history, engineering limits and original source evidence remain preserved.
+
 <a id="green-arc-current"></a>
 
 # Book Orange Green — completed macro, cumulative 004

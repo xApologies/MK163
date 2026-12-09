@@ -1,14 +1,14 @@
 # VTR-07 — Blue navigation trial
 
-**Status:** AUTHOR_SELECTED_SCHEDULE_009 (Days 1304–1320). **Objective:** reach selected Blue training marker and return.
-**Destination:** B053 (Blue, depth 14.377466 miles).
-**Distance:** 23.609 miles outbound; 47.218 miles same-route return. **Passages:** 15; low 5, medium 6, hard 4.
+**Current occurrence:** AUTHOR_SELECTED_BLACK_REALM_OUTLINE_LIVE_003 (Days 1304–1320). The original Blue navigation objective is abandoned. The route geometry below is the preserved original plan, not an assertion of achieved travel.
+**Original planned destination (arrival not asserted):** B053 (Blue, depth 14.377466 miles).
+**Original planned distance:** 23.609 miles outbound; 47.218 miles same-route return. **Passages:** 15; low 5, medium 6, hard 4.
 
-**Outbound:** `R001 → R033 → R024 → R039 → R040 → O034 → O040 → O047 → O049 → Y035 → Y038 → G036 → G063 → G062 → B059 → B053`
+**Original planned outbound:** `R001 → R033 → R024 → R039 → R040 → O034 → O040 → O047 → O049 → Y035 → Y038 → G036 → G063 → G062 → B059 → B053`
 
-**Return:** `B053 → B059 → G062 → G063 → G036 → Y038 → Y035 → O049 → O047 → O040 → O034 → R040 → R039 → R024 → R033 → R001`
+**Original planned return:** `B053 → B059 → G062 → G063 → G036 → Y038 → Y035 → O049 → O047 → O040 → O034 → R040 → R039 → R024 → R033 → R001`
 
-## Node-by-node expectations (Environmental Companion 003; PROPOSED, not observed)
+## Original planned node-by-node expectations (Environmental Companion 003; PROPOSED, not observed)
 
 | Step | Node | Expected local conditions | Next passage |
 |---:|---|---|---|
@@ -36,6 +36,14 @@
 - No bridges, boats or fabricated infrastructure are introduced.
 - The same path is used for the return as a planning baseline; changes require later author selection.
 
-## Author-selected occurrence · 009
+## Historical author-selected occurrence · 009 (superseded itinerary only)
 
-Days 1304–1320 inclusive: 9 descent, 8 ascent, 17 days total. Return follows the existing reverse node sequence. This selects the dated itinerary, not observed node conditions, exact node/day assignments or completed prose. [Cumulative daily schedule](../VIOLET_DAILY_LEDGER_009.md) · [Route verification](../../../../../CHECKPOINTS/VIOLET_CUMULATIVE_009/ROUTE_VALIDATION.json).
+The following records the superseded 009 itinerary, not the current occurrence. Days 1304–1320 inclusive: 9 descent, 8 ascent, 17 days total. Return follows the existing reverse node sequence. This selects the dated itinerary, not observed node conditions, exact node/day assignments or completed prose. [Cumulative daily schedule](../VIOLET_DAILY_LEDGER_009.md) · [Route verification](../../../../../CHECKPOINTS/VIOLET_CUMULATIVE_009/ROUTE_VALIDATION.json).
+
+## Current selected occurrence — Live 003
+
+Days 1304–1320 inclusive remain 17 days. Descent days 1–7 fall 1304–1310; discover and enter the Black portal on 1310. Days 1311–1313 are the Black Realm interval, exiting on 1313. Ascent days 1–7 fall 1314–1320, with surface return 1320. The original B053 training objective is abandoned. **Actual portal node and stratum are OPEN; no arrival at B053 is asserted.** The actual outbound and return node sequences are OPEN; do not treat the planned B053 graph as achieved travel or invent an alternate route.
+
+Kaira carries/wears her completed Genesis Robe, finished 1303. The 1304 departure and 1320 return annotations are preserved, with specific field tests/performance/outcomes OPEN. The later royal visit and all later dates remain unchanged.
+
+Internal landscapes, flora/fauna, artifacts, resources, combat, exact entry/exit times and internal elapsed time remain OPEN. These are White Realm ledger dates, not measured Black Realm durations; the occurrence is a selected outline, not drafted prose or an observed survey. [Exact decisions](../../../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md) · [Current daily schedule](../VIOLET_DAILY_LEDGER_009.md) · [Integration audit](../../../../../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md).

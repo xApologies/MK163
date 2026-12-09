@@ -2,6 +2,48 @@
 
 ## Arc identity
 
+Stable ID: MK163-ORANGE-ARC-005. Book: Orange. Working title: Blue. Current continuation: Live 003.
+
+## Narrative objective
+
+Continue illi's Crown investigation alongside Kaira's Amplification-System development and independent dungeon interests. The City 52 recruitment occurs during a storefront check and is for fun, not a deliberate employment search.
+
+## Entry state
+
+Green remains closed at the City 21 palace shrug. The younger Green noble son identified at City 39 remains an early questioning subject without new testimony, guilt or result. Kaira accompanies illi's royal entourage; Day 1801 and all prior dated rows remain unchanged.
+
+## Principal conflict
+
+Crown investigation, research/fabrication/testing and independent delving proceed as parallel tracks. A new group's intended expedition has no selected objective, destination or outcome and need not be connected to the case.
+
+## Major events
+
+The [complete current Blue macro](../../BOOK_MACRO_OUTLINE.md#blue-arc-current) owns the full recovered primary cluster, City 52 choice/King's facepalm, three-day City 21 → 46 → 49 → 52 royal-caravan route and public audit/embedded agents. Recovery timestamps are not narrative dates. The [relative continuity view](../../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) adds no absolute day.
+
+At City 52's Crown Accord Registry, Kaira checks her Chainmail Robe storefront with its manager, overhears recruiting, and joins a **new four-person vaelum as its fifth member** for fun while illi performs royal duties. The new party has an **Orange Guardian leader, Yellow Offensive Specialist, Orange Offensive Specialist, Orange Helkir and Kaira as Blue Support**. No member names, deliberate job search, permanent-membership decision or manufacturing success is selected.
+
+## Exit state and current writing position
+
+Resume at the **Yellow-crystal / Genesis-dust discussion** following the equipment/economy workshop. No new expedition departure, objective, destination, outcome or Black portal is selected. This is an outlined continuation, not the end of Blue; the wider investigation continues. Existing Violet informant and White cartel-dismantling plans remain later outcomes.
+
+## Dependencies
+
+[Preceding Green arc](../ARC_004/ARC.md) · [Preserved Green evidence](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Existing system planning](../../../../WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md) · [Geographic crosswalk](../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) · [Source/recovery limits](../../BOOK_MACRO_OUTLINE.md#blue-recovery-verification-limits) · [Live 003 audit](../../../../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md).
+
+## Status
+
+Macro outline and scoped recovery. No chapters, prose, exact dialogue or new absolute dates. The [explicit latest clarification](../../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md) governs recruitment; the complete macro separately marks assistant-only residence, interview-order, staffing, adoption and production claims pending verification. Current staffing remains twenty, not twenty-four.
+
+---
+
+## Previous Blue contract — preserved in its prior scope
+
+The current continuation above supersedes the earlier wholly unspecified itinerary/frontier only. Its complete prior text follows as history; no unrelated role, investigation or continuity detail is deleted.
+
+# Blue · Blue
+
+## Arc identity
+
 Stable ID: MK163-ORANGE-ARC-005. Book: Orange. Working title: Blue.
 
 ## Narrative objective

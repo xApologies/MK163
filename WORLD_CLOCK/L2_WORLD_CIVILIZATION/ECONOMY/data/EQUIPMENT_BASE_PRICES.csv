@@ -1,0 +1,25 @@
+upstream_id,name,craftsmanship,base_ELN,authority
+EQ-SWORD,Standard sword,standard,105,author_selected_or_preserved
+EQ-SWORD-MC,Standard sword,master-crafted,525,delegated_finalization
+EQ-WARAXE,Large waraxe,standard,175,author_selected_or_preserved
+EQ-WARAXE-MC,Large waraxe,master-crafted,875,delegated_finalization
+EQ-WARMAUL,Large warmaul,standard,160,author_selected_or_preserved
+EQ-WARMAUL-MC,Large warmaul,master-crafted,800,delegated_finalization
+EQ-MASSIVE_SWORD,Massive sword,standard,495,author_selected_or_preserved
+EQ-MASSIVE_SWORD-MC,Massive sword,master-crafted,2475,delegated_finalization
+EQ-MASSIVE_AXE,Massive waraxe,standard,495,author_selected_or_preserved
+EQ-MASSIVE_AXE-MC,Massive waraxe,master-crafted,2475,delegated_finalization
+EQ-MASSIVE_MAUL,Massive warmaul,standard,495,author_selected_or_preserved
+EQ-MASSIVE_MAUL-MC,Massive warmaul,master-crafted,2475,delegated_finalization
+EQ-METAL_STAVE,Metal stave,standard,150,author_selected_or_preserved
+EQ-METAL_STAVE-MC,Metal stave,master-crafted,750,delegated_finalization
+EQ-WOOD_STAVE,Genesis-wood stave,standard,300,author_selected_or_preserved
+EQ-WOOD_STAVE-MC,Genesis-wood stave,master-crafted,1500,delegated_finalization
+EQ-METAL_WAND,Metal wand,standard,70,author_selected_or_preserved
+EQ-METAL_WAND-MC,Metal wand,master-crafted,350,delegated_finalization
+EQ-WOOD_WAND,Genesis-wood wand,standard,125,author_selected_or_preserved
+EQ-WOOD_WAND-MC,Genesis-wood wand,master-crafted,625,delegated_finalization
+EQ-SHIELD_SMITH,Conventional blacksmith shield,standard,125,delegated_finalization
+EQ-SHIELD_SIGIL,Sigil-grown shield,engineered geometry,275,delegated_finalization
+EQ-SHIELD_WOOD,Specialized Genesis-wood shield,specialized,550,delegated_finalization
+EQ-SHIELD_MASTER,Master-crafted shield,master-crafted,1250,delegated_finalization

@@ -1,0 +1,131 @@
+{
+  "scope": "Live 003 Book Orange",
+  "view": "working tree",
+  "baseline_commit": "697941e4e34eeebcd1f8786e89b9cf73c47ada38",
+  "status": "PASS",
+  "checks": {
+    "unchanged BOOKS/ORANGE/ARCS/ARC_004/ARC.md": true,
+    "unchanged WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md": true,
+    "unchanged CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md": true,
+    "unchanged CONTINUITY/BOOK_ORANGE_RUNNING_DAY_LEDGER.md": true,
+    "unchanged WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_D06_EXPEDITION.md": true,
+    "unchanged WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ILLI_ACCORD_REGISTRY_CERTIFICATION.md": true,
+    "unchanged WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md": true,
+    "unchanged WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md": true,
+    "unchanged WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md": true,
+    "complete earlier record BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md": true,
+    "complete earlier record BOOKS/ORANGE/ARCS/ARC_005/ARC.md": true,
+    "complete earlier record WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md": true,
+    "new group four plus fifth": true,
+    "motivation/storefront/manager": true,
+    "direct recovered author cluster route tracks": true,
+    "writing frontier and no invented outcome": true,
+    "full pending claims retained": true,
+    "staff twenty retained": true,
+    "verified planning not manufacture": true,
+    "geography protected": true,
+    "knowledge and named-son boundaries": true,
+    "relative ledger no absolute rows": true,
+    "arc complete eight sections": true,
+    "Green matched Day1801 and palace closure": true,
+    "Green matched Tea Ring cities and ransom overlap": true,
+    "Green matched Certifications54/77/80": true,
+    "Green matched D06 eighty hours three31-hour days": true,
+    "Green matched City44 aromatic Red cigar/nonlocal speech/alias": true,
+    "Green matched City44 suite exact room ordering": true,
+    "Green matched City44 Masquerade and author-only concealed meeting": true,
+    "Green matched City44 nicer meals": true,
+    "Green matched City39 affluent residence/vintage bottle/distant spring trees": true,
+    "Green matched City39 familiar voice/deferential captors/second-evening identification": true,
+    "Green matched City39 son not necessarily admirer": true,
+    "Green matched City65 seventeen Yellow son/Green accents/Orange forestry": true,
+    "Green matched City65 few candidate estates/no new clues": true,
+    "Green matched All ransom returns not rescues": true,
+    "Green matched Hypothesis not guilt": true,
+    "Green matched City67 author-only base/mountain pass/noViolet": true,
+    "Green matched City40/City21 workshop checks before palace": true,
+    "all existing targets and anchors resolve": true
+  },
+  "passed": 41,
+  "total": 41,
+  "failures": [],
+  "green_reference_complete_matches": {
+    "Day1801 and palace closure": true,
+    "Tea Ring cities and ransom overlap": true,
+    "Certifications54/77/80": true,
+    "D06 eighty hours three31-hour days": true,
+    "City44 aromatic Red cigar/nonlocal speech/alias": true,
+    "City44 suite exact room ordering": true,
+    "City44 Masquerade and author-only concealed meeting": true,
+    "City44 nicer meals": true,
+    "City39 affluent residence/vintage bottle/distant spring trees": true,
+    "City39 familiar voice/deferential captors/second-evening identification": true,
+    "City39 son not necessarily admirer": true,
+    "City65 seventeen Yellow son/Green accents/Orange forestry": true,
+    "City65 few candidate estates/no new clues": true,
+    "All ransom returns not rescues": true,
+    "Hypothesis not guilt": true,
+    "City67 author-only base/mountain pass/noViolet": true,
+    "City40/City21 workshop checks before palace": true
+  },
+  "links_checked": 124,
+  "missing": [],
+  "anchors": [],
+  "protected_hashes": {
+    "BOOKS/ORANGE/ARCS/ARC_004/ARC.md": {
+      "baseline_sha256": "e53c0a3f660939c135d811595ec6e2a843970ae0d221917c4763f691389594e8",
+      "current_sha256": "e53c0a3f660939c135d811595ec6e2a843970ae0d221917c4763f691389594e8"
+    },
+    "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md": {
+      "baseline_sha256": "592c6d021f48f9abf22aabb873a26ad536fabd27e8ce60592fb41648abc9ee90",
+      "current_sha256": "592c6d021f48f9abf22aabb873a26ad536fabd27e8ce60592fb41648abc9ee90"
+    },
+    "CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md": {
+      "baseline_sha256": "291757be50926b4c11d55aacdd2e5a435da415aad431ba3a60338ba210dd1f47",
+      "current_sha256": "291757be50926b4c11d55aacdd2e5a435da415aad431ba3a60338ba210dd1f47"
+    },
+    "CONTINUITY/BOOK_ORANGE_RUNNING_DAY_LEDGER.md": {
+      "baseline_sha256": "c144382e41f5dc40408d0fd6a984c17083c8029ed2514aacee1c8c08dcbe4a99",
+      "current_sha256": "c144382e41f5dc40408d0fd6a984c17083c8029ed2514aacee1c8c08dcbe4a99"
+    },
+    "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_D06_EXPEDITION.md": {
+      "baseline_sha256": "8a9511ba98f8c7057e8a9e40e1a03169fb2f0b6b54408307612a1aba7a69f94e",
+      "current_sha256": "8a9511ba98f8c7057e8a9e40e1a03169fb2f0b6b54408307612a1aba7a69f94e"
+    },
+    "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ILLI_ACCORD_REGISTRY_CERTIFICATION.md": {
+      "baseline_sha256": "035359ed8fa14bff8edd1bcc834f03b6e8ecfa2f1bbbedcda00c222694a4b84a",
+      "current_sha256": "035359ed8fa14bff8edd1bcc834f03b6e8ecfa2f1bbbedcda00c222694a4b84a"
+    },
+    "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md": {
+      "baseline_sha256": "016b22b0eef7eb78542151e5bc037d17214854f1b2cc83743e16f53bfc751f53",
+      "current_sha256": "016b22b0eef7eb78542151e5bc037d17214854f1b2cc83743e16f53bfc751f53"
+    },
+    "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md": {
+      "baseline_sha256": "b6848db6a7bf365d3a549a18cc6487735189f91f0304b2904c7c60a7e6dcea69",
+      "current_sha256": "b6848db6a7bf365d3a549a18cc6487735189f91f0304b2904c7c60a7e6dcea69"
+    },
+    "WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md": {
+      "baseline_sha256": "0a69109a61571cbefaa0083ef4356dca295e0f6810c1f01461bd87edfa240a99",
+      "current_sha256": "0a69109a61571cbefaa0083ef4356dca295e0f6810c1f01461bd87edfa240a99"
+    }
+  },
+  "source_sha256": {
+    "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Executable.md": "48cec3feda795c1d3d8925d6ac59223d69e935ebbd95447e1dd70317f6c76bbb",
+    "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/Executable.md": "d8d95e30a0fc48f62e23e5d3b9c93754da175de309edd9f73920b6795ca12847",
+    "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/BLUE_RECOVERY.md": "12dad385de0cd8eae780313fdf0d441b1de6fc90bb0d463f6c12c87ff90acbfc",
+    "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/GREEN_CONTINUITY.md": "e59d34afcf67f1264815709bf32dda694b08db7f3e46d00dbbfb6a3ecaf8e966",
+    "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/INTEGRATION.md": "e5ac44771bf35b773ba2718d0131ceb6c47573305c8e3ebe3acdcb427b8ec2cc",
+    "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md": "bce8df66ea98baf2aafd35be67bc3c1e11e16383745176b8a26bdf8db9f01fd0"
+  },
+  "active_owner_sha256": {
+    "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md": "46293bf1f115d3e9ef0dac0b194dc7ac65791d015a6b3b6e98a00137509bc014",
+    "BOOKS/ORANGE/ARCS/ARC_005/ARC.md": "78db4057d6d6ca28690a3045c9a79a16c174d4a08f7a0b1dc111ef47ea7fc6f2",
+    "CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md": "cbee910814c9ad2c743807bb5ac246a43d9aa2a258190edacadd9543cae7294f",
+    "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md": "b7a9cb6d834f160491b932960864ae6154d423f8d598ef15d1cba83f989fad3a"
+  },
+  "validation_limits": [
+    "Text and preservation checks supplement the documented semantic audit; they do not recover missing dialogue.",
+    "The recovery checkpoint is not a complete literal conversation transcript.",
+    "Retained assistant-summary claims remain pending verification; no new dates or expedition outcomes are selected."
+  ]
+}

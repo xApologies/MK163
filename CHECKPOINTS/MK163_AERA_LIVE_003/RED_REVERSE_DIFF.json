@@ -1,0 +1,1596 @@
+{
+  "title": "Live 003 Book Red reverse semantic diff",
+  "baseline": "697941e4e34eeebcd1f8786e89b9cf73c47ada38",
+  "scope": "Only the three selected Black Realm encounter windows and their owning continuity summaries; no date shifts, new internal content or new abilities.",
+  "counts": {
+    "supplied_patch_rows": 39,
+    "red_records": 1638,
+    "red_changed": 39,
+    "red_unchanged": 1599,
+    "violet_records": 267,
+    "violet_changed": 32,
+    "violet_unchanged": 235
+  },
+  "sources": [
+    {
+      "path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Executable.md",
+      "bytes": 1501,
+      "sha256": "48cec3feda795c1d3d8925d6ac59223d69e935ebbd95447e1dd70317f6c76bbb"
+    },
+    {
+      "path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/INTEGRATION.md",
+      "bytes": 1088,
+      "sha256": "e5ac44771bf35b773ba2718d0131ceb6c47573305c8e3ebe3acdcb427b8ec2cc"
+    },
+    {
+      "path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/Executable.md",
+      "bytes": 2617,
+      "sha256": "215827b8b73e8cf7f380738f013472e369a7eb3287df6ff9e6ce54072c343fb9"
+    },
+    {
+      "path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+      "bytes": 2507,
+      "sha256": "1765249cca561b1f6123eb617d0cb60eb8cd07b4aaf6e936e8181c5e10ac7291"
+    },
+    {
+      "path": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+      "bytes": 1819,
+      "sha256": "1afe7c2182d55a040500b6894b2381fe323fb0c802ab2de8d824d32ef9561f42"
+    }
+  ],
+  "active_owner_paths": [
+    "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+    "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+    "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+    "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_BLUE_MINERAL_VAEN_EXPEDITION.md",
+    "BOOKS/RED/ARCS/ARC_005/ARC.md",
+    "BOOKS/RED/ARCS/ARC_006/ARC.md",
+    "BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/VTR-03.md",
+    "BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/VTR-07.md",
+    "BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/ROUTE_INDEX.csv",
+    "BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/README.md",
+    "BOOKS/RED/BOOK_OVERVIEW.md",
+    "CONTINUITY/SERIES_STATE_AND_EVENT_LEDGER.md"
+  ],
+  "calendar_coordinates_unchanged": true,
+  "source_row_mapping": "CSV physical line numbers include the header on line 1; all supplied records are single-line records.",
+  "rows": [
+    {
+      "day": 976,
+      "encounter": 1,
+      "expedition": "Blue expedition 2",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "19",
+        "weekday": "Aiveth",
+        "year_week": "—"
+      },
+      "before": "Additional seven-day Blue operating window begins: exploration, oscillation monitoring, fighting Blue ELDRIS, harvesting.",
+      "after": "Blue-stratum operations; mineral vaen research and harvesting; exact outcomes OPEN; exploration, oscillation monitoring and fighting Blue ELDRIS remain within the operations scope.",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 2,
+        "day": "976",
+        "expedition": "Blue expedition 2",
+        "revised_phase_event": "Blue-stratum operations; mineral vaen research and harvesting; exact outcomes OPEN"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 001"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1156
+        },
+        {
+          "file": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_BLUE_MINERAL_VAEN_EXPEDITION.md"
+        }
+      ]
+    },
+    {
+      "day": 977,
+      "encounter": 1,
+      "expedition": "Blue expedition 2",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "20",
+        "weekday": "Ailor",
+        "year_week": "—"
+      },
+      "before": "Additional Blue-stratum operating window: search for rare mineral vaen, wait for favorable oscillations, combat, environmental protection and harvesting; exact event days OPEN.",
+      "after": "Blue-stratum operations; mineral vaen research and harvesting; exact outcomes OPEN; search for rare mineral vaen, wait for favorable oscillations, combat, environmental protection and harvesting; exact event outcomes OPEN.",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 3,
+        "day": "977",
+        "expedition": "Blue expedition 2",
+        "revised_phase_event": "Blue-stratum operations; mineral vaen research and harvesting; exact outcomes OPEN"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 001"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1157
+        },
+        {
+          "file": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_BLUE_MINERAL_VAEN_EXPEDITION.md"
+        }
+      ]
+    },
+    {
+      "day": 978,
+      "encounter": 1,
+      "expedition": "Blue expedition 2",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "21",
+        "weekday": "Aithen",
+        "year_week": "—"
+      },
+      "before": "Additional Blue-stratum operating window: search for rare mineral vaen, wait for favorable oscillations, combat, environmental protection and harvesting; exact event days OPEN.",
+      "after": "Blue-stratum operations; mineral vaen research and harvesting; exact outcomes OPEN; search for rare mineral vaen, wait for favorable oscillations, combat, environmental protection and harvesting; exact event outcomes OPEN.",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 4,
+        "day": "978",
+        "expedition": "Blue expedition 2",
+        "revised_phase_event": "Blue-stratum operations; mineral vaen research and harvesting; exact outcomes OPEN"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 001"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1158
+        },
+        {
+          "file": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_BLUE_MINERAL_VAEN_EXPEDITION.md"
+        }
+      ]
+    },
+    {
+      "day": 979,
+      "encounter": 1,
+      "expedition": "Blue expedition 2",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "22",
+        "weekday": "Aiven",
+        "year_week": "—"
+      },
+      "before": "Additional Blue-stratum operating window: search for rare mineral vaen, wait for favorable oscillations, combat, environmental protection and harvesting; exact event days OPEN.",
+      "after": "Discover and enter Black portal in Blue stratum; node OPEN; exact portal times, internal elapsed time and encounter content OPEN.",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 5,
+        "day": "979",
+        "expedition": "Blue expedition 2",
+        "revised_phase_event": "Discover and enter Black portal in Blue stratum; node OPEN"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 001"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1159
+        },
+        {
+          "file": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_BLUE_MINERAL_VAEN_EXPEDITION.md"
+        }
+      ]
+    },
+    {
+      "day": 980,
+      "encounter": 1,
+      "expedition": "Blue expedition 2",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "23",
+        "weekday": "Ailar",
+        "year_week": "—"
+      },
+      "before": "Additional Blue-stratum operating window: search for rare mineral vaen, wait for favorable oscillations, combat, environmental protection and harvesting; exact event days OPEN.",
+      "after": "Exit Black Realm to Blue stratum; exact portal times, internal elapsed time and encounter content OPEN.",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 6,
+        "day": "980",
+        "expedition": "Blue expedition 2",
+        "revised_phase_event": "Exit Black Realm to Blue stratum"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 001"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1160
+        },
+        {
+          "file": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_BLUE_MINERAL_VAEN_EXPEDITION.md"
+        }
+      ]
+    },
+    {
+      "day": 981,
+      "encounter": 1,
+      "expedition": "Blue expedition 2",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "24",
+        "weekday": "Aiden",
+        "year_week": "—"
+      },
+      "before": "Additional Blue-stratum operating window: search for rare mineral vaen, wait for favorable oscillations, combat, environmental protection and harvesting; exact event days OPEN.",
+      "after": "Blue-stratum operations; mineral vaen research and harvesting; exact outcomes OPEN; search for rare mineral vaen, wait for favorable oscillations, combat, environmental protection and harvesting; exact event outcomes OPEN.",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 7,
+        "day": "981",
+        "expedition": "Blue expedition 2",
+        "revised_phase_event": "Blue-stratum operations; mineral vaen research and harvesting; exact outcomes OPEN"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 001"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1161
+        },
+        {
+          "file": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_BLUE_MINERAL_VAEN_EXPEDITION.md"
+        }
+      ]
+    },
+    {
+      "day": 982,
+      "encounter": 1,
+      "expedition": "Blue expedition 2",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "25",
+        "weekday": "Aiveth",
+        "year_week": "—"
+      },
+      "before": "Last day of additional Blue operating window; exact oscillation phases, yields and encounters remain OPEN.",
+      "after": "Blue-stratum operations; mineral vaen research and harvesting; exact outcomes OPEN; last day of the additional Blue operating window; exact oscillation phases, yields and encounters remain OPEN.",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 8,
+        "day": "982",
+        "expedition": "Blue expedition 2",
+        "revised_phase_event": "Blue-stratum operations; mineral vaen research and harvesting; exact outcomes OPEN"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 001"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1162
+        },
+        {
+          "file": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_BLUE_MINERAL_VAEN_EXPEDITION.md"
+        }
+      ]
+    },
+    {
+      "day": 1170,
+      "encounter": 2,
+      "expedition": "VTR-03",
+      "calendar_coordinates_unchanged": {
+        "month": "Aevor",
+        "day_of_month": "21",
+        "weekday": "Aithen",
+        "year_week": "—"
+      },
+      "before": "VTR-03 descent to B009, day 1 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-03 descent day 1 of 6 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 9,
+        "day": "1170",
+        "expedition": "VTR-03",
+        "revised_phase_event": "Descent day 1"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 002"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1350
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1170
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1170
+        }
+      ]
+    },
+    {
+      "day": 1171,
+      "encounter": 2,
+      "expedition": "VTR-03",
+      "calendar_coordinates_unchanged": {
+        "month": "Aevor",
+        "day_of_month": "22",
+        "weekday": "Aiven",
+        "year_week": "—"
+      },
+      "before": "VTR-03 descent to B009, day 2 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-03 descent day 2 of 6 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 10,
+        "day": "1171",
+        "expedition": "VTR-03",
+        "revised_phase_event": "Descent day 2"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 002"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1351
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1171
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1171
+        }
+      ]
+    },
+    {
+      "day": 1172,
+      "encounter": 2,
+      "expedition": "VTR-03",
+      "calendar_coordinates_unchanged": {
+        "month": "Aevor",
+        "day_of_month": "23",
+        "weekday": "Ailar",
+        "year_week": "—"
+      },
+      "before": "VTR-03 descent to B009, day 3 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-03 descent day 3 of 6 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 11,
+        "day": "1172",
+        "expedition": "VTR-03",
+        "revised_phase_event": "Descent day 3"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 002"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1352
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1172
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1172
+        }
+      ]
+    },
+    {
+      "day": 1173,
+      "encounter": 2,
+      "expedition": "VTR-03",
+      "calendar_coordinates_unchanged": {
+        "month": "Aevor",
+        "day_of_month": "24",
+        "weekday": "Aiden",
+        "year_week": "—"
+      },
+      "before": "VTR-03 descent to B009, day 4 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-03 descent day 4 of 6 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 12,
+        "day": "1173",
+        "expedition": "VTR-03",
+        "revised_phase_event": "Descent day 4"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 002"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1353
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1173
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1173
+        }
+      ]
+    },
+    {
+      "day": 1174,
+      "encounter": 2,
+      "expedition": "VTR-03",
+      "calendar_coordinates_unchanged": {
+        "month": "Aevor",
+        "day_of_month": "25",
+        "weekday": "Aiveth",
+        "year_week": "—"
+      },
+      "before": "VTR-03 descent to B009, day 5 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-03 descent day 5 of 6 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 13,
+        "day": "1174",
+        "expedition": "VTR-03",
+        "revised_phase_event": "Descent day 5"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 002"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1354
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1174
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1174
+        }
+      ]
+    },
+    {
+      "day": 1175,
+      "encounter": 2,
+      "expedition": "VTR-03",
+      "calendar_coordinates_unchanged": {
+        "month": "Aevor",
+        "day_of_month": "26",
+        "weekday": "Ailor",
+        "year_week": "—"
+      },
+      "before": "VTR-03 descent to B009, day 6 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-03 descent day 6 of 6; arrive G021; discover and enter Black portal [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 14,
+        "day": "1175",
+        "expedition": "VTR-03",
+        "revised_phase_event": "Descent day 6; arrive G021; discover and enter Black portal"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 002"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1355
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1175
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1175
+        }
+      ]
+    },
+    {
+      "day": 1176,
+      "encounter": 2,
+      "expedition": "VTR-03",
+      "calendar_coordinates_unchanged": {
+        "month": "Aevor",
+        "day_of_month": "27",
+        "weekday": "Aithen",
+        "year_week": "—"
+      },
+      "before": "VTR-03 descent to B009, day 7 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-03 Black Realm exploration [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 15,
+        "day": "1176",
+        "expedition": "VTR-03",
+        "revised_phase_event": "Black Realm exploration"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 002"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1356
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1176
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1176
+        }
+      ]
+    },
+    {
+      "day": 1177,
+      "encounter": 2,
+      "expedition": "VTR-03",
+      "calendar_coordinates_unchanged": {
+        "month": "Aevor",
+        "day_of_month": "28",
+        "weekday": "Aiven",
+        "year_week": "—"
+      },
+      "before": "VTR-03 descent to B009, day 8 of 8; reach turnaround node [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-03 Black Realm exploration [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 16,
+        "day": "1177",
+        "expedition": "VTR-03",
+        "revised_phase_event": "Black Realm exploration"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 002"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1357
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1177
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1177
+        }
+      ]
+    },
+    {
+      "day": 1178,
+      "encounter": 2,
+      "expedition": "VTR-03",
+      "calendar_coordinates_unchanged": {
+        "month": "Aevor",
+        "day_of_month": "29",
+        "weekday": "Ailar",
+        "year_week": "—"
+      },
+      "before": "VTR-03 ascent along reverse route, day 1 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-03 Black Realm; exit portal at G021 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 17,
+        "day": "1178",
+        "expedition": "VTR-03",
+        "revised_phase_event": "Black Realm; exit portal at G021"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 002"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1358
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1178
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1178
+        }
+      ]
+    },
+    {
+      "day": 1179,
+      "encounter": 2,
+      "expedition": "VTR-03",
+      "calendar_coordinates_unchanged": {
+        "month": "Aevor",
+        "day_of_month": "30",
+        "weekday": "Aiden",
+        "year_week": "—"
+      },
+      "before": "VTR-03 ascent along reverse route, day 2 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-03 ascent day 1 of 6 from G021 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 18,
+        "day": "1179",
+        "expedition": "VTR-03",
+        "revised_phase_event": "Ascent day 1 from G021"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 002"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1359
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1179
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1179
+        }
+      ]
+    },
+    {
+      "day": 1180,
+      "encounter": 2,
+      "expedition": "VTR-03",
+      "calendar_coordinates_unchanged": {
+        "month": "Aevor",
+        "day_of_month": "31",
+        "weekday": "Aiveth",
+        "year_week": "—"
+      },
+      "before": "VTR-03 ascent along reverse route, day 3 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-03 ascent day 2 of 6 from G021 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 19,
+        "day": "1180",
+        "expedition": "VTR-03",
+        "revised_phase_event": "Ascent day 2 from G021"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 002"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1360
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1180
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1180
+        }
+      ]
+    },
+    {
+      "day": 1181,
+      "encounter": 2,
+      "expedition": "VTR-03",
+      "calendar_coordinates_unchanged": {
+        "month": "Aevor",
+        "day_of_month": "32",
+        "weekday": "Ailor",
+        "year_week": "—"
+      },
+      "before": "VTR-03 ascent along reverse route, day 4 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-03 ascent day 3 of 6 from G021 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 20,
+        "day": "1181",
+        "expedition": "VTR-03",
+        "revised_phase_event": "Ascent day 3 from G021"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 002"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1361
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1181
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1181
+        }
+      ]
+    },
+    {
+      "day": 1182,
+      "encounter": 2,
+      "expedition": "VTR-03",
+      "calendar_coordinates_unchanged": {
+        "month": "Aelith",
+        "day_of_month": "1",
+        "weekday": "Aithen",
+        "year_week": "—"
+      },
+      "before": "VTR-03 ascent along reverse route, day 5 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-03 ascent day 4 of 6 from G021 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 21,
+        "day": "1182",
+        "expedition": "VTR-03",
+        "revised_phase_event": "Ascent day 4 from G021"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 002"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1362
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1182
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1182
+        }
+      ]
+    },
+    {
+      "day": 1183,
+      "encounter": 2,
+      "expedition": "VTR-03",
+      "calendar_coordinates_unchanged": {
+        "month": "Aelith",
+        "day_of_month": "2",
+        "weekday": "Aiven",
+        "year_week": "—"
+      },
+      "before": "VTR-03 ascent along reverse route, day 6 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-03 ascent day 5 of 6 from G021 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 22,
+        "day": "1183",
+        "expedition": "VTR-03",
+        "revised_phase_event": "Ascent day 5 from G021"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 002"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1363
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1183
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1183
+        }
+      ]
+    },
+    {
+      "day": 1184,
+      "encounter": 2,
+      "expedition": "VTR-03",
+      "calendar_coordinates_unchanged": {
+        "month": "Aelith",
+        "day_of_month": "3",
+        "weekday": "Ailar",
+        "year_week": "—"
+      },
+      "before": "VTR-03 ascent along reverse route, day 7 of 7; surface return [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-03 ascent day 6 of 6 from G021; surface return [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 23,
+        "day": "1184",
+        "expedition": "VTR-03",
+        "revised_phase_event": "Ascent day 6 from G021; surface return"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 002"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1364
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1184
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1184
+        }
+      ]
+    },
+    {
+      "day": 1304,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aesith",
+        "day_of_month": "27",
+        "weekday": "Ailar",
+        "year_week": "—"
+      },
+      "before": "VTR-07 descent to B053, day 1 of 9 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) — Kaira departs VTR-07 carrying/wearing her completed Genesis Robe; specific tests/outcomes OPEN. [Genesis Robe](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md)",
+      "after": "VTR-07 descent day 1 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) — Kaira departs VTR-07 carrying/wearing her completed Genesis Robe; specific tests/outcomes OPEN. [Genesis Robe](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 24,
+        "day": "1304",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Descent day 1"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1484
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1304
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1304
+        }
+      ],
+      "preserved_robe_annotation": "Kaira departs VTR-07 carrying/wearing her completed Genesis Robe; specific tests/outcomes OPEN. [Genesis Robe](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md)"
+    },
+    {
+      "day": 1305,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aesith",
+        "day_of_month": "28",
+        "weekday": "Aiden",
+        "year_week": "—"
+      },
+      "before": "VTR-07 descent to B053, day 2 of 9 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-07 descent day 2 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 25,
+        "day": "1305",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Descent day 2"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1485
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1305
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1305
+        }
+      ]
+    },
+    {
+      "day": 1306,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aesith",
+        "day_of_month": "29",
+        "weekday": "Aiveth",
+        "year_week": "—"
+      },
+      "before": "VTR-07 descent to B053, day 3 of 9 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-07 descent day 3 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 26,
+        "day": "1306",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Descent day 3"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1486
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1306
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1306
+        }
+      ]
+    },
+    {
+      "day": 1307,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aesith",
+        "day_of_month": "30",
+        "weekday": "Ailor",
+        "year_week": "—"
+      },
+      "before": "VTR-07 descent to B053, day 4 of 9 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-07 descent day 4 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 27,
+        "day": "1307",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Descent day 4"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1487
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1307
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1307
+        }
+      ]
+    },
+    {
+      "day": 1308,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aesith",
+        "day_of_month": "31",
+        "weekday": "Aithen",
+        "year_week": "—"
+      },
+      "before": "VTR-07 descent to B053, day 5 of 9 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-07 descent day 5 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 28,
+        "day": "1308",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Descent day 5"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1488
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1308
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1308
+        }
+      ]
+    },
+    {
+      "day": 1309,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aesith",
+        "day_of_month": "32",
+        "weekday": "Aiven",
+        "year_week": "—"
+      },
+      "before": "VTR-07 descent to B053, day 6 of 9 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-07 descent day 6 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 29,
+        "day": "1309",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Descent day 6"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1489
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1309
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1309
+        }
+      ]
+    },
+    {
+      "day": 1310,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aesith",
+        "day_of_month": "33",
+        "weekday": "Ailar",
+        "year_week": "—"
+      },
+      "before": "VTR-07 descent to B053, day 7 of 9 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-07 descent day 7 of 7; discover and enter Black portal; node and stratum OPEN [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 30,
+        "day": "1310",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Descent day 7; discover and enter Black portal; node and stratum OPEN"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1490
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1310
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1310
+        }
+      ]
+    },
+    {
+      "day": 1311,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "1",
+        "weekday": "Aiden",
+        "year_week": "—"
+      },
+      "before": "VTR-07 descent to B053, day 8 of 9 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-07 Black Realm exploration [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 31,
+        "day": "1311",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Black Realm exploration"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1491
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1311
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1311
+        }
+      ]
+    },
+    {
+      "day": 1312,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "2",
+        "weekday": "Aiveth",
+        "year_week": "—"
+      },
+      "before": "VTR-07 descent to B053, day 9 of 9; reach turnaround node [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-07 Black Realm exploration [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 32,
+        "day": "1312",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Black Realm exploration"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1492
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1312
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1312
+        }
+      ]
+    },
+    {
+      "day": 1313,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "3",
+        "weekday": "Ailor",
+        "year_week": "—"
+      },
+      "before": "VTR-07 ascent along reverse route, day 1 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-07 Black Realm; exit portal; node and stratum OPEN [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 33,
+        "day": "1313",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Black Realm; exit portal"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1493
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1313
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1313
+        }
+      ]
+    },
+    {
+      "day": 1314,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "4",
+        "weekday": "Aithen",
+        "year_week": "—"
+      },
+      "before": "VTR-07 ascent along reverse route, day 2 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-07 ascent day 1 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 34,
+        "day": "1314",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Ascent day 1"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1494
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1314
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1314
+        }
+      ]
+    },
+    {
+      "day": 1315,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "5",
+        "weekday": "Aiven",
+        "year_week": "—"
+      },
+      "before": "VTR-07 ascent along reverse route, day 3 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-07 ascent day 2 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 35,
+        "day": "1315",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Ascent day 2"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1495
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1315
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1315
+        }
+      ]
+    },
+    {
+      "day": 1316,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "6",
+        "weekday": "Ailar",
+        "year_week": "—"
+      },
+      "before": "VTR-07 ascent along reverse route, day 4 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-07 ascent day 3 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 36,
+        "day": "1316",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Ascent day 3"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1496
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1316
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1316
+        }
+      ]
+    },
+    {
+      "day": 1317,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "7",
+        "weekday": "Aiden",
+        "year_week": "—"
+      },
+      "before": "VTR-07 ascent along reverse route, day 5 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-07 ascent day 4 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 37,
+        "day": "1317",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Ascent day 4"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1497
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1317
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1317
+        }
+      ]
+    },
+    {
+      "day": 1318,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "8",
+        "weekday": "Aiveth",
+        "year_week": "—"
+      },
+      "before": "VTR-07 ascent along reverse route, day 6 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-07 ascent day 5 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 38,
+        "day": "1318",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Ascent day 5"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1498
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1318
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1318
+        }
+      ]
+    },
+    {
+      "day": 1319,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "9",
+        "weekday": "Ailor",
+        "year_week": "—"
+      },
+      "before": "VTR-07 ascent along reverse route, day 7 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "after": "VTR-07 ascent day 6 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 39,
+        "day": "1319",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Ascent day 6"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1499
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1319
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1319
+        }
+      ]
+    },
+    {
+      "day": 1320,
+      "encounter": 3,
+      "expedition": "VTR-07",
+      "calendar_coordinates_unchanged": {
+        "month": "Aeleth",
+        "day_of_month": "10",
+        "weekday": "Aithen",
+        "year_week": "—"
+      },
+      "before": "VTR-07 ascent along reverse route, day 8 of 8; surface return [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) — Kaira returns from VTR-07 with Genesis Robe; no field outcome assumed. [Genesis Robe](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md)",
+      "after": "VTR-07 ascent day 7 of 7; surface return [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) — Kaira returns from VTR-07 with Genesis Robe; no field outcome assumed. [Genesis Robe](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md)",
+      "source": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+        "csv_record_line": 40,
+        "day": "1320",
+        "expedition": "VTR-07",
+        "revised_phase_event": "Ascent day 7; surface return"
+      },
+      "decision_owner": {
+        "file": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+        "section": "Encounter 003"
+      },
+      "active_owners": [
+        {
+          "file": "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+          "line": 1500
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+          "story_day": 1320
+        },
+        {
+          "file": "BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+          "story_day": 1320
+        }
+      ],
+      "preserved_robe_annotation": "Kaira returns from VTR-07 with Genesis Robe; no field outcome assumed. [Genesis Robe](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md)"
+    }
+  ],
+  "route_reconciliation": {
+    "VTR-03": {
+      "boundary": [
+        1170,
+        1184
+      ],
+      "descent": [
+        1170,
+        1175
+      ],
+      "portal_entry": 1175,
+      "portal_exit": 1178,
+      "ascent": [
+        1179,
+        1184
+      ],
+      "actual_outbound": [
+        "R001",
+        "R019",
+        "R022",
+        "R036",
+        "O023",
+        "O036",
+        "Y023",
+        "Y039",
+        "G021"
+      ],
+      "actual_return": [
+        "G021",
+        "Y039",
+        "Y023",
+        "O036",
+        "O023",
+        "R036",
+        "R022",
+        "R019",
+        "R001"
+      ],
+      "not_visited": [
+        "G054",
+        "B009"
+      ],
+      "original_planned_destination": "B009",
+      "original_plan_preserved": true,
+      "intermediate_node_day_assignments": "OPEN except G021"
+    },
+    "VTR-07": {
+      "boundary": [
+        1304,
+        1320
+      ],
+      "descent": [
+        1304,
+        1310
+      ],
+      "portal_entry": 1310,
+      "portal_exit": 1313,
+      "ascent": [
+        1314,
+        1320
+      ],
+      "actual_node": "OPEN",
+      "actual_stratum": "OPEN",
+      "actual_outbound_and_return": "OPEN",
+      "original_planned_destination": "B053",
+      "arrival_at_planned_destination": "NOT ASSERTED",
+      "original_plan_preserved": true,
+      "robe_annotations_preserved": [
+        1304,
+        1320
+      ]
+    }
+  },
+  "shared_open": [
+    "Internal landscapes, flora/fauna, artifacts, resources and combat",
+    "Exact portal entry/exit times and internal elapsed time",
+    "Specific mineral vaen yields and oscillation success",
+    "VTR-07 actual portal node, stratum and actual route",
+    "VTR-03 intermediate node/day assignments except G021",
+    "Genesis Robe field tests, performance and outcomes"
+  ],
+  "history_preserved": {
+    "unchanged_files_checked": 100,
+    "planned_route_passages_and_node_expectations": "unchanged",
+    "atlas_geometry": "unchanged",
+    "release_validators_009_and_010": "unchanged; use validate_red.py for the current scoped supersessions"
+  },
+  "validation_receipt": "RED_VALIDATION.json"
+}

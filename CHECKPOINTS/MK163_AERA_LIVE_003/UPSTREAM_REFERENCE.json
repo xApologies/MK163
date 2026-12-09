@@ -1,0 +1,50 @@
+{
+  "repository": "xApologies/AERA",
+  "commit": "7dd28287666adf500b14a098d70c4e76a8b468f3",
+  "scope": "Equipment framework and linked operation owners; no wholesale replacement of earlier local Shaping records",
+  "files": [
+    {
+      "repository": "xApologies/AERA",
+      "commit": "7dd28287666adf500b14a098d70c4e76a8b468f3",
+      "path": "L2/EQUIPMENT/data/EQUIPMENT_MASTER.csv",
+      "url": "https://github.com/xApologies/AERA/blob/7dd28287666adf500b14a098d70c4e76a8b468f3/L2/EQUIPMENT/data/EQUIPMENT_MASTER.csv",
+      "sha256": "955ed4179df2eeba33090c4bc35b513b5f88150bc9c9aba3421778b21fb13f67"
+    },
+    {
+      "repository": "xApologies/AERA",
+      "commit": "7dd28287666adf500b14a098d70c4e76a8b468f3",
+      "path": "L2/EQUIPMENT/data/SOURCE_ID_CROSSWALK.csv",
+      "url": "https://github.com/xApologies/AERA/blob/7dd28287666adf500b14a098d70c4e76a8b468f3/L2/EQUIPMENT/data/SOURCE_ID_CROSSWALK.csv",
+      "sha256": "46b0a223263344fe49a515305446cf1c55cb0ef544bfdbd8ebee94d4c8a772d3"
+    },
+    {
+      "repository": "xApologies/AERA",
+      "commit": "7dd28287666adf500b14a098d70c4e76a8b468f3",
+      "path": "L2/EQUIPMENT/EQUIPMENT_FRAMEWORK.md",
+      "url": "https://github.com/xApologies/AERA/blob/7dd28287666adf500b14a098d70c4e76a8b468f3/L2/EQUIPMENT/EQUIPMENT_FRAMEWORK.md",
+      "sha256": "ac2317c2d6e420c4a06ff7d2c3723cb3b43730295137f01ecae4c02088cd25d3"
+    },
+    {
+      "repository": "xApologies/AERA",
+      "commit": "7dd28287666adf500b14a098d70c4e76a8b468f3",
+      "path": "L2/EQUIPMENT/README.md",
+      "url": "https://github.com/xApologies/AERA/blob/7dd28287666adf500b14a098d70c4e76a8b468f3/L2/EQUIPMENT/README.md",
+      "sha256": "0760c2a494004fe7152946d152edda3ad232b304c54b8cc4d3163bdbf7e50e44"
+    },
+    {
+      "repository": "xApologies/AERA",
+      "commit": "7dd28287666adf500b14a098d70c4e76a8b468f3",
+      "path": "L2/ENCHANTING/02_FOUR_CONFIGURATIONS.md",
+      "url": "https://github.com/xApologies/AERA/blob/7dd28287666adf500b14a098d70c4e76a8b468f3/L2/ENCHANTING/02_FOUR_CONFIGURATIONS.md",
+      "sha256": "6031fe469ef6f1ef721ac1b6acb86172c64fedd0952cc8b7c01d8093a6dd8365"
+    },
+    {
+      "repository": "xApologies/AERA",
+      "commit": "7dd28287666adf500b14a098d70c4e76a8b468f3",
+      "path": "L2/ENCHANTING/05_GENESIS_COUPLING.md",
+      "url": "https://github.com/xApologies/AERA/blob/7dd28287666adf500b14a098d70c4e76a8b468f3/L2/ENCHANTING/05_GENESIS_COUPLING.md",
+      "sha256": "105091886a59ad255182b26ef18781d51c314189059ba0db94128ec0c5914158"
+    }
+  ],
+  "publication_verification": "Remote SHA and content must be verified before downstream push; final delivery records that result"
+}

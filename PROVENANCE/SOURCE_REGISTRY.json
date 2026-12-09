@@ -762,5 +762,15 @@
       "source_map": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/SOURCE_MAP.json",
       "integration_report": "CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md"
     }
+  ],
+  "scoped_upstream_reviews": [
+    {
+      "id": "AERA_EQUIPMENT_LIVE_003",
+      "repository": "xApologies/AERA",
+      "commit": "7dd28287666adf500b14a098d70c4e76a8b468f3",
+      "scope": "Reusable equipment catalogue, craftsmanship, operation, bandwidth and qualitative Saturation",
+      "verification_record": "CHECKPOINTS/MK163_AERA_LIVE_003/UPSTREAM_REFERENCE.json",
+      "note": "Prior source snapshots and unrelated catalogue owners are not overwritten; no whole-repository transcription claimed"
+    }
   ]
 }

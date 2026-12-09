@@ -10,7 +10,14 @@ Original civil calendar: 1 Ailar, 2 Aiden, 3 Aiveth, 4 Ailor, 5 Aithen, 6 Aiven.
 
 **009 closure and source limits:** The King's Tournament is future and unscheduled; qualification and scenes remain OPEN. VTR-11 (B017 combat) remains defined but unused. The extension selects eight occurrences across six newly scheduled routes and repeat trips on VTR-09/VTR-10. Cumulatively there are twelve occurrences on ten of eleven existing routes. No unrecorded encounters, travel mechanisms, harvest yields, individual fight outcomes or node-per-day assignments are canonized. Attendance is selected only where explicit, not inferred from recurring Aiven/6 shop tournaments or Aithen/5 royal salons.
 
-Day 1165 places Kaira Blue locally. Day 1225 selects tournament attendance with result OPEN. New royal games fall on 1188 and 1326. illi visits are 1189–1190, followed by the Blue return on 1191; the later royal return is 1327. Day 1259 departure leaves eight full free days 1251–1258; Day 1282 departure leaves four full free days 1278–1281; Days 1299–1303 are five full days off. VTR-03 uses eight days down and seven up.
+Day 1165 places Kaira Blue locally. Day 1225 selects tournament attendance with result OPEN. New royal games fall on 1188 and 1326. illi visits are 1189–1190, followed by the Blue return on 1191; the later royal return is 1327. Day 1259 departure leaves eight full free days 1251–1258; Day 1282 departure leaves four full free days 1278–1281; Days 1299–1303 are five full days off. Live 003 supersedes only VTR-03 and VTR-07's conflicting itinerary: VTR-03 uses six descent days, the G021 portal interval and six ascent days; VTR-07 uses seven descent days, an unknown-node portal interval and seven ascent days. All dates remain fixed.
+
+## Current Black Realm encounter supersessions — Live 003
+
+- **VTR-03, 1170–1184 (15 inclusive days):** descent 1170–1175; discover and enter at G021 on 1175; Black Realm 1176–1178, exiting at G021 on 1178; ascent 1179–1184, six days, surface return 1184. The training objective is abandoned; G054 and B009 are not visited. Intermediate node/day assignments remain OPEN except G021.
+- **VTR-07, 1304–1320 (17 inclusive days):** descent 1304–1310; discover and enter on 1310; Black Realm 1311–1313, exiting on 1313; ascent 1314–1320, seven days, surface return 1320. B053 is an abandoned planned training objective; arrival there is not asserted, and the actual portal node, stratum and exact route remain OPEN. The original Genesis Robe annotations on 1304/1320 are preserved.
+
+These are White Realm ledger dates, not measured Black Realm elapsed durations. Internal landscapes, flora/fauna, artifacts, resources, combat, entry/exit times and internal elapsed time remain OPEN. The selected outlines do not establish drafted prose, field outcomes, additional encounters or new abilities. All nonconflicting daily text and coordinates remain unchanged. [Exact decisions](../../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md) · [Integration and supersession audit](../../../../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md).
 
 | Story day | Civil date | Weekday | Event |
 |---:|---|---|---|
@@ -104,21 +111,21 @@ Day 1165 places Kaira Blue locally. Day 1225 selects tournament attendance with 
 | 1167 | Aevor 18 | 2 · Aiden | Free time / recovery; slice-of-life OPEN — Kaira works on Genesis Robe: early experimentation with realizing and stabilizing individual closed Genesis-energy rings. |
 | 1168 | Aevor 19 | 3 · Aiveth | Free time / recovery; slice-of-life OPEN |
 | 1169 | Aevor 20 | 4 · Ailor | Free time; final expedition preparation |
-| 1170 | Aevor 21 | 5 · Aithen | VTR-03 descent to B009, day 1 of 8 |
-| 1171 | Aevor 22 | 6 · Aiven | VTR-03 descent to B009, day 2 of 8 |
-| 1172 | Aevor 23 | 1 · Ailar | VTR-03 descent to B009, day 3 of 8 |
-| 1173 | Aevor 24 | 2 · Aiden | VTR-03 descent to B009, day 4 of 8 |
-| 1174 | Aevor 25 | 3 · Aiveth | VTR-03 descent to B009, day 5 of 8 |
-| 1175 | Aevor 26 | 4 · Ailor | VTR-03 descent to B009, day 6 of 8 |
-| 1176 | Aevor 27 | 5 · Aithen | VTR-03 descent to B009, day 7 of 8 |
-| 1177 | Aevor 28 | 6 · Aiven | VTR-03 descent to B009, day 8 of 8; reach turnaround node |
-| 1178 | Aevor 29 | 1 · Ailar | VTR-03 ascent along reverse route, day 1 of 7 |
-| 1179 | Aevor 30 | 2 · Aiden | VTR-03 ascent along reverse route, day 2 of 7 |
-| 1180 | Aevor 31 | 3 · Aiveth | VTR-03 ascent along reverse route, day 3 of 7 |
-| 1181 | Aevor 32 | 4 · Ailor | VTR-03 ascent along reverse route, day 4 of 7 |
-| 1182 | Aelith 1 | 5 · Aithen | VTR-03 ascent along reverse route, day 5 of 7 |
-| 1183 | Aelith 2 | 6 · Aiven | VTR-03 ascent along reverse route, day 6 of 7 |
-| 1184 | Aelith 3 | 1 · Ailar | VTR-03 ascent along reverse route, day 7 of 7; surface return |
+| 1170 | Aevor 21 | 5 · Aithen | VTR-03 descent day 1 of 6 |
+| 1171 | Aevor 22 | 6 · Aiven | VTR-03 descent day 2 of 6 |
+| 1172 | Aevor 23 | 1 · Ailar | VTR-03 descent day 3 of 6 |
+| 1173 | Aevor 24 | 2 · Aiden | VTR-03 descent day 4 of 6 |
+| 1174 | Aevor 25 | 3 · Aiveth | VTR-03 descent day 5 of 6 |
+| 1175 | Aevor 26 | 4 · Ailor | VTR-03 descent day 6 of 6; arrive G021; discover and enter Black portal |
+| 1176 | Aevor 27 | 5 · Aithen | VTR-03 Black Realm exploration |
+| 1177 | Aevor 28 | 6 · Aiven | VTR-03 Black Realm exploration |
+| 1178 | Aevor 29 | 1 · Ailar | VTR-03 Black Realm; exit portal at G021 |
+| 1179 | Aevor 30 | 2 · Aiden | VTR-03 ascent day 1 of 6 from G021 |
+| 1180 | Aevor 31 | 3 · Aiveth | VTR-03 ascent day 2 of 6 from G021 |
+| 1181 | Aevor 32 | 4 · Ailor | VTR-03 ascent day 3 of 6 from G021 |
+| 1182 | Aelith 1 | 5 · Aithen | VTR-03 ascent day 4 of 6 from G021 |
+| 1183 | Aelith 2 | 6 · Aiven | VTR-03 ascent day 5 of 6 from G021 |
+| 1184 | Aelith 3 | 1 · Ailar | VTR-03 ascent day 6 of 6 from G021; surface return |
 | 1185 | Aelith 4 | 2 · Aiden | Recovery / free time |
 | 1186 | Aelith 5 | 3 · Aiveth | Recovery / free time — Kaira works on Genesis Robe: early experimentation with realizing and stabilizing individual closed Genesis-energy rings. |
 | 1187 | Aelith 6 | 4 · Ailor | Recovery / free time — Kaira works on Genesis Robe: early experimentation with realizing and stabilizing individual closed Genesis-energy rings. |
@@ -238,23 +245,23 @@ Day 1165 places Kaira Blue locally. Day 1225 selects tournament attendance with 
 | 1301 | Aesith 24 | 4 · Ailor | Free time / recovery — Kaira works on Genesis Robe: final repetitive ring-by-ring weaving/assembly toward completion of the first Genesis Robe on Day 1303. |
 | 1302 | Aesith 25 | 5 · Aithen | Free time / recovery — Kaira works on Genesis Robe: final repetitive ring-by-ring weaving/assembly toward completion of the first Genesis Robe on Day 1303. |
 | 1303 | Aesith 26 | 6 · Aiven | Free time / recovery — Kaira works on Genesis Robe: final repetitive ring-by-ring weaving/assembly and completion of the first Genesis Robe. Kaira completes her FIRST and ONLY finished Genesis Robe; native Genesis-energy rings, not metal. |
-| 1304 | Aesith 27 | 1 · Ailar | VTR-07 descent to B053, day 1 of 9 — Kaira departs VTR-07 carrying/wearing her completed Genesis Robe; specific tests/outcomes OPEN. |
-| 1305 | Aesith 28 | 2 · Aiden | VTR-07 descent to B053, day 2 of 9 |
-| 1306 | Aesith 29 | 3 · Aiveth | VTR-07 descent to B053, day 3 of 9 |
-| 1307 | Aesith 30 | 4 · Ailor | VTR-07 descent to B053, day 4 of 9 |
-| 1308 | Aesith 31 | 5 · Aithen | VTR-07 descent to B053, day 5 of 9 |
-| 1309 | Aesith 32 | 6 · Aiven | VTR-07 descent to B053, day 6 of 9 |
-| 1310 | Aesith 33 | 1 · Ailar | VTR-07 descent to B053, day 7 of 9 |
-| 1311 | Aeleth 1 | 2 · Aiden | VTR-07 descent to B053, day 8 of 9 |
-| 1312 | Aeleth 2 | 3 · Aiveth | VTR-07 descent to B053, day 9 of 9; reach turnaround node |
-| 1313 | Aeleth 3 | 4 · Ailor | VTR-07 ascent along reverse route, day 1 of 8 |
-| 1314 | Aeleth 4 | 5 · Aithen | VTR-07 ascent along reverse route, day 2 of 8 |
-| 1315 | Aeleth 5 | 6 · Aiven | VTR-07 ascent along reverse route, day 3 of 8 |
-| 1316 | Aeleth 6 | 1 · Ailar | VTR-07 ascent along reverse route, day 4 of 8 |
-| 1317 | Aeleth 7 | 2 · Aiden | VTR-07 ascent along reverse route, day 5 of 8 |
-| 1318 | Aeleth 8 | 3 · Aiveth | VTR-07 ascent along reverse route, day 6 of 8 |
-| 1319 | Aeleth 9 | 4 · Ailor | VTR-07 ascent along reverse route, day 7 of 8 |
-| 1320 | Aeleth 10 | 5 · Aithen | VTR-07 ascent along reverse route, day 8 of 8; surface return — Kaira returns from VTR-07 with Genesis Robe; no field outcome assumed. |
+| 1304 | Aesith 27 | 1 · Ailar | VTR-07 descent day 1 of 7 — Kaira departs VTR-07 carrying/wearing her completed Genesis Robe; specific tests/outcomes OPEN. |
+| 1305 | Aesith 28 | 2 · Aiden | VTR-07 descent day 2 of 7 |
+| 1306 | Aesith 29 | 3 · Aiveth | VTR-07 descent day 3 of 7 |
+| 1307 | Aesith 30 | 4 · Ailor | VTR-07 descent day 4 of 7 |
+| 1308 | Aesith 31 | 5 · Aithen | VTR-07 descent day 5 of 7 |
+| 1309 | Aesith 32 | 6 · Aiven | VTR-07 descent day 6 of 7 |
+| 1310 | Aesith 33 | 1 · Ailar | VTR-07 descent day 7 of 7; discover and enter Black portal; node and stratum OPEN |
+| 1311 | Aeleth 1 | 2 · Aiden | VTR-07 Black Realm exploration |
+| 1312 | Aeleth 2 | 3 · Aiveth | VTR-07 Black Realm exploration |
+| 1313 | Aeleth 3 | 4 · Ailor | VTR-07 Black Realm; exit portal; node and stratum OPEN |
+| 1314 | Aeleth 4 | 5 · Aithen | VTR-07 ascent day 1 of 7 |
+| 1315 | Aeleth 5 | 6 · Aiven | VTR-07 ascent day 2 of 7 |
+| 1316 | Aeleth 6 | 1 · Ailar | VTR-07 ascent day 3 of 7 |
+| 1317 | Aeleth 7 | 2 · Aiden | VTR-07 ascent day 4 of 7 |
+| 1318 | Aeleth 8 | 3 · Aiveth | VTR-07 ascent day 5 of 7 |
+| 1319 | Aeleth 9 | 4 · Ailor | VTR-07 ascent day 6 of 7 |
+| 1320 | Aeleth 10 | 5 · Aithen | VTR-07 ascent day 7 of 7; surface return — Kaira returns from VTR-07 with Genesis Robe; no field outcome assumed. |
 | 1321 | Aeleth 11 | 6 · Aiven | Free time / recovery |
 | 1322 | Aeleth 12 | 1 · Ailar | Free time / recovery |
 | 1323 | Aeleth 13 | 2 · Aiden | Free time / recovery |

@@ -1,3 +1,17 @@
+# Equipment operation, supply and production costing — Live 003
+
+Inherit the [AERA equipment framework](https://github.com/xApologies/AERA/blob/7dd28287666adf500b14a098d70c4e76a8b468f3/L2/EQUIPMENT/EQUIPMENT_FRAMEWORK.md) and [Genesis Coupling owner](https://github.com/xApologies/AERA/blob/7dd28287666adf500b14a098d70c4e76a8b468f3/L2/ENCHANTING/05_GENESIS_COUPLING.md) at `7dd28287666adf500b14a098d70c4e76a8b468f3`. Passive intrinsic identities, conscious native-energy activation of inherited capabilities and persistent expression-sigil activation may coexist; they do not replace the four configurations or create another fabrication method. Sigil activation mechanics remain OPEN, with touch/field interruption illustrative. Energy supply, control and equipment Saturation are distinct. No new fixed activation gesture, basin bypass or manufacturing recipe is selected.
+
+The [complete equipment base schedule](../ECONOMY/MELEE_WEAPON_BASE_PRICES.md) excludes functional enchanting and expression sigils. Its respective wood treatment and physical phase-growth fabrication are already included. Discovery and sigil-fabrication costs can be spread across production; the existing mathematical-IP framework permits possible licensing/royalties without selecting a universal formula or rate. Routine prepared service remains 100–200 ELN, with 150 a working benchmark; consumables remain separate, custom work OPEN. Do not double-count service, labor, payroll or included base manufacture. Earlier dated commissions and agreed payments remain intact.
+
+[Equipment distinctions and Saturation](GENESIS_WEAPONS_AND_IMPULSE.md) · [Author source](../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ECONOMY.md)
+
+---
+
+## Previous record — retained in its historical and nonconflicting scope
+
+Only the explicit Live 003 selections above supersede the stated earlier wording. All unrelated detail, prior transactions and source evidence remain.
+
 # Prepared enchanting and supply — equipment checkpoint 2026-12-06
 
 **Aineth** is enchanting; an **Ain** is the persistent property; an **Aenith** is the enchanted object. **ru’ne** are individual markings and pathways, while a complete prepared sigil is the closed functional structure. A Binding Circle is the generic prepared structure with anchors; it is not restricted to a permanent personal Binding.

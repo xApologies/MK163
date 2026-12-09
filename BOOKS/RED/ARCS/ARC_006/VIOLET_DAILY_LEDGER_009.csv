@@ -89,21 +89,21 @@ story_day,month,day_of_month,weekday_number,weekday_name,event
 1167,Aevor,18,2,Aiden,Free time / recovery; slice-of-life OPEN — Kaira works on Genesis Robe: early experimentation with realizing and stabilizing individual closed Genesis-energy rings.
 1168,Aevor,19,3,Aiveth,Free time / recovery; slice-of-life OPEN
 1169,Aevor,20,4,Ailor,Free time; final expedition preparation
-1170,Aevor,21,5,Aithen,"VTR-03 descent to B009, day 1 of 8"
-1171,Aevor,22,6,Aiven,"VTR-03 descent to B009, day 2 of 8"
-1172,Aevor,23,1,Ailar,"VTR-03 descent to B009, day 3 of 8"
-1173,Aevor,24,2,Aiden,"VTR-03 descent to B009, day 4 of 8"
-1174,Aevor,25,3,Aiveth,"VTR-03 descent to B009, day 5 of 8"
-1175,Aevor,26,4,Ailor,"VTR-03 descent to B009, day 6 of 8"
-1176,Aevor,27,5,Aithen,"VTR-03 descent to B009, day 7 of 8"
-1177,Aevor,28,6,Aiven,"VTR-03 descent to B009, day 8 of 8; reach turnaround node"
-1178,Aevor,29,1,Ailar,"VTR-03 ascent along reverse route, day 1 of 7"
-1179,Aevor,30,2,Aiden,"VTR-03 ascent along reverse route, day 2 of 7"
-1180,Aevor,31,3,Aiveth,"VTR-03 ascent along reverse route, day 3 of 7"
-1181,Aevor,32,4,Ailor,"VTR-03 ascent along reverse route, day 4 of 7"
-1182,Aelith,1,5,Aithen,"VTR-03 ascent along reverse route, day 5 of 7"
-1183,Aelith,2,6,Aiven,"VTR-03 ascent along reverse route, day 6 of 7"
-1184,Aelith,3,1,Ailar,"VTR-03 ascent along reverse route, day 7 of 7; surface return"
+1170,Aevor,21,5,Aithen,VTR-03 descent day 1 of 6
+1171,Aevor,22,6,Aiven,VTR-03 descent day 2 of 6
+1172,Aevor,23,1,Ailar,VTR-03 descent day 3 of 6
+1173,Aevor,24,2,Aiden,VTR-03 descent day 4 of 6
+1174,Aevor,25,3,Aiveth,VTR-03 descent day 5 of 6
+1175,Aevor,26,4,Ailor,VTR-03 descent day 6 of 6; arrive G021; discover and enter Black portal
+1176,Aevor,27,5,Aithen,VTR-03 Black Realm exploration
+1177,Aevor,28,6,Aiven,VTR-03 Black Realm exploration
+1178,Aevor,29,1,Ailar,VTR-03 Black Realm; exit portal at G021
+1179,Aevor,30,2,Aiden,VTR-03 ascent day 1 of 6 from G021
+1180,Aevor,31,3,Aiveth,VTR-03 ascent day 2 of 6 from G021
+1181,Aevor,32,4,Ailor,VTR-03 ascent day 3 of 6 from G021
+1182,Aelith,1,5,Aithen,VTR-03 ascent day 4 of 6 from G021
+1183,Aelith,2,6,Aiven,VTR-03 ascent day 5 of 6 from G021
+1184,Aelith,3,1,Ailar,VTR-03 ascent day 6 of 6 from G021; surface return
 1185,Aelith,4,2,Aiden,Recovery / free time
 1186,Aelith,5,3,Aiveth,Recovery / free time — Kaira works on Genesis Robe: early experimentation with realizing and stabilizing individual closed Genesis-energy rings.
 1187,Aelith,6,4,Ailor,Recovery / free time — Kaira works on Genesis Robe: early experimentation with realizing and stabilizing individual closed Genesis-energy rings.
@@ -223,23 +223,23 @@ story_day,month,day_of_month,weekday_number,weekday_name,event
 1301,Aesith,24,4,Ailor,Free time / recovery — Kaira works on Genesis Robe: final repetitive ring-by-ring weaving/assembly toward completion of the first Genesis Robe on Day 1303.
 1302,Aesith,25,5,Aithen,Free time / recovery — Kaira works on Genesis Robe: final repetitive ring-by-ring weaving/assembly toward completion of the first Genesis Robe on Day 1303.
 1303,Aesith,26,6,Aiven,"Free time / recovery — Kaira works on Genesis Robe: final repetitive ring-by-ring weaving/assembly and completion of the first Genesis Robe. Kaira completes her FIRST and ONLY finished Genesis Robe; native Genesis-energy rings, not metal."
-1304,Aesith,27,1,Ailar,"VTR-07 descent to B053, day 1 of 9 — Kaira departs VTR-07 carrying/wearing her completed Genesis Robe; specific tests/outcomes OPEN."
-1305,Aesith,28,2,Aiden,"VTR-07 descent to B053, day 2 of 9"
-1306,Aesith,29,3,Aiveth,"VTR-07 descent to B053, day 3 of 9"
-1307,Aesith,30,4,Ailor,"VTR-07 descent to B053, day 4 of 9"
-1308,Aesith,31,5,Aithen,"VTR-07 descent to B053, day 5 of 9"
-1309,Aesith,32,6,Aiven,"VTR-07 descent to B053, day 6 of 9"
-1310,Aesith,33,1,Ailar,"VTR-07 descent to B053, day 7 of 9"
-1311,Aeleth,1,2,Aiden,"VTR-07 descent to B053, day 8 of 9"
-1312,Aeleth,2,3,Aiveth,"VTR-07 descent to B053, day 9 of 9; reach turnaround node"
-1313,Aeleth,3,4,Ailor,"VTR-07 ascent along reverse route, day 1 of 8"
-1314,Aeleth,4,5,Aithen,"VTR-07 ascent along reverse route, day 2 of 8"
-1315,Aeleth,5,6,Aiven,"VTR-07 ascent along reverse route, day 3 of 8"
-1316,Aeleth,6,1,Ailar,"VTR-07 ascent along reverse route, day 4 of 8"
-1317,Aeleth,7,2,Aiden,"VTR-07 ascent along reverse route, day 5 of 8"
-1318,Aeleth,8,3,Aiveth,"VTR-07 ascent along reverse route, day 6 of 8"
-1319,Aeleth,9,4,Ailor,"VTR-07 ascent along reverse route, day 7 of 8"
-1320,Aeleth,10,5,Aithen,"VTR-07 ascent along reverse route, day 8 of 8; surface return — Kaira returns from VTR-07 with Genesis Robe; no field outcome assumed."
+1304,Aesith,27,1,Ailar,VTR-07 descent day 1 of 7 — Kaira departs VTR-07 carrying/wearing her completed Genesis Robe; specific tests/outcomes OPEN.
+1305,Aesith,28,2,Aiden,VTR-07 descent day 2 of 7
+1306,Aesith,29,3,Aiveth,VTR-07 descent day 3 of 7
+1307,Aesith,30,4,Ailor,VTR-07 descent day 4 of 7
+1308,Aesith,31,5,Aithen,VTR-07 descent day 5 of 7
+1309,Aesith,32,6,Aiven,VTR-07 descent day 6 of 7
+1310,Aesith,33,1,Ailar,VTR-07 descent day 7 of 7; discover and enter Black portal; node and stratum OPEN
+1311,Aeleth,1,2,Aiden,VTR-07 Black Realm exploration
+1312,Aeleth,2,3,Aiveth,VTR-07 Black Realm exploration
+1313,Aeleth,3,4,Ailor,VTR-07 Black Realm; exit portal; node and stratum OPEN
+1314,Aeleth,4,5,Aithen,VTR-07 ascent day 1 of 7
+1315,Aeleth,5,6,Aiven,VTR-07 ascent day 2 of 7
+1316,Aeleth,6,1,Ailar,VTR-07 ascent day 3 of 7
+1317,Aeleth,7,2,Aiden,VTR-07 ascent day 4 of 7
+1318,Aeleth,8,3,Aiveth,VTR-07 ascent day 5 of 7
+1319,Aeleth,9,4,Ailor,VTR-07 ascent day 6 of 7
+1320,Aeleth,10,5,Aithen,VTR-07 ascent day 7 of 7; surface return — Kaira returns from VTR-07 with Genesis Robe; no field outcome assumed.
 1321,Aeleth,11,6,Aiven,Free time / recovery
 1322,Aeleth,12,1,Ailar,Free time / recovery
 1323,Aeleth,13,2,Aiden,Free time / recovery

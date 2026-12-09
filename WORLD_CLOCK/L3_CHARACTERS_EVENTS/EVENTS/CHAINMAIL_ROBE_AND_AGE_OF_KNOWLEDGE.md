@@ -1,3 +1,17 @@
+# Book Orange Blue — City 52 storefront check, Live 003
+
+The [current Blue macro](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) records the author-confirmed City 52 Crown Accord Registry visit: Kaira checks her Chainmail Robe storefront with its manager, overhears a new group recruiting, and joins for fun while illi performs royal duties. The full party and frontier belong to that narrative owner. This is not a deliberate employment search and establishes no new shop manager name, payment, lease, sales figure or production expansion.
+
+**Existing staffing remains City 52 / four, City 40 / eight and City 21 / eight = twenty employed smiths.** The recovered assistant-summary proposals for City 52 four-to-eight expansion, combined twenty-four, 72 robes/month and 60–70% Transductionist adoption remain [explicitly pending verification](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-recovery-verification-limits), not current enterprise figures. Existing selected capacities and historical transactions below are preserved.
+
+The Green 004 statement that Kaira makes no separate Registry check concerns the earlier **City 21 workshop-before-palace** sequence. The new, later **City 52 Blue-arc storefront visit** does not rewrite that completed Green event. [Exact latest clarification](../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md).
+
+---
+
+## Retained enterprise history and current staffing authority
+
+All prior records follow intact. The new visit adds no change to their staffing, production-capacity, pricing or dated-transaction decisions.
+
 # Green 004 character and economic continuity
 
 Enterprise: City52 four smiths, City40 eight, City21 eight (20 total). City52 12/month capacity; City21 eight per ten-day cycle; City40 monthly 24 and combined 60 only extrapolations, not new canon or sales. Kaira visits City40 then City21 workshop, no separate Registry check. King's fifth-weekday raeon gatherings establish familiar relationship; final shrug beat closes Green.

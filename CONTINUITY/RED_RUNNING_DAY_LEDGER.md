@@ -1,3 +1,11 @@
+# Book Red Black Realm encounters — Live 003
+
+Only the 39 author-supplied daily event rows change: 976–982, 1170–1184 and 1304–1320. All 1,638 days 0–1637, every calendar coordinate and every unaffected row remain. Blue expedition 2 stays 959–999; VTR-03 stays 1170–1184; VTR-07 stays 1304–1320. VTR-03 turns at G021 without visiting G054/B009; VTR-07's actual portal node/stratum remain OPEN and B053 is not asserted reached. The original 1304/1320 Genesis Robe annotations remain. These ledger dates do not measure internal Black Realm elapsed time. [Controlling decisions](../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md) · [Supersession audit](../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md).
+
+Earlier preservation/frontier statements below describe their release scope; Live 003 changes only the stated event text and explicitly supersedes the conflicting itineraries.
+
+---
+
 # Book Red scoped geography and production repair · checkpoint 012
 
 All Days 0–1637 remain. Only original-city rank/IDs and the author-selected Days 787–859 workforce descriptions change. Calendar columns remain unchanged. [Corrected geography](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) · [Book Orange continuation through 1775](BOOK_ORANGE_RUNNING_DAY_LEDGER.md)
@@ -1145,13 +1153,13 @@ Days 0–167, extending 019 without dropping prior event text. The calendar year
 | 973 | Aeleth | 16 | — | Aiven | Second expedition descent: mapped passages, rest, combat and efficient collection of Genesis Crystals, Dust and vaen across strata; exact location/encounters OPEN. |
 | 974 | Aeleth | 17 | — | Ailar | Second expedition descent: mapped passages, rest, combat and efficient collection of Genesis Crystals, Dust and vaen across strata; exact location/encounters OPEN. |
 | 975 | Aeleth | 18 | — | Aiden | Seventeenth and final planned descent day; reaching Blue operations area. Harvesting occurs throughout descent. |
-| 976 | Aeleth | 19 | — | Aiveth | Additional seven-day Blue operating window begins: exploration, oscillation monitoring, fighting Blue ELDRIS, harvesting. |
-| 977 | Aeleth | 20 | — | Ailor | Additional Blue-stratum operating window: search for rare mineral vaen, wait for favorable oscillations, combat, environmental protection and harvesting; exact event days OPEN. |
-| 978 | Aeleth | 21 | — | Aithen | Additional Blue-stratum operating window: search for rare mineral vaen, wait for favorable oscillations, combat, environmental protection and harvesting; exact event days OPEN. |
-| 979 | Aeleth | 22 | — | Aiven | Additional Blue-stratum operating window: search for rare mineral vaen, wait for favorable oscillations, combat, environmental protection and harvesting; exact event days OPEN. |
-| 980 | Aeleth | 23 | — | Ailar | Additional Blue-stratum operating window: search for rare mineral vaen, wait for favorable oscillations, combat, environmental protection and harvesting; exact event days OPEN. |
-| 981 | Aeleth | 24 | — | Aiden | Additional Blue-stratum operating window: search for rare mineral vaen, wait for favorable oscillations, combat, environmental protection and harvesting; exact event days OPEN. |
-| 982 | Aeleth | 25 | — | Aiveth | Last day of additional Blue operating window; exact oscillation phases, yields and encounters remain OPEN. |
+| 976 | Aeleth | 19 | — | Aiveth | Blue-stratum operations; mineral vaen research and harvesting; exact outcomes OPEN; exploration, oscillation monitoring and fighting Blue ELDRIS remain within the operations scope. |
+| 977 | Aeleth | 20 | — | Ailor | Blue-stratum operations; mineral vaen research and harvesting; exact outcomes OPEN; search for rare mineral vaen, wait for favorable oscillations, combat, environmental protection and harvesting; exact event outcomes OPEN. |
+| 978 | Aeleth | 21 | — | Aithen | Blue-stratum operations; mineral vaen research and harvesting; exact outcomes OPEN; search for rare mineral vaen, wait for favorable oscillations, combat, environmental protection and harvesting; exact event outcomes OPEN. |
+| 979 | Aeleth | 22 | — | Aiven | Discover and enter Black portal in Blue stratum; node OPEN; exact portal times, internal elapsed time and encounter content OPEN. |
+| 980 | Aeleth | 23 | — | Ailar | Exit Black Realm to Blue stratum; exact portal times, internal elapsed time and encounter content OPEN. |
+| 981 | Aeleth | 24 | — | Aiden | Blue-stratum operations; mineral vaen research and harvesting; exact outcomes OPEN; search for rare mineral vaen, wait for favorable oscillations, combat, environmental protection and harvesting; exact event outcomes OPEN. |
+| 982 | Aeleth | 25 | — | Aiveth | Blue-stratum operations; mineral vaen research and harvesting; exact outcomes OPEN; last day of the additional Blue operating window; exact oscillation phases, yields and encounters remain OPEN. |
 | 983 | Aeleth | 26 | — | Ailor | Seventeen-day ascent begins, with continued efficient opportunistic harvesting, travel and combat. |
 | 984 | Aeleth | 27 | — | Aithen | Second expedition ascent: combat, rest, difficult passages and continued opportunistic resource recovery; exact encounters OPEN. |
 | 985 | Aeleth | 28 | — | Aiven | Second expedition ascent: combat, rest, difficult passages and continued opportunistic resource recovery; exact encounters OPEN. |
@@ -1339,21 +1347,21 @@ Days 0–167, extending 019 without dropping prior event text. The calendar year
 | 1167 | Aevor | 18 | — | Aiden | Free time / recovery; slice-of-life OPEN [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) — Kaira works on Genesis Robe: early experimentation with realizing and stabilizing individual closed Genesis-energy rings. [Genesis Robe](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md) |
 | 1168 | Aevor | 19 | — | Aiveth | Free time / recovery; slice-of-life OPEN [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
 | 1169 | Aevor | 20 | — | Ailor | Free time; final expedition preparation [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1170 | Aevor | 21 | — | Aithen | VTR-03 descent to B009, day 1 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1171 | Aevor | 22 | — | Aiven | VTR-03 descent to B009, day 2 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1172 | Aevor | 23 | — | Ailar | VTR-03 descent to B009, day 3 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1173 | Aevor | 24 | — | Aiden | VTR-03 descent to B009, day 4 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1174 | Aevor | 25 | — | Aiveth | VTR-03 descent to B009, day 5 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1175 | Aevor | 26 | — | Ailor | VTR-03 descent to B009, day 6 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1176 | Aevor | 27 | — | Aithen | VTR-03 descent to B009, day 7 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1177 | Aevor | 28 | — | Aiven | VTR-03 descent to B009, day 8 of 8; reach turnaround node [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1178 | Aevor | 29 | — | Ailar | VTR-03 ascent along reverse route, day 1 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1179 | Aevor | 30 | — | Aiden | VTR-03 ascent along reverse route, day 2 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1180 | Aevor | 31 | — | Aiveth | VTR-03 ascent along reverse route, day 3 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1181 | Aevor | 32 | — | Ailor | VTR-03 ascent along reverse route, day 4 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1182 | Aelith | 1 | — | Aithen | VTR-03 ascent along reverse route, day 5 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1183 | Aelith | 2 | — | Aiven | VTR-03 ascent along reverse route, day 6 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1184 | Aelith | 3 | — | Ailar | VTR-03 ascent along reverse route, day 7 of 7; surface return [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1170 | Aevor | 21 | — | Aithen | VTR-03 descent day 1 of 6 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1171 | Aevor | 22 | — | Aiven | VTR-03 descent day 2 of 6 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1172 | Aevor | 23 | — | Ailar | VTR-03 descent day 3 of 6 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1173 | Aevor | 24 | — | Aiden | VTR-03 descent day 4 of 6 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1174 | Aevor | 25 | — | Aiveth | VTR-03 descent day 5 of 6 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1175 | Aevor | 26 | — | Ailor | VTR-03 descent day 6 of 6; arrive G021; discover and enter Black portal [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1176 | Aevor | 27 | — | Aithen | VTR-03 Black Realm exploration [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1177 | Aevor | 28 | — | Aiven | VTR-03 Black Realm exploration [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1178 | Aevor | 29 | — | Ailar | VTR-03 Black Realm; exit portal at G021 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1179 | Aevor | 30 | — | Aiden | VTR-03 ascent day 1 of 6 from G021 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1180 | Aevor | 31 | — | Aiveth | VTR-03 ascent day 2 of 6 from G021 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1181 | Aevor | 32 | — | Ailor | VTR-03 ascent day 3 of 6 from G021 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1182 | Aelith | 1 | — | Aithen | VTR-03 ascent day 4 of 6 from G021 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1183 | Aelith | 2 | — | Aiven | VTR-03 ascent day 5 of 6 from G021 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1184 | Aelith | 3 | — | Ailar | VTR-03 ascent day 6 of 6 from G021; surface return [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
 | 1185 | Aelith | 4 | — | Aiden | Recovery / free time [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
 | 1186 | Aelith | 5 | — | Aiveth | Recovery / free time [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) — Kaira works on Genesis Robe: early experimentation with realizing and stabilizing individual closed Genesis-energy rings. [Genesis Robe](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md) |
 | 1187 | Aelith | 6 | — | Ailor | Recovery / free time [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) — Kaira works on Genesis Robe: early experimentation with realizing and stabilizing individual closed Genesis-energy rings. [Genesis Robe](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md) |
@@ -1473,23 +1481,23 @@ Days 0–167, extending 019 without dropping prior event text. The calendar year
 | 1301 | Aesith | 24 | — | Ailor | Free time / recovery [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) — Kaira works on Genesis Robe: final repetitive ring-by-ring weaving/assembly toward completion of the first Genesis Robe on Day 1303. [Genesis Robe](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md) |
 | 1302 | Aesith | 25 | — | Aithen | Free time / recovery [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) — Kaira works on Genesis Robe: final repetitive ring-by-ring weaving/assembly toward completion of the first Genesis Robe on Day 1303. [Genesis Robe](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md) |
 | 1303 | Aesith | 26 | — | Aiven | Free time / recovery [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) — Kaira works on Genesis Robe: final repetitive ring-by-ring weaving/assembly and completion of the first Genesis Robe. Kaira completes her FIRST and ONLY finished Genesis Robe; native Genesis-energy rings, not metal. [Genesis Robe](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md) |
-| 1304 | Aesith | 27 | — | Ailar | VTR-07 descent to B053, day 1 of 9 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) — Kaira departs VTR-07 carrying/wearing her completed Genesis Robe; specific tests/outcomes OPEN. [Genesis Robe](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md) |
-| 1305 | Aesith | 28 | — | Aiden | VTR-07 descent to B053, day 2 of 9 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1306 | Aesith | 29 | — | Aiveth | VTR-07 descent to B053, day 3 of 9 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1307 | Aesith | 30 | — | Ailor | VTR-07 descent to B053, day 4 of 9 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1308 | Aesith | 31 | — | Aithen | VTR-07 descent to B053, day 5 of 9 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1309 | Aesith | 32 | — | Aiven | VTR-07 descent to B053, day 6 of 9 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1310 | Aesith | 33 | — | Ailar | VTR-07 descent to B053, day 7 of 9 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1311 | Aeleth | 1 | — | Aiden | VTR-07 descent to B053, day 8 of 9 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1312 | Aeleth | 2 | — | Aiveth | VTR-07 descent to B053, day 9 of 9; reach turnaround node [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1313 | Aeleth | 3 | — | Ailor | VTR-07 ascent along reverse route, day 1 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1314 | Aeleth | 4 | — | Aithen | VTR-07 ascent along reverse route, day 2 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1315 | Aeleth | 5 | — | Aiven | VTR-07 ascent along reverse route, day 3 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1316 | Aeleth | 6 | — | Ailar | VTR-07 ascent along reverse route, day 4 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1317 | Aeleth | 7 | — | Aiden | VTR-07 ascent along reverse route, day 5 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1318 | Aeleth | 8 | — | Aiveth | VTR-07 ascent along reverse route, day 6 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1319 | Aeleth | 9 | — | Ailor | VTR-07 ascent along reverse route, day 7 of 8 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
-| 1320 | Aeleth | 10 | — | Aithen | VTR-07 ascent along reverse route, day 8 of 8; surface return [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) — Kaira returns from VTR-07 with Genesis Robe; no field outcome assumed. [Genesis Robe](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md) |
+| 1304 | Aesith | 27 | — | Ailar | VTR-07 descent day 1 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) — Kaira departs VTR-07 carrying/wearing her completed Genesis Robe; specific tests/outcomes OPEN. [Genesis Robe](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md) |
+| 1305 | Aesith | 28 | — | Aiden | VTR-07 descent day 2 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1306 | Aesith | 29 | — | Aiveth | VTR-07 descent day 3 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1307 | Aesith | 30 | — | Ailor | VTR-07 descent day 4 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1308 | Aesith | 31 | — | Aithen | VTR-07 descent day 5 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1309 | Aesith | 32 | — | Aiven | VTR-07 descent day 6 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1310 | Aesith | 33 | — | Ailar | VTR-07 descent day 7 of 7; discover and enter Black portal; node and stratum OPEN [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1311 | Aeleth | 1 | — | Aiden | VTR-07 Black Realm exploration [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1312 | Aeleth | 2 | — | Aiveth | VTR-07 Black Realm exploration [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1313 | Aeleth | 3 | — | Ailor | VTR-07 Black Realm; exit portal; node and stratum OPEN [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1314 | Aeleth | 4 | — | Aithen | VTR-07 ascent day 1 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1315 | Aeleth | 5 | — | Aiven | VTR-07 ascent day 2 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1316 | Aeleth | 6 | — | Ailar | VTR-07 ascent day 3 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1317 | Aeleth | 7 | — | Aiden | VTR-07 ascent day 4 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1318 | Aeleth | 8 | — | Aiveth | VTR-07 ascent day 5 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1319 | Aeleth | 9 | — | Ailor | VTR-07 ascent day 6 of 7 [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
+| 1320 | Aeleth | 10 | — | Aithen | VTR-07 ascent day 7 of 7; surface return [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) — Kaira returns from VTR-07 with Genesis Robe; no field outcome assumed. [Genesis Robe](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md) |
 | 1321 | Aeleth | 11 | — | Aiven | Free time / recovery [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
 | 1322 | Aeleth | 12 | — | Ailar | Free time / recovery [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |
 | 1323 | Aeleth | 13 | — | Aiden | Free time / recovery [Violet plan](../BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md) |

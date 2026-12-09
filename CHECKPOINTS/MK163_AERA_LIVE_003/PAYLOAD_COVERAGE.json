@@ -1,0 +1,138 @@
+{
+  "scope": "all supplied16 members; no claim of unavailable literal transcript completeness",
+  "members": [
+    {
+      "source": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/PROVENANCE/Live_002_Executable.md",
+      "sha256": "3daa2dbda1beabe7c09ab8629ea182e18f82f9cdb020b8e5badd05662c623aee",
+      "disposition": "historical orchestration preserved; no separate execution",
+      "owners_or_reports": [
+        "REVERSE_SEMANTIC_AUDIT.md"
+      ]
+    },
+    {
+      "source": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/BLUE_RECOVERY.md",
+      "sha256": "12dad385de0cd8eae780313fdf0d441b1de6fc90bb0d463f6c12c87ff90acbfc",
+      "disposition": "all recovered topics retained with source authority distinctions",
+      "owners_or_reports": [
+        "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+        "ORANGE_COVERAGE.json"
+      ]
+    },
+    {
+      "source": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/Executable.md",
+      "sha256": "d8d95e30a0fc48f62e23e5d3b9c93754da175de309edd9f73920b6795ca12847",
+      "disposition": "scoped instructions and evidence boundaries applied",
+      "owners_or_reports": [
+        "ORANGE_RECONCILIATION.md"
+      ]
+    },
+    {
+      "source": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/GREEN_CONTINUITY.md",
+      "sha256": "e59d34afcf67f1264815709bf32dda694b08db7f3e46d00dbbfb6a3ecaf8e966",
+      "disposition": "all17topics already present and retained",
+      "owners_or_reports": [
+        "ORANGE_COVERAGE.json"
+      ]
+    },
+    {
+      "source": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+      "sha256": "1afe7c2182d55a040500b6894b2381fe323fb0c802ab2de8d824d32ef9561f42",
+      "disposition": "all39rows reconciled; nonconflicting robe/context retained",
+      "owners_or_reports": [
+        "CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+        "RED_REVERSE_DIFF.json"
+      ]
+    },
+    {
+      "source": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+      "sha256": "1765249cca561b1f6123eb617d0cb60eb8cd07b4aaf6e936e8181c5e10ac7291",
+      "disposition": "three corrected occurrences and preserved plans",
+      "owners_or_reports": [
+        "RED_RECONCILIATION.md",
+        "RED_REVERSE_DIFF.json"
+      ]
+    },
+    {
+      "source": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/Executable.md",
+      "sha256": "215827b8b73e8cf7f380738f013472e369a7eb3287df6ff9e6ce54072c343fb9",
+      "disposition": "scoped instructions executed under current root",
+      "owners_or_reports": [
+        "RED_RECONCILIATION.md"
+      ]
+    },
+    {
+      "source": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Executable.md",
+      "sha256": "48cec3feda795c1d3d8925d6ac59223d69e935ebbd95447e1dd70317f6c76bbb",
+      "disposition": "current orchestration; precedence over inherited exclusions",
+      "owners_or_reports": [
+        "INTEGRATION_REPORT.md"
+      ]
+    },
+    {
+      "source": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/AERA/INTEGRATION.md",
+      "sha256": "68b60d880e5c0839624c2d10ef16f65d31975fd169b9593e62ff238440ef0984",
+      "disposition": "executed upstream; five appropriate source files only",
+      "owners_or_reports": [
+        "UPSTREAM_REFERENCE.json"
+      ]
+    },
+    {
+      "source": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/AERA/EQUIPMENT_FRAMEWORK.md",
+      "sha256": "dd98248ee3e17392775e6ae37cc36e9def67e161e5e13e6866b79fdba8f912e1",
+      "disposition": "complete upstream owner; scoped downstream references",
+      "owners_or_reports": [
+        "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/GENESIS_WEAPONS_AND_IMPULSE.md"
+      ]
+    },
+    {
+      "source": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/AERA/EQUIPMENT_CATALOGUE.csv",
+      "sha256": "65dbd93596cd001e35ab182071e49bef91f0a7ca42eae9916e90d99ec4205f15",
+      "disposition": "all24 rows upstream, matching downstream price keys",
+      "owners_or_reports": [
+        "UPSTREAM_REFERENCE.json"
+      ]
+    },
+    {
+      "source": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/EQUIPMENT_PRICES.csv",
+      "sha256": "6e6b9112d8699697ab48988c158a2a915c8f168e4d90b5f58a8a0528695f4866",
+      "disposition": "all24rows exact with actual upstream_id field",
+      "owners_or_reports": [
+        "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/data/EQUIPMENT_BASE_PRICES.csv"
+      ]
+    },
+    {
+      "source": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/INTEGRATION.md",
+      "sha256": "e5ac44771bf35b773ba2718d0131ceb6c47573305c8e3ebe3acdcb427b8ec2cc",
+      "disposition": "current downstream orchestration",
+      "owners_or_reports": [
+        "INTEGRATION_REPORT.md"
+      ]
+    },
+    {
+      "source": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md",
+      "sha256": "bce8df66ea98baf2aafd35be67bc3c1e11e16383745176b8a26bdf8db9f01fd0",
+      "disposition": "latest explicit party/recruiting clarification",
+      "owners_or_reports": [
+        "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+        "CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md"
+      ]
+    },
+    {
+      "source": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ECONOMY.md",
+      "sha256": "3f56d4381edd21177d5eaeddc9ec4e2f4ae6544b93f2e667e8d9ae8c813ce210",
+      "disposition": "all supplied economic decisions retained; mage normalized to protected maege in current prose only",
+      "owners_or_reports": [
+        "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/MELEE_WEAPON_BASE_PRICES.md",
+        "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ENCHANTING_AINETH.md"
+      ]
+    },
+    {
+      "source": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/README.md",
+      "sha256": "442063b2ae44c4998d2391bf2dca658f58f76bf94268f32c0e896e1ff11aa7e2",
+      "disposition": "delivery scope and recovery limitations",
+      "owners_or_reports": [
+        "OMISSIONS.md"
+      ]
+    }
+  ]
+}

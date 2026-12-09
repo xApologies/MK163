@@ -534,3 +534,7 @@ The unchanged RED-TOURNAMENT-RING and RING-CONTINUITY rows still govern storage.
 ## Violet Genesis Robe · additive 010 selection
 
 Kaira completes the first Genesis Robe on Day 1303 after 35 work days across nine windows. She alone has a finished Genesis Robe during Violet. She takes it on VTR-07 (1304–1320) and wears it at the existing Day 1326 royal raeon game, where illi mediates an unresolved prospective bargain. No second robe, completed royal commission or field outcome is selected. [Owning event record](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md) · [010 audit](../CHECKPOINTS/VIOLET_CUMULATIVE_010/INTEGRATION_REPORT.md).
+
+## Book Red Black Realm encounter correction — Live 003
+
+Three author-selected entry/exit pairs are 979/980 (second Blue expedition), 1175/1178 (VTR-03 at G021) and 1310/1313 (VTR-07 node/stratum OPEN). The 41/15/17-day expedition windows, every civil calendar coordinate and all later dates remain fixed. VTR-03 abandons B009 without visiting G054 and ascends from G021 over six days; VTR-07 abandons B053 and ascends over seven days without an asserted target arrival. Its 1304/1320 Genesis Robe notes remain. Internal Black Realm content and elapsed time stay OPEN. [Full daily chronology](../CONTINUITY/RED_RUNNING_DAY_LEDGER.md) · [Second-expedition owner](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_BLUE_MINERAL_VAEN_EXPEDITION.md) · [Violet route/phase owners](../BOOKS/RED/ARCS/ARC_006/ARC.md) · [Author source](../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md).

@@ -1,0 +1,25 @@
+proposed_id,name,material,family,craftsmanship
+EQ-SWORD,Standard sword,metal,standard melee,standard
+EQ-SWORD-MC,Standard sword,metal,standard melee,master-crafted
+EQ-WARAXE,Large waraxe,metal,standard melee,standard
+EQ-WARAXE-MC,Large waraxe,metal,standard melee,master-crafted
+EQ-WARMAUL,Large warmaul,metal,standard melee,standard
+EQ-WARMAUL-MC,Large warmaul,metal,standard melee,master-crafted
+EQ-MASSIVE_SWORD,Massive sword,metal,massive melee,standard
+EQ-MASSIVE_SWORD-MC,Massive sword,metal,massive melee,master-crafted
+EQ-MASSIVE_AXE,Massive waraxe,metal,massive melee,standard
+EQ-MASSIVE_AXE-MC,Massive waraxe,metal,massive melee,master-crafted
+EQ-MASSIVE_MAUL,Massive warmaul,metal,massive melee,standard
+EQ-MASSIVE_MAUL-MC,Massive warmaul,metal,massive melee,master-crafted
+EQ-METAL_STAVE,Metal stave,metal,stave,standard
+EQ-METAL_STAVE-MC,Metal stave,metal,stave,master-crafted
+EQ-WOOD_STAVE,Genesis-wood stave,treated Genesis wood,stave,standard
+EQ-WOOD_STAVE-MC,Genesis-wood stave,treated Genesis wood,stave,master-crafted
+EQ-METAL_WAND,Metal wand,metal,wand substrate,standard
+EQ-METAL_WAND-MC,Metal wand,metal,wand substrate,master-crafted
+EQ-WOOD_WAND,Genesis-wood wand,treated Genesis wood,wand substrate,standard
+EQ-WOOD_WAND-MC,Genesis-wood wand,treated Genesis wood,wand substrate,master-crafted
+EQ-SHIELD_SMITH,Conventional blacksmith shield,metal,shield,standard
+EQ-SHIELD_SIGIL,Sigil-grown shield,metal,shield,engineered geometry
+EQ-SHIELD_WOOD,Specialized Genesis-wood shield,treated Genesis wood / optional metal,shield,specialized
+EQ-SHIELD_MASTER,Master-crafted shield,variable,shield,master-crafted

@@ -1,3 +1,25 @@
+# Equipment framework inheritance and Genesis Saturation — Live 003
+
+The reusable [equipment catalogue](https://github.com/xApologies/AERA/blob/7dd28287666adf500b14a098d70c4e76a8b468f3/L2/EQUIPMENT/data/EQUIPMENT_MASTER.csv) and [complete framework](https://github.com/xApologies/AERA/blob/7dd28287666adf500b14a098d70c4e76a8b468f3/L2/EQUIPMENT/EQUIPMENT_FRAMEWORK.md) are inherited from AERA commit `7dd28287666adf500b14a098d70c4e76a8b468f3`. This is an upstream reference, not a second local equipment or Shaping master. [Verified paths and hashes](../../../CHECKPOINTS/MK163_AERA_LIVE_003/UPSTREAM_REFERENCE.json) identify the reviewed scope; untranscribed upstream material is inherited, not claimed locally recovered in full. The separate [MK163 base prices](../ECONOMY/MELEE_WEAPON_BASE_PRICES.md) supply local economics.
+
+Standard/master-crafted are craftsmanship variants, not ranks or guaranteed power. Swords, large waraxes/warmauls and massive variants are melee weapons. Metal or treated Genesis-wood staves are conventional melee weapons even without magical expression, subject to ordinary handling and active dependencies. Wands are substrates generally sold as functional engineered items, not ordinary melee weapons. Metal rods can be phase-grown; wood is specially treated and hand carved. Precision, balance, materials, geometry, finish and restrained artistry matter where hilt/blade/shaft sigil surfaces are reserved; enchantment-only objects may allow more ornament. No profession is mandated by a melee/ranged/hybrid configuration.
+
+The four shield constructions remain conventional blacksmith metal shell, sigil-grown metal with engineered internal geometry, specialized Genesis wood and master-crafted artisan shield. Simple round or rectangular geometry supports repeatable growth; hollow reinforcement is possible, not guaranteed superior. Metal Manipulation and Thermal Manipulation may assist conventional fabrication, without selecting alloy, thickness, strength, recipe or production time.
+
+Installed bandwidth, operational throughput, energy availability, biological fatigue and equipment Genesis Saturation are distinct. Massive weapons generally devote most installed bandwidth to wieldability: gravitational-load reduction, inertial decoupling and impact recoupling, with optional amplification. Staves devote most bandwidth to Shapings and accommodate more enchantments than wands; wands generally support one Shaping. Standard melee weapons may combine handling and expression functions. Existing approved recipes and their passive/active distinctions below remain unchanged.
+
+**Genesis Saturation** is the inherited qualitative temporary disturbance produced by repeated transduction in an object's Genesis structure. It naturally dissipates; accumulation exceeding dissipation can limit stable expression even while energy remains available. Recovery does not erase inherited identities. Threshold ordering is **massive weapon > stave > other standard weapon > wand**, ordinal only. Shield placement, disturbance per operation, threshold values, dissipation law, failure consequences, passive-function saturation and material dependence remain **OPEN**. No exponential law, percentage, cast count or recovery duration is selected. Ordinary physical strikes need not engage transduction; active effects receive no universal saturation immunity. This equipment term is distinct from the Butterflies application named Saturation.
+
+Persistent expression-sigil activation mechanics remain OPEN; touch or field interruption are illustrations. Supported intrinsic identities can operate through compatible [Genesis Coupling](https://github.com/xApologies/AERA/blob/7dd28287666adf500b14a098d70c4e76a8b468f3/L2/ENCHANTING/05_GENESIS_COUPLING.md) without casting a separate Shaping or knowing its geometry. Passive properties need not be activated. Supply/control and the four existing enchantment configurations remain distinct; no basin lock, fatigue or prohibition is bypassed. Fireball stays colloquial, not a new entry. No new equipment acquisition or completed sigil engineering follows for Kaira.
+
+[Source framework](../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/AERA/EQUIPMENT_FRAMEWORK.md) · [Local economics](../ECONOMY/MELEE_WEAPON_BASE_PRICES.md) · [Full integration audit](../../../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md)
+
+---
+
+## Previous record — retained in its historical and nonconflicting scope
+
+Only the explicit Live 003 selections above supersede the stated earlier wording. All unrelated detail, prior transactions and source evidence remain.
+
 # Standard enhanced-weapon functions and crystal inputs — 2026-12-06
 
 The massive sword, axe and maul share the selected standard recipes. [Unenchanted base prices](../ECONOMY/MELEE_WEAPON_BASE_PRICES.md) are 495 ELN each; this does not fix a complete enhanced weapon quote. Three passive functions and optional active amplification remain separate:

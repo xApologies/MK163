@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "baseline": "697941e4e34eeebcd1f8786e89b9cf73c47ada38",
+  "AERA_commit": "7dd28287666adf500b14a098d70c4e76a8b468f3",
+  "mode": "working_tree",
+  "checks_run": 4274,
+  "failed_checks": [],
+  "price_rows": 24,
+  "Red_days": 1638,
+  "changed_Red_days": 39,
+  "Violet_rows": 267,
+  "changed_Violet_days": 32,
+  "Orange_absolute_dates_changed": 0,
+  "scope": "Full supplied handoff scope with explicit recovery/engineering limits; not literal transcript completeness"
+}

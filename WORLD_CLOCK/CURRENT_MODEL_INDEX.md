@@ -1,3 +1,19 @@
+# Live 003 — equipment inheritance, Red encounters and Orange Blue macro
+
+Inherit the 24-entry reusable equipment framework from AERA commit `7dd28287666adf500b14a098d70c4e76a8b468f3` with [pinned source verification](../CHECKPOINTS/MK163_AERA_LIVE_003/UPSTREAM_REFERENCE.json). MK163 applies the complete [ELN base schedule](L2_WORLD_CIVILIZATION/ECONOMY/MELEE_WEAPON_BASE_PRICES.md): standard/master-crafted are craftsmanship, not ranks; enchanting and expressions are additional. Preserve historical contracts, armor, Card/Binding prices, crystal retail/buyback and routine service. Saturation is qualitative and ordinal; unresolved engineering stays OPEN. No upstream mathematical repository is modified.
+
+Book Red's three selected Black Realm encounters change only the prescribed expedition phases: Blue second expedition entry/exit 979/980; VTR-03 1175/1178 at G021 with six-day ascent; VTR-07 1310/1313 with seven-day ascent and portal node/stratum OPEN. The 39 affected day events preserve every calendar coordinate, all unaffected rows and robe annotations. Prior B009/B053 itineraries are planned history, not achieved targets.
+
+Book Orange Green remains closed at the palace shrug; Green evidence, Day 1801, certifications and D06 timing are unchanged. Blue's recovered continuation remains macro-only, with no new absolute days or testimony. Kaira checks the City 52 storefront with its manager, overhears a new four-person vaelum recruiting and joins as Blue Support for fun while illi performs royal duties. The crystal/Dust discussion is the frontier; no objective, destination, outcome or Black portal is selected. Existing Amplification allocation is a verified author-selected plan, not manufacture success. Unverified recovered adoption, expansion, production and other summaries remain pending; current staffing stays 20.
+
+[Full integration, coverage and OPEN items](../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md) · [Book Red daily owner](../CONTINUITY/RED_RUNNING_DAY_LEDGER.md) · [Book Orange Blue relative owner](../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md)
+
+---
+
+## Previous record — retained in its historical and nonconflicting scope
+
+Only the explicit Live 003 selections above supersede the stated earlier wording. All unrelated detail, prior transactions and source evidence remain.
+
 # Equipment and economy checkpoint · 2026-12-06
 
 MK163 now uses selected Rank 1–5 Shaping Card/personal Binding prices, revised conventional weapon/leather benchmarks, 40% independent R–V crystal buyback, seven approved equipment crystal recipes and reusable prepared-sigil enchanting. Service of 100–200 ELN is approved; 150 ELN and the reduced lighter-robe recipe remain working benchmarks/proposals. Crystal subtotals exclude unpriced inputs; historical Yellow contracts, access-Card 600-ELN scope and final robe tariffs remain OPEN. No dated transaction, story day or calendar changes.

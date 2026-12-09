@@ -1,0 +1,145 @@
+{
+  "scope": "Live 003 Book Orange integration",
+  "upstream_aera_commit": "7dd28287666adf500b14a098d70c4e76a8b468f3",
+  "repository_baseline": "697941e4e34eeebcd1f8786e89b9cf73c47ada38",
+  "topics": [
+    {
+      "id": "OR-01",
+      "topic": "Completed Green 004 and all supplied witness detail",
+      "status": "verified_existing_unchanged",
+      "owner": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md",
+      "audit": "All 17 Green-reference checks match; no added clue or overwritten testimony."
+    },
+    {
+      "id": "OR-02",
+      "topic": "Primary cluster 52, 70, 49, 69, 50; City 52 dungeon choice; King facepalm",
+      "status": "recovered_author_decision",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "audit": "Source reports December 5 16:57:43Z; timestamp is provenance, not a narrative date or verbatim dialogue."
+    },
+    {
+      "id": "OR-03",
+      "topic": "Royal caravan 21 → 46 → 49 → 52; three days; public audit; embedded agents",
+      "status": "recovered_author_decision",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "audit": "Source reports 17:00:24Z. Relative journey only; no fabricated hours or transport mechanism."
+    },
+    {
+      "id": "OR-04",
+      "topic": "Three parallel tracks: investigation, Amplification development, independent delving",
+      "status": "recovered_author_decision",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "audit": "Source reports 17:19:44Z. No manufacture success, mastered system or completed expedition inferred."
+    },
+    {
+      "id": "OR-05",
+      "topic": "City 52 Crown Accord storefront-manager check and recruiting encounter",
+      "status": "explicit_latest_author_decision",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "audit": "Checks enterprise, overhears group, joins for fun while illi has royal duties; not deliberate employment search."
+    },
+    {
+      "id": "OR-06",
+      "topic": "New four-person vaelum plus Kaira fifth",
+      "status": "explicit_latest_author_decision",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "audit": "Orange Guardian leader, Yellow Offensive, Orange Offensive, Orange Helkir, Blue Support Kaira; no names or permanent membership."
+    },
+    {
+      "id": "OR-07",
+      "topic": "Yellow crystals/Genesis dust discussion writing frontier",
+      "status": "explicit_latest_author_decision",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "audit": "No new objective, destination, departure, outcome, Black portal or dialogue."
+    },
+    {
+      "id": "OR-08",
+      "topic": "City/domain/dungeon distinctions and author-only cartel knowledge",
+      "status": "verified_existing_preserved",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "audit": "City 52 Green political/B3 Blue; City 46 Green capital/V2; City 44 D06 Blue Domain G 03/Green rank. No new domain assignments or automatic Crown knowledge."
+    },
+    {
+      "id": "OR-09",
+      "topic": "Council Green/Blue authorization and City 52/44 foothold formulation",
+      "status": "recovery_summary_pending_verification",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-recovery-verification-limits",
+      "audit": "Broader Crown investigation already established; exact council formulation and dialogue not recovered."
+    },
+    {
+      "id": "OR-10",
+      "topic": "Secondary cluster 37, 67, 66, 35; Violet District residence; municipal/White-nobility/six-house order",
+      "status": "recovery_summary_pending_verification",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-recovery-verification-limits",
+      "audit": "Preserve full detail without selecting residence, completed interview order, testimony or guilt."
+    },
+    {
+      "id": "OR-11",
+      "topic": "Robe adoption 60–70% of Transductionists, four-to-eight smith expansion, 24 staff, 72/month",
+      "status": "recovery_summary_pending_verification",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-recovery-verification-limits",
+      "audit": "No adoption or production promotion; current 4+8+8=20 remains. Population qualifier retained."
+    },
+    {
+      "id": "OR-12",
+      "topic": "Amplification A O+G/B R/C Y+B/D V",
+      "status": "verified_existing_author_plan",
+      "owner": "WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md",
+      "audit": "Exact existing plan and original 02_GENESIS_SYSTEMS independently checked. Retain planning; no new catalogue IDs, engineering closure or outcome."
+    },
+    {
+      "id": "OR-13",
+      "topic": "Existing Absorption Shield/Genesis Beam/CSR Flight",
+      "status": "verified_existing_historical_scope",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "audit": "Existing Cardsmithing and Kaira ending-state records support list; no new possessions or recipes."
+    },
+    {
+      "id": "OR-14",
+      "topic": "Enterprise visit versus completed Green City 21 no-Registry check",
+      "status": "scoped_addition",
+      "owner": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "audit": "New City 52 Blue visit differs from prior City 21 Green return sequence; previous staffing/capacity/transactions preserved."
+    },
+    {
+      "id": "OR-15",
+      "topic": "Relative continuity only",
+      "status": "derived_navigation",
+      "owner": "CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "audit": "Seven relative records, no absolute dates; all existing Orange daily rows unchanged."
+    },
+    {
+      "id": "OR-16",
+      "topic": "ARC 005 contract and source boundaries",
+      "status": "scoped_addition",
+      "owner": "BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "audit": "All eight contract elements present; complete preceding contract retained as history."
+    },
+    {
+      "id": "OR-17",
+      "topic": "Unrelated canon and source fidelity",
+      "status": "preservation",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "audit": "Complete prior macro and enterprise text retained; nine protected owners unchanged including Green 004, D06, 54/77/80, Yellow dependency and system plan."
+    }
+  ],
+  "known_scope_limits": [
+    "Recovery is not a complete literal conversation transcript.",
+    "Council exact formulation, secondary cluster, residence, audit order, adoption and expansion/production figures await stronger source evidence.",
+    "No new expedition objective, destination, departure, outcome or Black portal."
+  ],
+  "conflicts": [],
+  "source_root": "PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/",
+  "source_paths": [
+    "Executable.md",
+    "Book_Orange/Executable.md",
+    "Book_Orange/BLUE_RECOVERY.md",
+    "Book_Orange/GREEN_CONTINUITY.md",
+    "MK163/INTEGRATION.md",
+    "MK163/ORANGE_DELTA.md"
+  ],
+  "validator": "CHECKPOINTS/MK163_AERA_LIVE_003/validate_orange.py",
+  "preservation_baseline": "Git commit 697941e4e34eeebcd1f8786e89b9cf73c47ada38; no external scratch artifacts required",
+  "reconciliation": "CHECKPOINTS/MK163_AERA_LIVE_003/ORANGE_RECONCILIATION.md",
+  "validation": "CHECKPOINTS/MK163_AERA_LIVE_003/ORANGE_VALIDATION.json"
+}

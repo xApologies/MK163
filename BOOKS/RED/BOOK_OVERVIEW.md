@@ -96,3 +96,9 @@ Arc 2 ends with the first robe reveal; Arc 3 contains the robe movement and firs
 ## Violet Genesis Robe · additive 010 selection
 
 Kaira completes the first Genesis Robe on Day 1303 after 35 work days across nine windows. She alone has a finished Genesis Robe during Violet. She takes it on VTR-07 (1304–1320) and wears it at the existing Day 1326 royal raeon game, where illi mediates an unresolved prospective bargain. No second robe, completed royal commission or field outcome is selected. [Owning event record](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md) · [010 audit](../../CHECKPOINTS/VIOLET_CUMULATIVE_010/INTEGRATION_REPORT.md).
+
+## Three selected Black Realm encounters — Live 003
+
+Book Red now selects three portal entry/exit pairs without shifting any day: **979/980** in the 41-day second Blue expedition; **1175/1178** at G021 within VTR-03's 15-day window; and **1310/1313** at an OPEN node/stratum within VTR-07's 17-day window. VTR-03 returns from G021 over six ascent days and does not visit G054/B009. VTR-07 returns over seven ascent days; B053 is an abandoned planned objective, and arrival there is not asserted. Both current route owners preserve their original planned graphs as history. Kaira's 1304/1320 Genesis Robe annotations and all later events remain.
+
+The [second Blue expedition](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_BLUE_MINERAL_VAEN_EXPEDITION.md), [Violet arc](ARCS/ARC_006/ARC.md) and [daily ledger](../../CONTINUITY/RED_RUNNING_DAY_LEDGER.md) own the full selected phases. Internal Black Realm content, resources, combat, exact portal times and elapsed time remain OPEN. White Realm ledger dates are not measured Black Realm durations. These are outlines, not drafted scenes or newly granted abilities. [Author decisions](../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md).
