@@ -1,10 +1,10 @@
 <a id="blue-arc-current"></a>
 
-# Book Orange Blue — Live 003 recovered continuation and author clarification
+# Book Orange Blue — Live 003 continuation and confirmed recovery decisions
 
 **Status:** cumulative macro outline and source recovery, not drafted prose or a literal complete conversation transcript. Green remains closed at the City 21 palace shrug. Blue now continues through Kaira joining a new five-person vaelum and the **Yellow-crystal / Genesis-dust discussion**, where writing resumes after the equipment/economy workshop. No new absolute narrative dates, daily-ledger rows, expedition objective, destination, departure, outcome or Black portal are selected.
 
-The [latest author clarification](../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md) controls the new group's composition and Kaira's reason for joining. [Blue recovery](../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/BLUE_RECOVERY.md) distinguishes recovered author decisions from prior assistant summaries. Those recovery limits remain explicit below; no missing dialogue or testimony is reconstructed. [Integration and audit](../../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md).
+The [Live 003 clarification](../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md) controls the new group's composition and Kaira's reason for joining. The [December 9 author confirmation](../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md) now selects the six previously pending cluster, residence, investigation-order, adoption, workforce and production-target details below. [Blue recovery](../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/BLUE_RECOVERY.md) retains its original evidentiary status; remaining limits are explicit and no missing dialogue or testimony is reconstructed. [Live 003 audit](../../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md) · [Scoped confirmation audit](../../CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md).
 
 ## Recovered author decisions — continuation after Green
 
@@ -16,9 +16,24 @@ The recovery identifies author decisions dated **December 5, 16:57:43Z** for the
 
 Keep political domains, urban districts and dungeon ranks separate. The [current geographic crosswalk](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) places **City 52 in the Green political domain with B3, a Blue-ranked dungeon**, and **City 46 at the Green capital with V2, a Violet-ranked dungeon**. City 44's existing dungeon reference remains **D06 / Blue Domain G03, Green-ranked**. The recovered theater/cluster wording does not reassign cities or infer unverified political boundaries for other cluster members. City 67's cartel base, mountain-pass expansion into Blue and absence of Violet operations remain author knowledge, not automatic Crown or character knowledge.
 
+## Confirmed Blue investigation, residence and enterprise
+
+The secondary investigative cluster is **Cities 37, 67, 66 and 35**. **Kaira and illi establish residence in City 52's Violet District**. illi begins with **municipal records and White nobility before proceeding to the six landed noble houses**. These are now author-confirmed decisions, not pending recovery claims. They select no address, property terms, exact dialogue, investigative finding, guilt or absolute narrative date; the cluster does not itself establish visits or reveal the City 67 base to characters.
+
+Approximately **60–70% of Transductionists in City 52 have adopted Chainmail Robes**. This is a City 52 Transductionist adoption estimate, not a percentage of the whole population or a new sales calculation. During Book Orange's Blue Arc, **Kaira expands the City 52 operation from four to eight blacksmiths**. The resulting enterprise targets **72 Chainmail Robes per accounting month**:
+
+| Location | Blacksmiths after the Blue expansion | Robes targeted per accounting month |
+| --- | --- | --- |
+| City 52 | 8 | 24 |
+| City 40 | 8 | 24 |
+| City 21 | 8 | 24 |
+| Total | 24 | 72 |
+
+These are **production targets**, not actual sales, accepted deliveries, revenue or profit. No accounting-month duration, hiring terms, wages or financial result is added. The earlier **City 52 / 4, City 40 / 8, City 21 / 8 = 20** workforce remains valid **before the Blue Arc expansion**. Earlier City 52 12/month capacity, City 21 eight-per-ten-day cycle and City 40 monthly 24 / combined 60 extrapolations retain their original historical scope; they do not replace the new explicit enterprise targets or establish realized output. Detailed timing within Blue remains unassigned, and these confirmations do not advance the writing frontier.
+
 ## City 52 storefront visit and the new vaelum — explicitly confirmed
 
-Kaira returns to her first independent city and original Chainmail Robe enterprise. At **City 52's Crown Accord Registry**, she checks her **Chainmail Robe storefront with its manager**. While there, she overhears a group recruiting and joins **for fun while illi performs royal duties**. She did not visit the Registry to deliberately seek employment. No manager name, new lease, staffing change, payment or sales result is supplied.
+Kaira returns to her first independent city and original Chainmail Robe enterprise. At **City 52's Crown Accord Registry**, she checks her **Chainmail Robe storefront with its manager**. While there, she overhears a group recruiting and joins **for fun while illi performs royal duties**. She did not visit the Registry to deliberately seek employment. No manager name, new lease, payment or sales result is supplied. The confirmed Blue staffing expansion is not assigned an exact time relative to this visit.
 
 The group is **new** and comprises four other people before Kaira joins:
 
@@ -42,19 +57,19 @@ The recovery's existing-Card list—**Absorption Shield, Genesis Beam and CSR Fl
 
 <a id="blue-recovery-verification-limits"></a>
 
-## Complete recovery-status record — preserve without unverified promotion
+## Complete recovery-status record — confirmed selections and remaining limits
 
-The source is a cumulative recovery checkpoint, not a literal transcript. The following details remain available in full, with authority differentiated rather than silently converted into current events or production figures.
+The source is a cumulative recovery checkpoint, not a literal transcript. The six December 9 confirmations explicitly supersede their former pending-verification status, while original Live 003 sources and audit receipts remain historical evidence. The following table records the current treatment without promoting unrelated recovery claims or inventing events and financial results.
 
 | Recovered detail | Source status and current treatment |
 | --- | --- |
 | A royal council expands the investigation after the palace shrug; the King authorizes Green and Blue theaters with City 52 and City 44 footholds | Recovered summary; exact council dialogue unavailable. The broader continuing Crown investigation is already established, but this precise council/foothold formulation is retained pending source verification. It does not replace the direct recovered cluster, route and public-audit selections above or change political geography. |
-| Secondary investigation cluster Cities 37, 67, 66 and 35 | Earlier recovery summary, not one of the identified direct-author excerpts. Preserve as a pending-verification secondary cluster, without selecting visits, discovered guilt or character knowledge of the City 67 base. |
-| City 52 Violet District residence | Prior assistant outline at 17:23:34Z; pending verification. No current residence, address, acquisition or relocation event is selected from it. |
-| Municipal books and White nobility first, then six landed houses | Prior assistant/recovery sequence; pending verification. Do not invent audit findings, testimony, a completed interview order or six guilty houses. |
-| Approximately 60–70% Chainmail Robe adoption among Transductionists, not the whole population | Prior assistant recovery, unverified. Retain that exact population distinction and range as a recovery claim; no adoption statistic is promoted. |
-| Four additional City 52 smiths, increasing 4 → 8; City 40 and City 21 each eight; combined 24 | Prior assistant recovery, unverified. Current selected staffing remains **City 52 / 4, City 40 / 8, City 21 / 8 = 20**, with no new hires or expansion event. The recovered proposed 24 is not silently substituted for current canon. |
-| Target 72 robes per month | Prior recovery summary requiring production-source verification. No verified source was found establishing it. City 52's selected 12/month capacity and City 21's eight per ten-day cycle remain; City 40 monthly 24 and combined 60 remain prior extrapolations, not guaranteed sales. No revenue, wage or price is inferred here. |
+| Secondary investigation cluster Cities 37, 67, 66 and 35 | **Author-confirmed December 9.** The former recovery-only status is superseded. No visit, discovered guilt or character knowledge of the City 67 base is inferred. |
+| Kaira and illi establish residence in City 52's Violet District | **Author-confirmed December 9**, superseding the pending status of the prior assistant outline at 17:23:34Z. Address, property terms and absolute timing remain unselected. |
+| illi begins with municipal records and White nobility, then proceeds to the six landed noble houses | **Author-confirmed December 9.** This investigation sequence is selected; findings, testimony, dialogue and guilt are not invented. |
+| Approximately 60–70% Chainmail Robe adoption among Transductionists in City 52 | **Author-confirmed December 9.** Preserve both the City 52 location and Transductionist population qualifier; this is not a whole-population statistic or a sales/revenue result. |
+| Kaira expands City 52 smiths 4 → 8 during Blue; City 40 and City 21 each eight; combined 24 | **Author-confirmed December 9.** The current post-expansion workforce is **8 + 8 + 8 = 24**. The earlier **4 + 8 + 8 = 20** remains valid before this Blue expansion, without a new absolute date or hiring terms. |
+| Each of Cities 52, 40 and 21 targets 24 robes per accounting month; combined target 72 | **Author-confirmed December 9.** Targets do not establish actual sales, accepted deliveries, revenue or profit. Earlier capacity statements and extrapolations retain their historical scope; no accounting-month duration, wage, price or realized output is inferred. |
 | Four-Card allocation A Orange+Green, B Red, C Yellow+Blue, D Violet | Recovered assistant configuration independently matches the earlier author-selected Genesis Systems plan linked above. The allocation is verified as planning only; topology, successful manufacture, performance and mastery remain OPEN. |
 | Existing Absorption Shield, Genesis Beam and CSR Flight Cards | Prior summary agrees with separately established Card/character records linked above. Preserve those records and their historical implementation scope; no new Card is manufactured in this checkpoint. |
 | Orange Guardian leader, Yellow Offensive, Orange Offensive, Orange Helkir, with Kaira Blue Support | Originally recovered summary; **now explicitly confirmed** by ORANGE_DELTA.md as four new group members plus Kaira fifth, with the City 52 storefront/recruiting context and joining for fun. No further party identity or outcome is added. |

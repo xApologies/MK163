@@ -1,16 +1,29 @@
-# Book Orange Blue — City 52 storefront check, Live 003
+# Book Orange Blue — author-confirmed enterprise expansion
 
-The [current Blue macro](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) records the author-confirmed City 52 Crown Accord Registry visit: Kaira checks her Chainmail Robe storefront with its manager, overhears a new group recruiting, and joins for fun while illi performs royal duties. The full party and frontier belong to that narrative owner. This is not a deliberate employment search and establishes no new shop manager name, payment, lease, sales figure or production expansion.
+The [author confirmation](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md) establishes the following Book Orange Blue Arc transition. **Kaira expands City 52 from four to eight blacksmiths**; City 40 and City 21 retain eight each. The post-expansion enterprise has **24 blacksmiths**, with a combined target of **72 Chainmail Robes per accounting month**.
 
-**Existing staffing remains City 52 / four, City 40 / eight and City 21 / eight = twenty employed smiths.** The recovered assistant-summary proposals for City 52 four-to-eight expansion, combined twenty-four, 72 robes/month and 60–70% Transductionist adoption remain [explicitly pending verification](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-recovery-verification-limits), not current enterprise figures. Existing selected capacities and historical transactions below are preserved.
+| Location | Blacksmiths after expansion | Production target per accounting month |
+| --- | ---: | ---: |
+| City 52 | 8 | 24 |
+| City 40 | 8 | 24 |
+| City 21 | 8 | 24 |
+| **Total** | **24** | **72** |
 
-The Green 004 statement that Kaira makes no separate Registry check concerns the earlier **City 21 workshop-before-palace** sequence. The new, later **City 52 Blue-arc storefront visit** does not rewrite that completed Green event. [Exact latest clarification](../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md).
+These are production targets, not actual sales, accepted deliveries, revenue or profit. No new wage, contract, price, hiring dialogue, exact expansion date or realized production result is selected. The historical **20-blacksmith workforce — City 52 / four, City 40 / eight, City 21 / eight — remains valid before the Blue Arc expansion**. Initial City 52 capacity of 12/month and City 21's eight-per-ten-day-cycle record retain their original chronological scope; the new targets do not rewrite earlier output, shorten the calendar or establish a universal manufacturing rate.
+
+Approximately **60–70% of Transductionists in City 52 have adopted Chainmail Robes**. This author-confirmed adoption range concerns that professional population, not all residents or all cities. It does not quantify originals versus copies, cumulative units, current-period deliveries or enterprise revenue.
+
+The [current Blue macro](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) also confirms the secondary investigative cluster **Cities 37, 67, 66 and 35**, **Kaira and illi's residence in City 52's Violet District**, and **illi beginning with municipal records and White nobility before the six landed noble houses**. No investigative findings, guilt, exact dates, new witness testimony or dialogue follow. Residence does not imply sale or surrender of an existing home, ownership, rent or an address.
+
+The previously confirmed City 52 Crown Accord Registry visit remains: Kaira checks her Chainmail Robe storefront with its manager, overhears a new four-person group recruiting, and joins for fun while illi performs royal duties. That visit itself does not establish the exact timing of expansion. The party composition and Yellow-crystal/Genesis-dust discussion frontier remain unchanged, with no new expedition outcome. The Green 004 no-separate-Registry-check statement still describes the earlier **City 21 workshop-before-palace** sequence.
+
+[Current enterprise economics](../../L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md#enterprise-and-special-contract-preservation) · [Six scoped supersessions and validation](../../../CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md). The original Live 003 source, pending-verification audit and receipts remain immutable evidence of the earlier state; the six confirmed facts are no longer pending in current canon. Council/foothold wording and unrelated engineering or narrative questions remain OPEN.
 
 ---
 
-## Retained enterprise history and current staffing authority
+## Retained pre-expansion enterprise history
 
-All prior records follow intact. The new visit adds no change to their staffing, production-capacity, pricing or dated-transaction decisions.
+The records below remain valid in their original Book Red, Green and pre-Blue-expansion scopes. Their twenty-worker state is historical before the selected City 52 expansion, not the post-expansion workforce. Prior transactions, prices and dated production facts are unchanged.
 
 # Green 004 character and economic continuity
 

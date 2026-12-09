@@ -2,7 +2,7 @@
 
 ## Arc identity
 
-Stable ID: MK163-ORANGE-ARC-005. Book: Orange. Working title: Blue. Current continuation: Live 003.
+Stable ID: MK163-ORANGE-ARC-005. Book: Orange. Working title: Blue. Current continuation: Live 003 with the December 9 scoped author confirmation.
 
 ## Narrative objective
 
@@ -20,6 +20,10 @@ Crown investigation, research/fabrication/testing and independent delving procee
 
 The [complete current Blue macro](../../BOOK_MACRO_OUTLINE.md#blue-arc-current) owns the full recovered primary cluster, City 52 choice/King's facepalm, three-day City 21 → 46 → 49 → 52 royal-caravan route and public audit/embedded agents. Recovery timestamps are not narrative dates. The [relative continuity view](../../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) adds no absolute day.
 
+The author confirms the **secondary cluster Cities 37, 67, 66 and 35**, **Kaira and illi establishing residence in City 52's Violet District**, and illi beginning with **municipal records and White nobility before the six landed noble houses**. This selects no dialogue, investigative finding, guilt or new character knowledge of the City 67 base.
+
+Approximately **60–70% of City 52 Transductionists have adopted Chainmail Robes**. During Blue, Kaira expands City 52 from **four to eight blacksmiths**. Cities **52, 40 and 21 each have eight smiths and a production target of 24 robes per accounting month**: **24 smiths and 72 robes targeted in total**. Targets are not actual sales, accepted deliveries, revenue or profit. The earlier **4 + 8 + 8 = 20** workforce remains historical canon before this expansion; no absolute date, hiring terms or accounting-month duration is assigned.
+
 At City 52's Crown Accord Registry, Kaira checks her Chainmail Robe storefront with its manager, overhears recruiting, and joins a **new four-person vaelum as its fifth member** for fun while illi performs royal duties. The new party has an **Orange Guardian leader, Yellow Offensive Specialist, Orange Offensive Specialist, Orange Helkir and Kaira as Blue Support**. No member names, deliberate job search, permanent-membership decision or manufacturing success is selected.
 
 ## Exit state and current writing position
@@ -28,11 +32,11 @@ Resume at the **Yellow-crystal / Genesis-dust discussion** following the equipme
 
 ## Dependencies
 
-[Preceding Green arc](../ARC_004/ARC.md) · [Preserved Green evidence](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Existing system planning](../../../../WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md) · [Geographic crosswalk](../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) · [Source/recovery limits](../../BOOK_MACRO_OUTLINE.md#blue-recovery-verification-limits) · [Live 003 audit](../../../../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md).
+[Preceding Green arc](../ARC_004/ARC.md) · [Preserved Green evidence](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) · [Existing system planning](../../../../WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md) · [Geographic crosswalk](../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) · [Source/recovery limits](../../BOOK_MACRO_OUTLINE.md#blue-recovery-verification-limits) · [Live 003 audit](../../../../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md) · [Author-confirmation audit](../../../../CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md).
 
 ## Status
 
-Macro outline and scoped recovery. No chapters, prose, exact dialogue or new absolute dates. The [explicit latest clarification](../../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md) governs recruitment; the complete macro separately marks assistant-only residence, interview-order, staffing, adoption and production claims pending verification. Current staffing remains twenty, not twenty-four.
+Macro outline and scoped recovery. No chapters, prose, exact dialogue or new absolute dates. The [Live 003 clarification](../../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md) governs recruitment. The [December 9 author directive](../../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md) confirms the six cluster, residence, investigation-order, adoption, expansion and production-target decisions; they are no longer pending verification. The unrelated precise council/foothold formulation remains pending, engineering gaps remain OPEN and the Yellow-crystal / Genesis-dust discussion remains the frontier.
 
 ---
 

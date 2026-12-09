@@ -1,0 +1,13 @@
+{
+  "source_kind": "Direct author message in this chat; transcribed to UTF-8 Markdown with display whitespace normalized",
+  "received_date": "2026-12-09",
+  "narrative_date_assigned": false,
+  "baseline": "9b15878882bfffdcd4722c89b51c4424bd37ecc5",
+  "files": [
+    {
+      "path": "PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md",
+      "sha256": "8948562db56255f4436f1661695c1270b6c3c56488d488c4a77ec1f2328162c6",
+      "size_bytes": 3305
+    }
+  ]
+}

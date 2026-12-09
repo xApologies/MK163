@@ -234,3 +234,6 @@ CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/*.json text eol=lf
 
 # Preserve exact cumulative Live 003 workshop sources.
 PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/** -text -whitespace
+
+# Preserve the scoped direct-author confirmation text.
+PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md -text -whitespace

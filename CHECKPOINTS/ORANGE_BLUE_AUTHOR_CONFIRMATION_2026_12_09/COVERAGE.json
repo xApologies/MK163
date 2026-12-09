@@ -1,0 +1,104 @@
+{
+  "authority": "PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md",
+  "baseline": "9b15878882bfffdcd4722c89b51c4424bd37ecc5",
+  "facts": [
+    {
+      "id": "OBC-01",
+      "topic": "Secondary investigative cluster",
+      "confirmed": "Cities 37, 67, 66 and 35",
+      "prior_status": "Prior recovery summary pending verification",
+      "current_status": "AUTHOR_CONFIRMED",
+      "owners": [
+        "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+        "BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+        "CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+        "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md"
+      ],
+      "limits": "No visit, finding, guilt or automatic character knowledge of the City 67 base is selected."
+    },
+    {
+      "id": "OBC-02",
+      "topic": "City 52 residence",
+      "confirmed": "Kaira and illi establish residence in the Violet District",
+      "prior_status": "Prior assistant outline pending verification",
+      "current_status": "AUTHOR_CONFIRMED",
+      "owners": [
+        "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+        "BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+        "CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+        "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md"
+      ],
+      "limits": "No absolute date, ownership, address, rent or surrender of another home is selected."
+    },
+    {
+      "id": "OBC-03",
+      "topic": "Investigative sequence",
+      "confirmed": "illi begins with municipal records and White nobility, then the six landed noble houses",
+      "prior_status": "Prior assistant/recovery sequence pending verification",
+      "current_status": "AUTHOR_CONFIRMED",
+      "owners": [
+        "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+        "BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+        "CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+        "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md"
+      ],
+      "limits": "No interview dialogue, testimony, finding, completed result or guilt is invented."
+    },
+    {
+      "id": "OBC-04",
+      "topic": "City 52 robe adoption",
+      "confirmed": "Approximately 60–70% of Transductionists in City 52 have adopted Chainmail Robes",
+      "prior_status": "Prior adoption estimate pending verification",
+      "current_status": "AUTHOR_CONFIRMED",
+      "owners": [
+        "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+        "BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+        "CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+        "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+        "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md"
+      ],
+      "limits": "Professional population in City 52 only; no selected original/copy split or inference of sales/revenue."
+    },
+    {
+      "id": "OBC-05",
+      "topic": "Blue Arc workforce expansion",
+      "confirmed": "City 52 expands from four to eight blacksmiths; City 40/City 21 remain eight each; total24",
+      "prior_status": "Expansion24 pending; pre-expansion20 retained as then-current",
+      "current_status": "AUTHOR_CONFIRMED",
+      "owners": [
+        "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+        "BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+        "CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+        "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+        "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md"
+      ],
+      "limits": "The historical4/8/8=20 workforce remains valid before expansion. No new absolute day or wage."
+    },
+    {
+      "id": "OBC-06",
+      "topic": "Production target",
+      "confirmed": "Cities52/40/21 each target24 Chainmail Robes per accounting month; combined72",
+      "prior_status": "72/month recovery claim pending; prior capacities/extrapolations preserved",
+      "current_status": "AUTHOR_CONFIRMED",
+      "owners": [
+        "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+        "BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+        "CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+        "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+        "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md"
+      ],
+      "limits": "Targets do not establish actual sales, accepted deliveries, revenue or profit. Earlier output remains in original scope."
+    }
+  ],
+  "navigation": [
+    "AGENTS.md",
+    "README.md",
+    "WORLD_CLOCK/CURRENT_MODEL_INDEX.md"
+  ],
+  "unrelated_pending": [
+    "Precise council/foothold formulation",
+    "Amplification engineering completion",
+    "Unselected narrative details and outcomes",
+    "Existing Yellow restoration/Binding dependency"
+  ]
+}

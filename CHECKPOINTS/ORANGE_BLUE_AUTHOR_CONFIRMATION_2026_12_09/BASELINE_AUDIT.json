@@ -1,0 +1,18 @@
+{
+  "repository": "xApologies/MK163",
+  "branch": "main",
+  "baseline": "9b15878882bfffdcd4722c89b51c4424bd37ecc5",
+  "initial_status": "?? _art/",
+  "external_repositories": {
+    "AERA": {
+      "root": "C:/Users/rando/_AERA",
+      "head": "7dd28287666adf500b14a098d70c4e76a8b468f3",
+      "status": ""
+    },
+    "MK-ULTRA": {
+      "root": "C:/Users/rando/MK-ULTRA",
+      "head": "d2f69832aaedb3de1d3698ae38165db8dc19af83",
+      "status": "?? _work/"
+    }
+  }
+}

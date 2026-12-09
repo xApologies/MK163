@@ -1,0 +1,1735 @@
+{
+  "status": "PASS",
+  "repository": "xApologies/MK163",
+  "baseline": "9b15878882bfffdcd4722c89b51c4424bd37ecc5",
+  "mode": "working_tree",
+  "checks_passed": 416,
+  "checks_failed": 0,
+  "expected_changed_files": 18,
+  "confirmed_decisions": 6,
+  "cities": {
+    "52": {
+      "blacksmiths": 8,
+      "monthly_target": 24
+    },
+    "40": {
+      "blacksmiths": 8,
+      "monthly_target": 24
+    },
+    "21": {
+      "blacksmiths": 8,
+      "monthly_target": 24
+    }
+  },
+  "totals": {
+    "blacksmiths": 24,
+    "monthly_target": 72
+  },
+  "production_targets_are_not_financial_results": true,
+  "details": {
+    "preserved_untracked_art_files": 7,
+    "protected_git_blobs": 108,
+    "local_links_checked": 80,
+    "external_repositories": {
+      "AERA": {
+        "head": "7dd28287666adf500b14a098d70c4e76a8b468f3",
+        "status": "",
+        "unchanged": true
+      },
+      "MK-ULTRA": {
+        "head": "d2f69832aaedb3de1d3698ae38165db8dc19af83",
+        "status": "?? _work/",
+        "unchanged": true
+      }
+    }
+  },
+  "failures": [],
+  "checks": [
+    {
+      "check": "Pinned baseline matches baseline audit",
+      "status": "PASS"
+    },
+    {
+      "check": "Exactly eighteen authorized changed paths",
+      "status": "PASS"
+    },
+    {
+      "check": "Expected paths are unique",
+      "status": "PASS"
+    },
+    {
+      "check": "Unrelated artwork/inbox excluded from expected paths",
+      "status": "PASS"
+    },
+    {
+      "check": "No tracked deletion",
+      "status": "PASS",
+      "deleted": []
+    },
+    {
+      "check": "Exact authorized change set",
+      "status": "PASS",
+      "missing": [],
+      "unexpected": []
+    },
+    {
+      "check": "No unrelated artwork or inbox staged",
+      "status": "PASS"
+    },
+    {
+      "check": "No unrelated staged paths",
+      "status": "PASS",
+      "unexpected": []
+    },
+    {
+      "check": "Protected historical, Red, Green, calendar, engineering and price paths unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/ORANGE/ARCS/ARC_004/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_001/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_001/STONE_HOLLOW_AWAKENING_DETAIL.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_001/WORKSHOP_RECONCILIATION_DELTA.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_002/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_002/SCENE_DEVELOPMENT_BOUNDARIES_AND_CITY_ROUTINES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_002/WORKSHOP_EXPANSION_DELTA.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_003/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_004/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/DUNGEON_ATLAS_002_BRIDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/FIRST_VAELUM_TRIAL_R001_B041.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/FIRST_VAELUM_TRIAL_R001_B041_NODES.csv",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/ROUTE_INDEX.csv",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/ROUTE_NODE_EXPECTATIONS.csv",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/ROUTE_PASSAGES.csv",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/VTR-01.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/VTR-02.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/VTR-03.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/VTR-04.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/VTR-05.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/VTR-06.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/VTR-07.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/VTR-08.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/VTR-09.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/VTR-10.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/TRAINING_ROUTES_005/VTR-11.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/VIOLET_CSR_TRAVERSAL_HANDOFF.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_008.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.csv",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_006/VIOLET_DAILY_LEDGER_009.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_007/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_007/RACE_CHRONOMETERS_AND_STANDINGS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_007/ROUTES/README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_007/ROUTES/b02_stage_two.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_007/ROUTES/b03_qualifier.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_007/ROUTES/blue_domain_v1.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_007/ROUTES/blue_domain_v2.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_007/ROUTES/green_domain_v1.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_007/ROUTES/green_domain_v2.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_007/ROUTES/violet_domain_v1.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_007/ROUTES/violet_domain_v2_royal_final.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_007/TOURNAMENT_RACES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_007/WHITE_DAILY_LEDGER.csv",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/ARCS/ARC_007/WHITE_DAILY_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: BOOKS/RED/BOOK_OVERVIEW.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/BASELINE_AUDIT.json",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/EXPECTED_CHANGES.json",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/OMISSIONS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/OPEN_ITEMS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/ORANGE_COVERAGE.json",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/ORANGE_RECONCILIATION.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/ORANGE_VALIDATION.json",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/PAYLOAD_COVERAGE.json",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/RED_RECONCILIATION.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/RED_REVERSE_DIFF.json",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/RED_VALIDATION.json",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/REVERSE_SEMANTIC_AUDIT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/SEMANTIC_COVERAGE.json",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/STRUCTURAL_VALIDATION.json",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/UPSTREAM_REFERENCE.json",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/VALIDATION.json",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/validate.py",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/validate_orange.py",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CHECKPOINTS/MK163_AERA_LIVE_003/validate_red.py",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CONTINUITY/BOOK_ORANGE_RUNNING_DAY_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/AERA/EQUIPMENT_CATALOGUE.csv",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/AERA/EQUIPMENT_FRAMEWORK.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/AERA/INTEGRATION.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/BLUE_RECOVERY.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/Executable.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/GREEN_CONTINUITY.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DAILY_PATCH.csv",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/DECISIONS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Red/Executable.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Executable.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ECONOMY.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/EQUIPMENT_PRICES.csv",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/INTEGRATION.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/PROVENANCE/Live_002_Executable.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/SOURCE_MANIFEST.json",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/BANKING_AND_MAGE_GLASS_ACCOUNTS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CHROMATIC_INDIVIDUAL_INCOME_SCALE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CHROMATIC_RENTAL_AVERAGES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CARD_CLASS_PRICES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/MATHEMATICS_AND_INTELLECTUAL_PROPERTY.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/MELEE_WEAPON_BASE_PRICES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/PERSONAL_BINDING_RANK_PRICES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/WHITE_DUST_CROWN_POLITICAL_ECONOMY.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/data/EQUIPMENT_BASE_PRICES.csv",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/data/GENESIS_INTERFACE_RANK_PRICES.csv",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ARMOR_MATERIALS_AND_ENHANCEMENT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ENCHANTING_AINETH.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/data/EQUIPMENT_CRYSTAL_RECIPES.csv",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_D06_EXPEDITION.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No unresolved index stage: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_YELLOW_EXPEDITION_AND_BINDING.md",
+      "status": "PASS"
+    },
+    {
+      "check": "All protected indexed Git blobs match baseline",
+      "status": "PASS",
+      "protected_blob_count": 108
+    },
+    {
+      "check": "Preserved all armor prices and recipes before enterprise",
+      "status": "PASS"
+    },
+    {
+      "check": "Preserved all salary, contract and historical economics after enterprise",
+      "status": "PASS"
+    },
+    {
+      "check": "Full historical/nonconflicting tail preserved: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Full historical/nonconflicting tail preserved: BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Full historical/nonconflicting tail preserved: AGENTS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Full historical/nonconflicting tail preserved: README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Full historical/nonconflicting tail preserved: WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Complete prior Green/Book Red enterprise history retained verbatim",
+      "status": "PASS"
+    },
+    {
+      "check": "Existing attributes preserved; directive rule appended",
+      "status": "PASS"
+    },
+    {
+      "check": "Author directive exact-byte Git preservation rule",
+      "status": "PASS"
+    },
+    {
+      "check": "Source manifest baseline",
+      "status": "PASS"
+    },
+    {
+      "check": "Manifest assigns no narrative date",
+      "status": "PASS"
+    },
+    {
+      "check": "One complete direct-author source",
+      "status": "PASS"
+    },
+    {
+      "check": "Author directive SHA-256 matches manifest",
+      "status": "PASS"
+    },
+    {
+      "check": "Author directive exact byte length",
+      "status": "PASS"
+    },
+    {
+      "check": "All six numbered author decisions retained",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed secondary cluster: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed shared City 52 Violet District residence: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed municipal/White/six-house investigation order: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed qualified City 52 adoption range: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed City 52 four-to-eight expansion: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed 24-worker/72-robe accounting-month target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed secondary cluster: BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed shared City 52 Violet District residence: BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed municipal/White/six-house investigation order: BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed qualified City 52 adoption range: BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed City 52 four-to-eight expansion: BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed 24-worker/72-robe accounting-month target: BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed secondary cluster: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed shared City 52 Violet District residence: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed municipal/White/six-house investigation order: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed qualified City 52 adoption range: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed City 52 four-to-eight expansion: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed 24-worker/72-robe accounting-month target: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed secondary cluster: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed shared City 52 Violet District residence: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed municipal/White/six-house investigation order: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed qualified City 52 adoption range: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed City 52 four-to-eight expansion: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed 24-worker/72-robe accounting-month target: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed secondary cluster: AGENTS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed shared City 52 Violet District residence: AGENTS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed municipal/White/six-house investigation order: AGENTS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed qualified City 52 adoption range: AGENTS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed City 52 four-to-eight expansion: AGENTS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed 24-worker/72-robe accounting-month target: AGENTS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed secondary cluster: README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed shared City 52 Violet District residence: README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed municipal/White/six-house investigation order: README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed qualified City 52 adoption range: README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed City 52 four-to-eight expansion: README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed 24-worker/72-robe accounting-month target: README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed secondary cluster: WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed shared City 52 Violet District residence: WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed municipal/White/six-house investigation order: WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed qualified City 52 adoption range: WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed City 52 four-to-eight expansion: WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Confirmed 24-worker/72-robe accounting-month target: WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Enterprise totals/units included: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Targets distinguished from financial results: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical twenty-worker state chronologically scoped: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No stale current twenty-worker claim: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Six selections not pending in active context: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS",
+      "excerpt": "The [Live 003 clarification](../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md) controls the new group's composition and Kaira's reason for joining. The [December 9 author confirmation](../../PROVENANCE/WORKSHOP/ORANGE_BLUE"
+    },
+    {
+      "check": "Six selections not pending in active context: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS",
+      "excerpt": "The secondary investigative cluster is **Cities 37, 67, 66 and 35**. **Kaira and illi establish residence in City 52's Violet District**. illi begins with **municipal records and White nobility before proceeding to the six landed noble houses**. Thes"
+    },
+    {
+      "check": "Six selections not pending in active context: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS",
+      "excerpt": "| Kaira and illi establish residence in City 52's Violet District | **Author-confirmed December 9**, superseding the pending status of the prior assistant outline at 17:23:34Z. Address, property terms and absolute timing remain unselected. |"
+    },
+    {
+      "check": "Recovery-status row promoted to author-confirmed: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS",
+      "excerpt": "| Secondary investigation cluster Cities 37, 67, 66 and 35 | **Author-confirmed December 9.** The former recovery-only status is superseded. No visit, discovered guilt or character"
+    },
+    {
+      "check": "Recovery-status row promoted to author-confirmed: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS",
+      "excerpt": "| Kaira and illi establish residence in City 52's Violet District | **Author-confirmed December 9**, superseding the pending status of the prior assistant outline at 17:23:34Z. Add"
+    },
+    {
+      "check": "Recovery-status row promoted to author-confirmed: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS",
+      "excerpt": "| illi begins with municipal records and White nobility, then proceeds to the six landed noble houses | **Author-confirmed December 9.** This investigation sequence is selected; fi"
+    },
+    {
+      "check": "Recovery-status row promoted to author-confirmed: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS",
+      "excerpt": "| Approximately 60–70% Chainmail Robe adoption among Transductionists in City 52 | **Author-confirmed December 9.** Preserve both the City 52 location and Transductionist populatio"
+    },
+    {
+      "check": "Recovery-status row promoted to author-confirmed: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS",
+      "excerpt": "| Kaira expands City 52 smiths 4 → 8 during Blue; City 40 and City 21 each eight; combined 24 | **Author-confirmed December 9.** The current post-expansion workforce is **8 + 8 + 8"
+    },
+    {
+      "check": "Recovery-status row promoted to author-confirmed: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS",
+      "excerpt": "| Each of Cities 52, 40 and 21 targets 24 robes per accounting month; combined target 72 | **Author-confirmed December 9.** Targets do not establish actual sales, accepted deliveri"
+    },
+    {
+      "check": "Enterprise totals/units included: BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Targets distinguished from financial results: BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical twenty-worker state chronologically scoped: BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No stale current twenty-worker claim: BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Six selections not pending in active context: BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS",
+      "excerpt": "Macro outline and scoped recovery. No chapters, prose, exact dialogue or new absolute dates. The [Live 003 clarification](../../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md) governs recruitment. The [December 9 author "
+    },
+    {
+      "check": "Enterprise totals/units included: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Targets distinguished from financial results: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical twenty-worker state chronologically scoped: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No stale current twenty-worker claim: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Six selections not pending in active context: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS",
+      "excerpt": "The [complete recovery-status table](../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-recovery-verification-limits) now marks the secondary cluster, shared residence, municipal/White-nobility/six-house sequence, City 52 adoption estimate, Blue workforce ex"
+    },
+    {
+      "check": "Enterprise totals/units included: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Targets distinguished from financial results: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical twenty-worker state chronologically scoped: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No stale current twenty-worker claim: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Enterprise totals/units included: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Targets distinguished from financial results: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical twenty-worker state chronologically scoped: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No stale current twenty-worker claim: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Enterprise totals/units included: AGENTS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Targets distinguished from financial results: AGENTS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical twenty-worker state chronologically scoped: AGENTS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No stale current twenty-worker claim: AGENTS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Six selections not pending in active context: AGENTS.md",
+      "status": "PASS",
+      "excerpt": "Book Orange Green remains closed at the palace shrug; Green evidence, Day 1801, certifications and D06 timing are unchanged. Blue's recovered continuation remains macro-only, with no new absolute days or testimony. Kaira checks the City 52 storefront"
+    },
+    {
+      "check": "Enterprise totals/units included: README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Targets distinguished from financial results: README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical twenty-worker state chronologically scoped: README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No stale current twenty-worker claim: README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Six selections not pending in active context: README.md",
+      "status": "PASS",
+      "excerpt": "Book Orange Green remains closed at the palace shrug; Green evidence, Day 1801, certifications and D06 timing are unchanged. Blue's recovered continuation remains macro-only, with no new absolute days or testimony. Kaira checks the City 52 storefront"
+    },
+    {
+      "check": "Enterprise totals/units included: WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Targets distinguished from financial results: WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Historical twenty-worker state chronologically scoped: WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No stale current twenty-worker claim: WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Six selections not pending in active context: WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "status": "PASS",
+      "excerpt": "Book Orange Green remains closed at the palace shrug; Green evidence, Day 1801, certifications and D06 timing are unchanged. Blue's recovered continuation remains macro-only, with no new absolute days or testimony. Kaira checks the City 52 storefront"
+    },
+    {
+      "check": "Explicit three-city 8/24 table: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Independent 24/72 arithmetic: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Explicit three-city 8/24 table: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Independent 24/72 arithmetic: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Explicit three-city 8/24 table: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Independent 24/72 arithmetic: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Three-city 8/24 prose agrees with tables: BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Three-city 8/24 prose agrees with tables: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Three-city 8/24 prose agrees with tables: AGENTS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Three-city 8/24 prose agrees with tables: README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Three-city 8/24 prose agrees with tables: WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Existing seven relative records; no added daily ledger",
+      "status": "PASS"
+    },
+    {
+      "check": "Crystal/Dust discussion frontier retained: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Unrelated council/foothold verification remains pending: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No new absolute narrative day reference: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS",
+      "added": []
+    },
+    {
+      "check": "Crystal/Dust discussion frontier retained: BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Unrelated council/foothold verification remains pending: BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No new absolute narrative day reference: BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS",
+      "added": []
+    },
+    {
+      "check": "Crystal/Dust discussion frontier retained: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Unrelated council/foothold verification remains pending: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "No new absolute narrative day reference: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS",
+      "added": []
+    },
+    {
+      "check": "Local link stays in repository: AGENTS.md → CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: AGENTS.md → CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: AGENTS.md → CHECKPOINTS/MK163_AERA_LIVE_003/UPSTREAM_REFERENCE.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: AGENTS.md → CHECKPOINTS/MK163_AERA_LIVE_003/UPSTREAM_REFERENCE.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: AGENTS.md → CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: AGENTS.md → CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: AGENTS.md → CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: AGENTS.md → CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: AGENTS.md → CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: AGENTS.md → CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: AGENTS.md → WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/MELEE_WEAPON_BASE_PRICES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: AGENTS.md → WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/MELEE_WEAPON_BASE_PRICES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../../../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../../../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../../../CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../../../CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../../../WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../../../WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "status": "PASS"
+    },
+    {
+      "check": "Local anchor: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../BOOK_MACRO_OUTLINE.md#blue-recovery-verification-limits",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../BOOK_MACRO_OUTLINE.md#blue-recovery-verification-limits",
+      "status": "PASS"
+    },
+    {
+      "check": "Local anchor: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../../BOOK_MACRO_OUTLINE.md#blue-recovery-verification-limits",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../ARC_004/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/ARCS/ARC_005/ARC.md → ../ARC_004/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../PROVENANCE/WORKSHOP/CUMULATIVE_UPDATE_001_2026_11_25/ORIGINAL/02_GENESIS_SYSTEMS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../PROVENANCE/WORKSHOP/CUMULATIVE_UPDATE_001_2026_11_25/ORIGINAL/02_GENESIS_SYSTEMS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/BLUE_RECOVERY.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/BLUE_RECOVERY.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/GREEN_CONTINUITY.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/GREEN_CONTINUITY.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md#book-orange--amplification-system-enhance",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md#book-orange--amplification-system-enhance",
+      "status": "PASS"
+    },
+    {
+      "check": "Local anchor: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md#book-orange--amplification-system-enhance",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md#white-006--book-red-ending-state",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md#white-006--book-red-ending-state",
+      "status": "PASS"
+    },
+    {
+      "check": "Local anchor: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md#white-006--book-red-ending-state",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_D06_EXPEDITION.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_D06_EXPEDITION.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ARCS/ARC_004/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ARCS/ARC_004/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md → ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../AGENTS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../AGENTS.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../BOOKS/ORANGE/ARCS/ARC_005/ARC.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../README.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md#enterprise-and-special-contract-preservation",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md#enterprise-and-special-contract-preservation",
+      "status": "PASS"
+    },
+    {
+      "check": "Local anchor: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md#enterprise-and-special-contract-preservation",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → ../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → COVERAGE.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → COVERAGE.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → EXPECTED_CHANGES.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → EXPECTED_CHANGES.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → REVERSE_DIFF.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → REVERSE_DIFF.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → VALIDATION.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → VALIDATION.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → validate.py",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md → validate.py",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/REVERSE_DIFF.md → ../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/REVERSE_DIFF.md → ../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/REVERSE_DIFF.md → COVERAGE.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/REVERSE_DIFF.md → COVERAGE.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/REVERSE_DIFF.md → EXPECTED_CHANGES.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/REVERSE_DIFF.md → EXPECTED_CHANGES.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/REVERSE_DIFF.md → VALIDATION.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/REVERSE_DIFF.md → VALIDATION.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → ../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → ../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "status": "PASS"
+    },
+    {
+      "check": "Local anchor: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → ../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → ../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-recovery-verification-limits",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → ../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-recovery-verification-limits",
+      "status": "PASS"
+    },
+    {
+      "check": "Local anchor: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → ../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-recovery-verification-limits",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → ../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → ../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → ../CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → ../CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → ../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/BLUE_RECOVERY.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → ../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/BLUE_RECOVERY.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → ../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → ../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → ../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → ../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → BOOK_ORANGE_RUNNING_DAY_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md → BOOK_ORANGE_RUNNING_DAY_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: README.md → CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: README.md → CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: README.md → CHECKPOINTS/MK163_AERA_LIVE_003/UPSTREAM_REFERENCE.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: README.md → CHECKPOINTS/MK163_AERA_LIVE_003/UPSTREAM_REFERENCE.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: README.md → CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: README.md → CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: README.md → CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: README.md → CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: README.md → CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: README.md → CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: README.md → WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/MELEE_WEAPON_BASE_PRICES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: README.md → WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/MELEE_WEAPON_BASE_PRICES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: WORLD_CLOCK/CURRENT_MODEL_INDEX.md → ../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: WORLD_CLOCK/CURRENT_MODEL_INDEX.md → ../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: WORLD_CLOCK/CURRENT_MODEL_INDEX.md → ../CHECKPOINTS/MK163_AERA_LIVE_003/UPSTREAM_REFERENCE.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: WORLD_CLOCK/CURRENT_MODEL_INDEX.md → ../CHECKPOINTS/MK163_AERA_LIVE_003/UPSTREAM_REFERENCE.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: WORLD_CLOCK/CURRENT_MODEL_INDEX.md → ../CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: WORLD_CLOCK/CURRENT_MODEL_INDEX.md → ../CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: WORLD_CLOCK/CURRENT_MODEL_INDEX.md → ../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: WORLD_CLOCK/CURRENT_MODEL_INDEX.md → ../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: WORLD_CLOCK/CURRENT_MODEL_INDEX.md → ../CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: WORLD_CLOCK/CURRENT_MODEL_INDEX.md → ../CONTINUITY/RED_RUNNING_DAY_LEDGER.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: WORLD_CLOCK/CURRENT_MODEL_INDEX.md → L2_WORLD_CIVILIZATION/ECONOMY/MELEE_WEAPON_BASE_PRICES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: WORLD_CLOCK/CURRENT_MODEL_INDEX.md → L2_WORLD_CIVILIZATION/ECONOMY/MELEE_WEAPON_BASE_PRICES.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md → ../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md → ../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md → ../../L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md → ../../L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md → ../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md → ../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "status": "PASS"
+    },
+    {
+      "check": "Local anchor: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md → ../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md → ../../../CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md → ../../../CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md → ../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md → ../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link stays in repository: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md → ../../L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md#enterprise-and-special-contract-preservation",
+      "status": "PASS"
+    },
+    {
+      "check": "Local link target: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md → ../../L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md#enterprise-and-special-contract-preservation",
+      "status": "PASS"
+    },
+    {
+      "check": "Local anchor: WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md → ../../L2_WORLD_CIVILIZATION/ECONOMY/ARMOR_AND_CHAINMAIL_PRICES.md#enterprise-and-special-contract-preservation",
+      "status": "PASS"
+    },
+    {
+      "check": "AERA HEAD unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "AERA working tree unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "MK-ULTRA HEAD unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "MK-ULTRA working tree unchanged",
+      "status": "PASS"
+    }
+  ]
+}

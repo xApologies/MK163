@@ -50,7 +50,18 @@ Five-layer originals remain expensive, limited-production specialty garments. We
 
 ## Enterprise and special-contract preservation
 
-Current sites remain **City 52 / four smiths, City 40 / eight, City 21 / eight = 20 employed assemblers**. Initial trained City 52 capacity is four × three = **12 original robes/month**. City 21 retains **eight per ten-day cycle**; City 40 monthly 24 and combined 60 remain extrapolations, not selected sales or earnings. Preserve the existing chronology and transitions; historical 18-/26-worker, four-site and 54-/78-capacity models below do not govern current staffing.
+**Book Orange Blue author-confirmed transition:** Kaira expands City 52 from **four to eight blacksmiths**. City 40 and City 21 each retain eight, giving **24 blacksmiths**. The selected target is **24 Chainmail Robes per accounting month at each city**, totaling **72 per accounting month**. These are production targets, not actual sales, accepted deliveries, revenue or profit. No new wage, unit tariff, contractual term or realized output is inferred.
+
+| Location | Post-expansion blacksmiths | Target robes per accounting month |
+| --- | ---: | ---: |
+| City 52 | 8 | 24 |
+| City 40 | 8 | 24 |
+| City 21 | 8 | 24 |
+| **Total** | **24** | **72** |
+
+Approximately **60–70% of Transductionists in City 52 have adopted Chainmail Robes**; this concerns that professional population only, not all residents, all cities or a selected number of enterprise sales. [Author directive](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md) and [enterprise owner](../../L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md) establish the scoped change.
+
+**Before the Blue Arc expansion**, City 52 / four, City 40 / eight and City 21 / eight = **20 employed assemblers** remains valid. Initial trained City 52 capacity is four × three = **12 original robes/month**; City 21's earlier **eight per ten-day cycle** remains in its original scope. City 40 monthly 24 and combined 60 were earlier extrapolations; the new author-selected 24/24/24 targets govern only the later post-expansion state. Historical 18-/26-worker, four-site and 54-/78-capacity models below remain superseded. No absolute narrative date or new daily ledger is assigned.
 
 Per-piece reference labor and actual enterprise salaries are alternative accounting presentations, not independent duplicate labor costs. The historical 850 rings + 150 mass reduction = 1,000 direct-cost presentation was paired with **580 ELN salary per smith/month** and the initial **130 ELN monthly Registry management fee**. Do not add imputed 300-ELN five-layer labor to full payroll as another expense for the same work. Do not turn capacity into accepted units, deliveries, sales, revenue, deposits or profit; no new net earnings forecast is selected.
 
