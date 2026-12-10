@@ -22,6 +22,8 @@ Spring Blossom Gala → invitation → approximate downtime → Registry examina
 
 [Complete author-selected Green Arc record](../../BOOK_MACRO_OUTLINE.md#green-arc-current) owns all supplied details, qualifications and exclusions. This contract is navigation in addition to that full record; no omitted scene is implied.
 
+The [current certification owner](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) records Kaira as **Blue Support 77/91 and Blue Helkir 76/91**, with **illi Green Offensive 54/91** unchanged. Live 004 retrospectively revises only Helkir stations 06/07 from 7 to 5 and supersedes the earlier Violet/80 result; Sprite and Vaelith jointly heal while Kaira personally performs none. This is the same examination, not a new exam or demotion. No absolute day, examination timing, Green narrative event or D06's 80-hour duration changes. [Exact correction](../../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_004_REBUILT/ORIGINAL/Book_Orange/KAIRA_HELKIR_BLUE_REVISION.md).
+
 ## Exit state
 
 Green closes at the City21 palace: illi recounts her first delve, the King silently looks toward Kaira, and Kaira casually shrugs. The completed relative investigation supports a hypothesis of cooperation by certain noble houses, not general noble guilt. City39’s identified younger Green noble son is an early Blue questioning subject; no Blue outcome is selected.

@@ -2,7 +2,7 @@
 
 ## Arc identity
 
-Stable ID: MK163-ORANGE-ARC-005. Book: Orange. Working title: Blue. Current continuation: Live 003 with the December 9 scoped author confirmation.
+Stable ID: MK163-ORANGE-ARC-005. Book: Orange. Working title: Blue. Current continuation: rebuilt Live 004, retaining Live 003 and the December 9 scoped author confirmation.
 
 ## Narrative objective
 
@@ -26,6 +26,12 @@ Approximately **60–70% of City 52 Transductionists have adopted Chainmail Robe
 
 At City 52's Crown Accord Registry, Kaira checks her Chainmail Robe storefront with its manager, overhears recruiting, and joins a **new four-person vaelum as its fifth member** for fun while illi performs royal duties. The new party has an **Orange Guardian leader, Yellow Offensive Specialist, Orange Offensive Specialist, Orange Helkir and Kaira as Blue Support**. No member names, deliberate job search, permanent-membership decision or manufacturing success is selected.
 
+**Genuine friendship with this low-ranked vaelum is author-established**, distinct from Elaira, Kaira's Blackstone Helkir friend from Book Red Green. **One or two additional delves are possible later in Blue or the book**; timing and outcomes remain OPEN and no permanent membership follows. Their spending is not a plot obligation; resource collection illustrates the grind of low-ranked adventurers without selecting purchases or financial results. The [full macro](../../BOOK_MACRO_OUTLINE.md#blue-live-004-friendship) and [character owner](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md) retain the relationship boundaries.
+
+The [complete recovered outing table](../../BOOK_MACRO_OUTLINE.md#blue-live-004-outing-recovery) keeps the proposed Orange-via-Red resource run, Yellow extension/Green exclusion, individual companion roles, Ring hauling/provisioning, original-four storage absence and illustrative three or four extra days **pending verification**. Established possessions and general capabilities do not prove their application to this outing. No exact route, duration, harvest, combat result, spending or portal is selected.
+
+The [certification owner](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) retrospectively corrects Kaira's Helkir result to **Blue 76/91**, through Sprite and Vaelith rather than personal healing. Only stations 06 and 07 change 7 → 5; this is not a new exam or demotion. Kaira's Support 77/91, illi's Offensive 54/91, D06's 80 hours and chronology remain unchanged.
+
 ## Exit state and current writing position
 
 Resume at the **Yellow-crystal / Genesis-dust discussion** following the equipment/economy workshop. No new expedition departure, objective, destination, outcome or Black portal is selected. This is an outlined continuation, not the end of Blue; the wider investigation continues. Existing Violet informant and White cartel-dismantling plans remain later outcomes.
@@ -37,6 +43,8 @@ Resume at the **Yellow-crystal / Genesis-dust discussion** following the equipme
 ## Status
 
 Macro outline and scoped recovery. No chapters, prose, exact dialogue or new absolute dates. The [Live 003 clarification](../../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md) governs recruitment. The [December 9 author directive](../../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md) confirms the six cluster, residence, investigation-order, adoption, expansion and production-target decisions; they are no longer pending verification. The unrelated precise council/foothold formulation remains pending, engineering gaps remain OPEN and the Yellow-crystal / Genesis-dust discussion remains the frontier.
+
+The [rebuilt Live 004 source](../../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_004_REBUILT/ORIGINAL/Book_Orange/BLUE_LIVE_004.md) establishes friendship while distinguishing possible later delves from unverified outing recovery. It is reconstructed from Live 003 and a visible response, not the unavailable original Live 004 or an exhaustive transcript. [Scoped integration and validation](../../../../CHECKPOINTS/ORANGE_BLUE_LIVE_004_REBUILT/INTEGRATION_REPORT.md).
 
 ---
 

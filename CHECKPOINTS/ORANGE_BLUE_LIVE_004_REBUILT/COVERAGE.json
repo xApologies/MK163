@@ -1,0 +1,104 @@
+{
+  "baseline": "a57c497b11a86531aaeff5f44c2f72559d697c2c",
+  "scope": "All supplied rebuilt checkpoint topics, not exhaustive workshop recovery",
+  "topics": [
+    {
+      "id": "004-01",
+      "topic": "Manifest and cumulative source preservation",
+      "status": "VERIFIED",
+      "owner": "PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_004_REBUILT/SOURCE_MAP.json",
+      "coverage": "23 supplied hashes;24 members;16 exact prior sources reused;8 new exact members. Manifest itself hashed separately."
+    },
+    {
+      "id": "004-02",
+      "topic": "Root scope versus historical executables",
+      "status": "APPLIED",
+      "owner": "CHECKPOINTS/ORANGE_BLUE_LIVE_004_REBUILT/REVERSE_DIFF.md",
+      "coverage": "Root004 controls; olderAERA/Red/Orange executables are source only, not separate executions."
+    },
+    {
+      "id": "004-03",
+      "topic": "Thirteen Helkir stations",
+      "status": "AUTHOR_REQUEST_WITH_ASSISTANT_SCORE_SELECTION",
+      "owner": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md",
+      "coverage": "Only06Muscular and07Skeletal7→5; all13 names retained;80−2−2=76; floor76/13=5Blue."
+    },
+    {
+      "id": "004-04",
+      "topic": "Healing agency and scoring limits",
+      "status": "PRESERVED",
+      "owner": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md",
+      "coverage": "Sprite/Vaelith jointly heal; Kaira none; anatomy/experience limits, exceptional sustainment and future nonautomatic progression."
+    },
+    {
+      "id": "004-05",
+      "topic": "Unaffected numerical and chronology guards",
+      "status": "VERIFIED",
+      "owner": "CHECKPOINTS/ORANGE_BLUE_LIVE_004_REBUILT/VALIDATION.json",
+      "coverage": "Support77Blue;illi54Green; D0680hours/three31hourdays; generalrankbands and chronology unchanged."
+    },
+    {
+      "id": "004-06",
+      "topic": "Current references and historical supersession",
+      "status": "APPLIED",
+      "owner": "CHECKPOINTS/ORANGE_BLUE_LIVE_004_REBUILT/EXPECTED_CHANGES.json",
+      "coverage": "Current76Blue; older80Violet evidence retained under explicit same-exam supersession; not another exam/demotion."
+    },
+    {
+      "id": "004-07",
+      "topic": "Genuine friendship and identity distinction",
+      "status": "AUTHOR_ESTABLISHED",
+      "owner": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md",
+      "coverage": "Newlowrankedvaelumfriendship distinctfromElairaBlackstoneHelkirfriend; fouroriginalroles+Kairafifth; no names/permanentmembership."
+    },
+    {
+      "id": "004-08",
+      "topic": "Possible return delves and spending scope",
+      "status": "POSSIBLE_NOT_SCHEDULED",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "coverage": "Oneortwo additionaldelves laterBlue/book possible; timing/outcomesOPEN; spendingnotplotobligation,resourcesillustrategrind."
+    },
+    {
+      "id": "004-09",
+      "topic": "Recovered outing context",
+      "status": "PENDING_VERIFICATION",
+      "owner": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-live-004-outing-recovery",
+      "coverage": "OrangeviaRed firstouting;encouragedYellow/Greenoutsideobjective;5partyroles;Ringhauling/provisioning;fourwithoutstorage;extra3or4daysillustrative. Allretainedwithlimits, notpromotedtoevents."
+    },
+    {
+      "id": "004-10",
+      "topic": "Independent inherited capabilities and hazard",
+      "status": "VERIFIED_CONTEXT_ONLY",
+      "owner": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/ELDRIS.md",
+      "coverage": "Existingabilities/Ringpossession andYellowrangedhazardverified; no evidenceofuse,route,arrival,combatresult."
+    },
+    {
+      "id": "004-11",
+      "topic": "Six December9 confirmations",
+      "status": "PRESERVED",
+      "owner": "CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md",
+      "coverage": "Secondarycluster,residence,intervieworder,adoption,expansion,target72 allconfirmed;24smiths,preexpansion20; noactualfinancials."
+    },
+    {
+      "id": "004-12",
+      "topic": "Existing equipment/economy and Red history",
+      "status": "PRESERVED",
+      "owner": "CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md",
+      "coverage": "No rerun orchanges; originaldates,allprices,transactions andequipment; AERA/MKULTRAunchanged."
+    },
+    {
+      "id": "004-13",
+      "topic": "Reconstruction limits",
+      "status": "PARTIAL_WORKSHOP",
+      "owner": "CHECKPOINTS/ORANGE_BLUE_LIVE_004_REBUILT/OMISSIONS_AND_OPEN.md",
+      "coverage": "OriginalLive004,priorreviewpatch61topicmatrix/fulltranscriptunavailable. Allsuppliedmaterialaccounted; noexhaustiverecoveryclaim."
+    }
+  ],
+  "upstream_context_review": {
+    "repo": "xApologies/AERA",
+    "commit": "7dd28287666adf500b14a098d70c4e76a8b468f3",
+    "path": "L2/ENVIRONMENT/02_ELDRIS.md",
+    "sha256": "1724812bff74574a1b19caf72f7c5d88ae37a411ab31ae21bf1d461bce0cd8f2",
+    "scope": "Yellow ranged CategoryA hazard only; no upstream modification or newoutingverification"
+  }
+}

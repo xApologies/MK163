@@ -1,3 +1,15 @@
+# Current certification correction — Orange Blue Live 004
+
+Kaira's existing Book Orange Green Helkir qualification is **Blue, 76/91**. Stations 06 (Muscular Restoration) and 07 (Skeletal Restoration) are revised from 7 to 5; the other eleven scores, all thirteen station labels and Registry rules remain. **Blue Support 77/91** and **illi's Green Offensive 54/91** are unchanged. Sprite and Vaelith jointly heal; Kaira personally performs none. This is a retrospective correction to the same examination, not a new exam, demotion or dated event. Future progress is possible, not automatic promotion.
+
+Earlier **54/77/80** and **Violet Helkir (80)** wording below is superseded **only for the Helkir result**; the current score set is **54/77/76**. The earlier bodies remain as historical records in their original scope. D06 remains **80 hours across three 31-hour calendar days**; the Day 1801 boundary, every existing day row, Green's palace-shrug closure and the unresolved Yellow restoration/Binding dependency remain unchanged.
+
+[Complete certification owner](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) · [Supplied correction](../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_004_REBUILT/ORIGINAL/Book_Orange/KAIRA_HELKIR_BLUE_REVISION.md) · [Scoped integration audit](../../CHECKPOINTS/ORANGE_BLUE_LIVE_004_REBUILT/INTEGRATION_REPORT.md).
+
+---
+
+## Earlier records — retained; Helkir certification superseded only as above
+
 # Book Orange Green closed · cumulative 004
 
 Green’s completed macro runs through three-day City44 Tea Ring, City39 private interview/two-evening Estate Gala, City65 limited testimony, City40 and City21 workshop checks, then the palace shrug. The identified younger Green noble son is an early Blue questioning subject; admirer identity, family guilt and Blue outcomes are unselected. No new absolute dates. All prior daily rows, Day1801 boundary, certifications54/77/80, D06 timing and Yellow restoration dependency remain unchanged.

@@ -1,3 +1,21 @@
+# Book Orange Blue — genuine vaelum friendship and current qualifications
+
+Kaira establishes **genuine friendship with the new low-ranked vaelum** she joins for fun while illi performs Crown duties. Its four original members remain the **Orange Guardian leader, Yellow Offensive Specialist, Orange Offensive Specialist and Orange Helkir**; Kaira is the fifth member and **Blue Support**. These unnamed companions are distinct from **Elaira, her Blackstone Helkir friend from Book Red's Green Arc**. No permanent membership, new names, interpersonal dialogue or replacement of earlier friendships is selected.
+
+**One or two additional delves** later in Blue or the book are possible only; timing and outcomes remain OPEN. Their spending is not a plot obligation; resource collection illustrates the grind of low-ranked adventurers. The current macro remains open at its established crystal/Dust discussion boundary. The six confirmed investigation/residence/enterprise decisions remain in force, including Kaira and illi's **City 52 Violet District residence**. No new absolute dates or completed interview results are assigned.
+
+Her original Book Orange Green qualifications are now **Blue Support 77/91** and **Blue Helkir 76/91**. Helkir stations 06/07 change 7→5; the other eleven scores remain. Sprite and Vaelith jointly heal; Kaira personally performs none. Developing anatomical knowledge limits restoration despite exceptional sustainment and independent companion agency. Future learning/new bonds may support progression, but no automatic promotion is selected. illi's Offensive 54/91 Green and D06's 80 hours remain unchanged. [All thirteen station records](../EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md).
+
+The Ring awarded at Book Red's ending and existing companion capabilities remain established in their own owners. The reconstructed source does **not** independently verify their use on the new group's outing, that the original four lack dimensional storage, or a three/four-day extension. [Complete recovered outing details and verification limits](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-live-004-outing-recovery) preserve the distinction. No route, harvest, combat outcome, resource quantity or portal is inferred from capability or possession.
+
+[Friendship source](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_004_REBUILT/ORIGINAL/Book_Orange/BLUE_LIVE_004.md) · [Retrospective score correction](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_004_REBUILT/ORIGINAL/Book_Orange/KAIRA_HELKIR_BLUE_REVISION.md) · [Scoped integration audit](../../../CHECKPOINTS/ORANGE_BLUE_LIVE_004_REBUILT/INTEGRATION_REPORT.md).
+
+---
+
+## Earlier character records — preserved with the Helkir correction stated in its owner
+
+The Green physical/social record and Book Red relationships below remain unchanged. The earlier certification paragraph uses the corrected same-exam result; original 80/Violet source evidence and prior validation receipts remain immutable provenance.
+
 # Green 004 character and economic continuity
 
 Kaira white skin/hair from Affliction, Awakening remade healthy biology, Sprite bond further enhanced Genesis expression including alien vertical-slit eyes; symmetry gives exotic beauty. Social reactions vary: fascination, admiration, jealousy, class prejudice, recognition of accomplishments and unusual entourage. Commoner, not hidden noble. Young noble admirer at City39 one-sided, Kaira quietly rebuffs, illi amused and participates; identity and future role open.
@@ -16,7 +34,7 @@ Only the explicit cumulative 004 selections above supersede prior wording in the
 
 # Book Orange Green certification progression · cumulative 002
 
-[Complete recertification and Helkir score records](../EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) selects **Blue Support 77/91** and **Violet Helkir 80/91** through the companions’ contributions. Sprite and Vaelith perform all healing; Kaira personally performs none. Her earlier Day 905 Green Support 54/91 remains the historical first result, not overwritten. Nyx remains male Vaeryn and independent of Sprite. Cardsmith identity remains; credentials do not guarantee unlimited simultaneous roles or personal healing mastery. No absolute dates selected.
+[Complete recertification and Helkir score records](../EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) selects **Blue Support 77/91** and **Blue Helkir 76/91** through the companions’ contributions. Sprite and Vaelith perform all healing; Kaira personally performs none. Live 004 retrospectively corrects Helkir stations 06 and 07 from 7/White to 5/Blue, replacing the former 80/Violet result for this same exam; it is not a new exam or demotion. Her earlier Day 905 Green Support 54/91 remains the historical first result, not overwritten. Nyx remains male Vaeryn and independent of Sprite. Cardsmith identity remains; credentials do not guarantee unlimited simultaneous roles or personal healing mastery. No absolute dates selected.
 
 [Sequence through tea-party opening](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md) · [Scope audit](../../../CHECKPOINTS/ORANGE_GREEN_002/INTEGRATION_REPORT.md)
 

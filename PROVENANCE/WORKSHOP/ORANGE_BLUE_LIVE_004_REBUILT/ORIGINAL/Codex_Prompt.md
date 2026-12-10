@@ -1,0 +1,1 @@
+Read Executable.md in this ZIP and execute the scoped MK163 integration, validate, commit, push and verify remote main. Preserve historical sources and all unrelated canon. Report unresolved recovery gaps.

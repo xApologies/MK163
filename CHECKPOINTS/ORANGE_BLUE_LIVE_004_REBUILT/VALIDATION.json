@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "baseline": "a57c497b11a86531aaeff5f44c2f72559d697c2c",
+  "mode": "working_tree",
+  "checks_run": 351,
+  "checks_passed": 351,
+  "check_categories": {
+    "source": 111,
+    "certification": 63,
+    "references": 26,
+    "narrative": 26,
+    "structure": 10,
+    "confirmed_decisions": 5,
+    "scope": 4,
+    "preservation": 28,
+    "baseline": 1,
+    "external": 4,
+    "links": 73
+  },
+  "failed_checks": [],
+  "metrics": {
+    "source_members": 24,
+    "supplied_manifest_hashes": 23,
+    "reused_sources": 16,
+    "new_sources": 8,
+    "Helkir_stations": 13,
+    "Helkir_total": 76,
+    "Helkir_rank": "Blue",
+    "Support_total": 77,
+    "illi_Offensive_total": 54,
+    "D06_hours": 80,
+    "historical_reference_exceptions": [
+      {
+        "path": "AGENTS.md",
+        "line": 3,
+        "reason": "explicit historical/supersession statement"
+      },
+      {
+        "path": "README.md",
+        "line": 3,
+        "reason": "explicit historical/supersession statement"
+      },
+      {
+        "path": "WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+        "line": 3,
+        "reason": "explicit historical/supersession statement"
+      },
+      {
+        "path": "BOOKS/ORANGE/BOOK_OVERVIEW.md",
+        "line": 5,
+        "reason": "explicit historical/supersession statement"
+      },
+      {
+        "path": "CONTINUITY/SERIES_STATE_AND_EVENT_LEDGER.md",
+        "line": 5,
+        "reason": "explicit historical/supersession statement"
+      },
+      {
+        "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/README.md",
+        "line": 5,
+        "reason": "explicit historical/supersession statement"
+      }
+    ],
+    "pending_outing_records": 8,
+    "frozen_path_counts": {
+      "old checkpoint records": 341,
+      "old provenance records": 988,
+      "Book Red": 47,
+      "economy and technology": 33,
+      "absolute ledgers": 2,
+      "Green evidence and D06": 2
+    },
+    "reviewed_changes": 31,
+    "new_local_links_checked": 64
+  },
+  "notes": [
+    "Original ignored ZIP unavailable at this checkout; all preserved member hashes and intake safety receipt checked.",
+    "Unrelated-art hashes are the documented pre-validation snapshot, not asserted to be intake-time hashes."
+  ],
+  "coverage_limit": "Supplied reconstructed handoff only; unavailable original Live 004 and full transcript are not claimed recovered.",
+  "publication": "This gate does not assert a push or remote verification."
+}

@@ -1,0 +1,56 @@
+{
+  "repository": "xApologies/MK163",
+  "branch": "main",
+  "baseline": "a57c497b11a86531aaeff5f44c2f72559d697c2c",
+  "initial_status": "?? _art/",
+  "external_repositories": {
+    "AERA": {
+      "root": "C:/Users/rando/_AERA",
+      "head": "7dd28287666adf500b14a098d70c4e76a8b468f3",
+      "status": ""
+    },
+    "MK-ULTRA": {
+      "root": "C:/Users/rando/MK-ULTRA",
+      "head": "d2f69832aaedb3de1d3698ae38165db8dc19af83",
+      "status": "?? _work/"
+    }
+  },
+  "unrelated_art_snapshot_stage": "Captured before final validation/staging, after canon edits; initial audit recorded only ?? _art/. This task performed no writes to _art.",
+  "unrelated_art_files": [
+    {
+      "path": "_art/City 52.png",
+      "sha256": "79b1eb79c7a56c6dfe462f8fd04d0c76b719eaf734fcff0d6624d38eb2ab5b5d",
+      "size_bytes": 2397393
+    },
+    {
+      "path": "_art/City 52.xcf",
+      "sha256": "586273e3a065471dfefdf450c50d9ea66b220feeeb1f0331bdd988731dad5dbb",
+      "size_bytes": 49626092
+    },
+    {
+      "path": "_art/IMG_0790.PNG",
+      "sha256": "3848dfcf8ac886edcbbacb374ced5a1006c16c9cfd35bffa2bd8d8e12e2b746b",
+      "size_bytes": 2011471
+    },
+    {
+      "path": "_art/IMG_0791.PNG",
+      "sha256": "00aebb7f9f00c643108f6eb55a57cbe017cf74c90a15d5109c242a57b9e857c9",
+      "size_bytes": 1991613
+    },
+    {
+      "path": "_art/Large City.xcf",
+      "sha256": "6def7bf04a3118a8ad1baf5100e059b38f25fd8a9f53d434a64a0be93de59791",
+      "size_bytes": 4918100
+    },
+    {
+      "path": "_art/Screenshot 2026-11-29 123259.png",
+      "sha256": "7df6dfa3247342a7fbb174b5c56f67a47e89219719b6b0ade50d01993a9cbf2b",
+      "size_bytes": 64823
+    },
+    {
+      "path": "_art/Small City.xcf",
+      "sha256": "3b47991456a75f6854c3f0cb44ae61664460fc9c691e2a11136e9eed36b9615f",
+      "size_bytes": 2210546
+    }
+  ]
+}

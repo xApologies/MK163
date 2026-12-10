@@ -237,3 +237,6 @@ PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/** -text -whitespace
 
 # Preserve the scoped direct-author confirmation text.
 PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md -text -whitespace
+
+# Preserve exact rebuilt Live 004 source bytes, including supplied CSV line endings.
+PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_004_REBUILT/ORIGINAL/** -text -whitespace

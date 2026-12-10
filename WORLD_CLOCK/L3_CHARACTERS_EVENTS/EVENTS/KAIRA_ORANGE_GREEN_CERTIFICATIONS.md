@@ -8,8 +8,8 @@ Author-approved outcomes. Registry attributes bonded entities' operational contr
 |03|Ranged Transduction Interception|7|Progressive Decoherence Pressure|7|
 |04|Terrain and Movement Advantage|6|Complex System Sustainment|6|
 |05|Combined Protection and Positioning|6|Superficial Tissue Restoration|7|
-|06|Adaptive High-Complexity Support|5|Muscular Restoration|7|
-|07|Static Group I|7|Skeletal Restoration|7|
+|06|Adaptive High-Complexity Support|5|Muscular Restoration|5|
+|07|Static Group I|7|Skeletal Restoration|5|
 |08|Static Group II|6|Vascular Restoration|6|
 |09|Dynamic Group I|6|Neural Restoration|5|
 |10|Dynamic Group II|5|Organ Restoration|6|
@@ -17,8 +17,18 @@ Author-approved outcomes. Registry attributes bonded entities' operational contr
 |12|Battlefield Restructuring|5|Critical Localized Trauma|6|
 |13|Integrated Combat Support|4|Integrated Biological Restoration|4|
 
-Support 77/91, floor(77/13)=5 Blue; one point below Violet. All protected allies survive. Helkir 80/91, floor(80/13)=6 Violet. Sprite and Vaelith jointly perform all healing; Kaira performs none. Lower restoration grades reflect anatomical knowledge and experience, not lack of innate power. Scores selected by assistant at author request and accepted in subsequent macro sequence. Preserve general scoring rules and unresolved damage calibration. No exact techniques or timings assigned. Sequence: illi offense and Kaira support, reunion, illi encourages Helkir, then recruitment.
+Support 77/91, floor(77/13)=5 Blue; one point below Violet. All protected allies survive. Helkir 76/91, floor(76/13)=5 Blue. Sprite and Vaelith jointly perform all healing; Kaira performs none. Lower restoration grades reflect anatomical knowledge and experience, not lack of innate power. Scores selected by assistant at author request and accepted in subsequent macro sequence. Preserve general scoring rules and unresolved damage calibration. No exact techniques or timings assigned. Sequence: illi offense and Kaira support, reunion, illi encourages Helkir, then recruitment.
 
+
+## Retrospective Helkir correction — Orange Blue Live 004
+
+The supplied rebuilt handoff records the author's request for **Blue rather than Violet** and attributes selection of the two revised station scores to the assistant. The correction changes only **station 06, Muscular Restoration: 7 → 5**, and **station 07, Skeletal Restoration: 7 → 5**. All thirteen station names and the other eleven Helkir scores remain unchanged, as do every Support configuration and score. The original eighty-point result is superseded: **80 − 2 − 2 = 76 points**, giving **76/91; floor(76/13) = 5, Blue**. Existing rank bands remain **Blue 65–77, Violet 78–90, White 91**; the Registry's general examination rules are unchanged.
+
+This revises the same Book Orange Green examination retrospectively. It is **not a new examination, demotion or later in-world event**. Kaira remains **Blue Support 77/91** and illi remains **Green Offensive 54/91**. Sprite and Vaelith jointly perform the healing; Kaira personally performs none. Exceptional sustainment and the companions' independent agency remain. Developing anatomical knowledge and experience explain restoration limitations without denying innate power. Future ratings may progress with learning and new bonds, but no automatic promotion, new bond or future score is selected.
+
+No calendar coordinate, event order, examination timing or D06 duration changes: D06 remains **80 hours across three 31-hour calendar days**. The earlier source's Violet/80 result and historical validation receipts remain intact as superseded evidence for this certification only. This reconstructed handoff does not establish recovery of the unavailable original Live 004 or a complete transcript.
+
+[Exact correction and source attribution](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_004_REBUILT/ORIGINAL/Book_Orange/KAIRA_HELKIR_BLUE_REVISION.md) · [All thirteen supplied scores](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_004_REBUILT/ORIGINAL/Book_Orange/HELKIR_SCORES.csv) · [Scoped integration audit](../../../CHECKPOINTS/ORANGE_BLUE_LIVE_004_REBUILT/INTEGRATION_REPORT.md).
 
 ## Authority and navigation
 

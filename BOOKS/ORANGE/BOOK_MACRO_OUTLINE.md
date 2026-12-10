@@ -1,10 +1,12 @@
 <a id="blue-arc-current"></a>
 
-# Book Orange Blue — Live 003 continuation and confirmed recovery decisions
+# Book Orange Blue — Live 004 friendship and scoped Helkir correction
 
 **Status:** cumulative macro outline and source recovery, not drafted prose or a literal complete conversation transcript. Green remains closed at the City 21 palace shrug. Blue now continues through Kaira joining a new five-person vaelum and the **Yellow-crystal / Genesis-dust discussion**, where writing resumes after the equipment/economy workshop. No new absolute narrative dates, daily-ledger rows, expedition objective, destination, departure, outcome or Black portal are selected.
 
 The [Live 003 clarification](../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md) controls the new group's composition and Kaira's reason for joining. The [December 9 author confirmation](../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md) now selects the six previously pending cluster, residence, investigation-order, adoption, workforce and production-target details below. [Blue recovery](../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/BLUE_RECOVERY.md) retains its original evidentiary status; remaining limits are explicit and no missing dialogue or testimony is reconstructed. [Live 003 audit](../../CHECKPOINTS/MK163_AERA_LIVE_003/INTEGRATION_REPORT.md) · [Scoped confirmation audit](../../CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md).
+
+The [rebuilt Live 004 source](../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_004_REBUILT/ORIGINAL/Book_Orange/BLUE_LIVE_004.md) establishes the friendship below and retains possible later delves separately from outing details recovered from a previous response. This package is reconstructed from Live 003 and a visible prior response, not the unavailable original Live 004 or a full transcript. Its [Helkir correction](../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_004_REBUILT/ORIGINAL/Book_Orange/KAIRA_HELKIR_BLUE_REVISION.md) changes the earlier certification retrospectively; no new exam or scene is added. [Live 004 integration and source limits](../../CHECKPOINTS/ORANGE_BLUE_LIVE_004_REBUILT/INTEGRATION_REPORT.md).
 
 ## Recovered author decisions — continuation after Green
 
@@ -45,9 +47,36 @@ The group is **new** and comprises four other people before Kaira joins:
 | Fourth member | Orange Helkir |
 | Kaira, joining fifth | Blue Support |
 
-This is not the earlier Green D06 group or the disbanded Book Red tournament vaelum. No new member names, permanent-membership commitment or fifth pre-existing recruit is inferred. Kaira's existing **Blue Support 77/91** qualification remains; her **Violet Helkir 80/91 through the companions**, illi's **Green Offensive 54/91**, and the companions' independent identities are not replaced by these party roles.
+This is not the earlier Green D06 group or the disbanded Book Red tournament vaelum. No new member names, permanent-membership commitment or fifth pre-existing recruit is inferred. Kaira's existing **Blue Support 77/91** qualification remains; her retrospectively corrected **Blue Helkir 76/91 through the companions**, illi's **Green Offensive 54/91**, and the companions' independent identities are not replaced by these party roles. The [certification owner](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) retains all thirteen stations: only Muscular Restoration (06) and Skeletal Restoration (07) change from 7 to 5, giving 76/91 and floor(76/13) = 5, Blue. Sprite and Vaelith jointly perform the healing; Kaira personally performs none. Developing anatomical knowledge limits restoration despite exceptional sustainment. This is a correction of the original result, not a new exam, demotion or automatic future promotion.
 
 The current writing position is the **discussion of Yellow Genesis crystals and Genesis dust**. The equipment/economy development followed that discussion in the workshop. Exact dialogue, purpose of this new expedition, destination, outcome and any Black portal remain unselected. The discussion does not itself establish a completed delve or a new source of naturally deposited dust. The existing [D06 record](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_D06_EXPEDITION.md) retains its separate Yellow-crystal harvesting and dust-from-destroyed-ELDRIS facts; those earlier events are not replayed or assigned to the new group.
+
+<a id="blue-live-004-friendship"></a>
+
+## New vaelum friendship — established; later outings remain possible
+
+Kaira forms a **genuine friendship with this new low-ranked vaelum**. This relationship is distinct from **Elaira, her Blackstone Helkir friend from Book Red Green**, and does not identify the new Orange Helkir as Elaira or add names to the four members. It preserves the existing composition, joining-for-fun motivation and companions' independent agency. Friendship does not imply permanent membership.
+
+**One or two additional delves are possible later in Blue or elsewhere in Book Orange**; neither their timing nor their outcomes are selected. The group's spending is **not a plot obligation**. Resource collection illustrates the grind of low-ranked adventurers without requiring a purchase, expense, harvest amount or financial result. The friendship is author-established at macro level; no scene, dialogue, dated outing, completed expedition or later writing frontier is inferred. [Character and relationship owner](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md).
+
+<a id="blue-live-004-outing-recovery"></a>
+
+## Recovered first-outing context — pending verification
+
+The following is the complete outing context supplied by the rebuilt response recovery. It was **not independently verified against the full author transcript**. General possessions and capabilities can be verified separately; their existence does not establish their application on this particular outing. These details remain pending verification rather than selected events, party tactics or expedition objectives.
+
+| Recovered detail | Current evidence and boundary |
+| --- | --- |
+| First outing initially an Orange resource run via Red | Pending verification for the new group. No exact dungeon, route, departure, duration, harvest or completed run is selected. |
+| Kaira encourages extension into Yellow; Green lies outside the intended objective | Pending verification. Preserve both the proposed Yellow extension and Green exclusion as recovery claims, not a selected destination, approved extension or achieved stratum. |
+| Vaelith provides additional healing and focused Decoherence | Pending verification for this outing. Existing restorative and offensive capability does not establish this particular deployment or its outcome. |
+| Sprite provides offensive Resolution and backup healing | Pending verification for this outing. Existing Resolution and limited healing capability does not establish this role assignment or a completed action. |
+| Nyx provides mobile melee; Kaira provides shielding | Pending verification for this outing. Established companion identity and Kaira's Support/Shield record do not select these actions or a combat result. |
+| Kaira's White Dimensional Ring assists hauling and provisioning | Ring possession is independently established by the [Book Red ending state](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md#white-006--book-red-ending-state) and [dimensional-storage owner](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/DIMENSIONAL_STORAGE.md). Its application to hauling/provisioning on this recovered outing remains pending verification; no cargo, supply amount or storage-volume claim is added. |
+| The original four members lack dimensional storage | Pending verification. Their ranks do not by themselves prove their possessions or lack of storage. |
+| Three or four additional days | Illustrative recovery example only, not a selected duration, extension, absolute date or daily-ledger allocation. |
+
+The [existing certification](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) and [bond owner](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/SIX_BLACK_BONDS.md) independently record companion healing, distinct Sprite/Vaelith architectures and agency; they do not verify the recovered outing's assignments. The supplied Yellow ranged-combat escalation agrees with the already inherited [Yellow ELDRIS rule](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/ELDRIS.md). That general hazard does not select an encounter or outcome here and makes no upstream change. Exact route, duration, harvest, combat outcome, spending and portal remain unselected.
 
 ## Existing verified planning and possessions — no new engineering closure
 
@@ -77,7 +106,7 @@ The source is a cumulative recovery checkpoint, not a literal transcript. The si
 
 ## Green preservation and continuation boundaries
 
-The [complete Green 004 evidence owner](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md), [Green arc](ARCS/ARC_004/ARC.md), [Green relative ledger](../../CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) and all earlier daily rows remain unchanged. The supplied [Green continuity reference](../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/GREEN_CONTINUITY.md) was checked against those owners; no omitted witness clue required a repair. Preserve Day 1801 as the Green opening boundary, the 54/77/80 scores, D06's 80 hours over three 31-hour days, the palace shrug, the admirer/identified-son distinction, paid-ransom returns, the Yellow restoration/Binding dependency and the later Violet/White outcomes.
+The [complete Green 004 evidence owner](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md) and all earlier daily rows remain unchanged. The [Green arc](ARCS/ARC_004/ARC.md) and [Green relative ledger](../../CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) retain their established sequence with only the scoped Helkir-reference correction. The supplied [Green continuity reference](../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/Book_Orange/GREEN_CONTINUITY.md) remains historical evidence; no omitted witness clue required a repair. Preserve Day 1801 as the Green opening boundary, the current **54/77/76** Offensive/Support/Helkir scores, D06's **80 hours** over three 31-hour days, the palace shrug, the admirer/identified-son distinction, paid-ransom returns, the Yellow restoration/Binding dependency and the later Violet/White outcomes.
 
 [Current Blue arc contract](ARCS/ARC_005/ARC.md) · [Relative Blue continuity](../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Enterprise and selected staffing](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md).
 
@@ -85,7 +114,7 @@ The [complete Green 004 evidence owner](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/E
 
 ## Retained preceding record — scoped Blue frontier supersession only
 
-All preceding Green, Yellow and earlier arc details below remain authoritative in their established scope. Only older statements that Blue's continuation or itinerary is entirely unselected are superseded by the current recovered selections. The specific City 52 recruitment is for fun, not a deliberate employment search; earlier general Support-work wording does not change that motivation. Unrelated book outcomes, dated history, engineering limits and original source evidence remain preserved.
+All preceding Green, Yellow and earlier arc details below remain authoritative in their established scope, **except that earlier Violet Helkir 80/91 and 54/77/80 references are superseded by the retrospective Blue Helkir 76/91 correction and current 54/77/76 results**. Their original wording remains historical evidence of the previous score; it must not override the current certification owner. D06's 80-hour duration is unchanged. Older statements that Blue's continuation or itinerary is entirely unselected are superseded only by the current recovered selections. The specific City 52 recruitment is for fun, not a deliberate employment search; earlier general Support-work wording does not change that motivation. Unrelated book outcomes, dated history, engineering limits and original source evidence remain preserved.
 
 <a id="green-arc-current"></a>
 

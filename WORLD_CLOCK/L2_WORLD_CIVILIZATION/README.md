@@ -1,3 +1,17 @@
+# Current certification correction — Orange Blue Live 004
+
+Kaira's existing Book Orange Green Helkir qualification is **Blue, 76/91**. Stations 06 (Muscular Restoration) and 07 (Skeletal Restoration) are revised from 7 to 5; the other eleven scores, all thirteen station labels and Registry rules remain. **Blue Support 77/91** and **illi's Green Offensive 54/91** are unchanged. Sprite and Vaelith jointly heal; Kaira personally performs none. This is a retrospective correction to the same examination, not a new exam, demotion or dated event. Future progress is possible, not automatic promotion.
+
+Earlier **54/77/80** and **Violet Helkir (80)** wording below is superseded **only for the Helkir result**; the current score set is **54/77/76**. The earlier bodies remain as historical records in their original scope. D06 remains **80 hours across three 31-hour calendar days**; the Day 1801 boundary, every existing day row, Green's palace-shrug closure and the unresolved Yellow restoration/Binding dependency remain unchanged.
+
+The [six December 9 Blue confirmations](../../CHECKPOINTS/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/INTEGRATION_REPORT.md) continue to govern their established scope. Following City 52's four-to-eight expansion, Cities 52, 40 and 21 each have **eight blacksmiths targeting 24 robes per accounting month**: **24 workers and 72 robes targeted in total**. Targets are not actual sales, accepted deliveries, revenue or profit. The earlier **4 + 8 + 8 = 20** workforce remains historical before this Blue expansion. The dated equipment/economy record below is retained; this note changes no price, recipe, contract, wage or financial result.
+
+[Complete certification owner](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) · [Supplied correction](../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_004_REBUILT/ORIGINAL/Book_Orange/KAIRA_HELKIR_BLUE_REVISION.md) · [Scoped integration audit](../../CHECKPOINTS/ORANGE_BLUE_LIVE_004_REBUILT/INTEGRATION_REPORT.md).
+
+---
+
+## Earlier records — retained; Helkir certification superseded only as above
+
 # Equipment and economy checkpoint · 2026-12-06
 
 MK163 now uses selected Rank 1–5 Shaping Card/personal Binding prices, revised conventional weapon/leather benchmarks, 40% independent R–V crystal buyback, seven approved equipment crystal recipes and reusable prepared-sigil enchanting. Service of 100–200 ELN is approved; 150 ELN and the reduced lighter-robe recipe remain working benchmarks/proposals. Crystal subtotals exclude unpriced inputs; historical Yellow contracts, access-Card 600-ELN scope and final robe tariffs remain OPEN. No dated transaction, story day or calendar changes.
