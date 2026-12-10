@@ -168,6 +168,10 @@ class Gate:
         for flag in ["zip_crc_passed", "safe_paths_case_unique_no_symlinks"]:
             self.check("source", "Recorded intake " + flag, source_map[flag] is True)
         archive = self.root / "_inbox" / source_map["archive_filename"]
+        if not archive.is_file() and (self.root / "_inbox").is_dir():
+            matches = list((self.root / "_inbox").rglob(source_map["archive_filename"]))
+            if len(matches) == 1:
+                archive = matches[0]
         if archive.is_file():
             self.check("archive", "Original archive hash", sha256(archive.read_bytes()) == source_map["archive_sha256"])
             with zipfile.ZipFile(archive) as zf:

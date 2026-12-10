@@ -2,10 +2,11 @@
   "status": "PASS",
   "baseline": "a57c497b11a86531aaeff5f44c2f72559d697c2c",
   "mode": "working_tree",
-  "checks_run": 351,
-  "checks_passed": 351,
+  "checks_run": 403,
+  "checks_passed": 403,
   "check_categories": {
     "source": 111,
+    "archive": 52,
     "certification": 63,
     "references": 26,
     "narrative": 26,
@@ -74,7 +75,6 @@
     "new_local_links_checked": 64
   },
   "notes": [
-    "Original ignored ZIP unavailable at this checkout; all preserved member hashes and intake safety receipt checked.",
     "Unrelated-art hashes are the documented pre-validation snapshot, not asserted to be intake-time hashes."
   ],
   "coverage_limit": "Supplied reconstructed handoff only; unavailable original Live 004 and full transcript are not claimed recovered.",
