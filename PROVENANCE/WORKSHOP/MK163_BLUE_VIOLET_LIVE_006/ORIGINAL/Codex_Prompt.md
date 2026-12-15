@@ -1,0 +1,1 @@
+Unpack MK163_Blue_Violet_Live_006.zip in MK163 staging. Read Executable.md and integrate this narrative-only delta after verifying Live005 is already integrated. Preserve L2, AERA and MK-ULTRA. Validate, commit, push and verify remote SHA; report conflicts and open decisions.

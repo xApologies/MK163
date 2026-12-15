@@ -1,3 +1,9 @@
+# White reserves · L2 Live 005
+
+Read the original supplement below with the [current Crown allocation and specialty trade rules](CURRENCY_AND_COMMODITY_EXCHANGE.md) and [mass values](GENESIS_CRYSTAL_MARKET_PRICES.md). Earlier references to routine White exchange purchases and unassigned base value are historical. The Crown dominates harvesting without an exclusive right to ownership. Occasional Crown auctions reserved for commoners coexist with private negotiation. The original supplement remains intact.
+
+---
+
 > **Delta 005 supplied supplement — preserved source, not a competing canonical owner.** Active decisions are reconciled in [WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md](CURRENCY_AND_COMMODITY_EXCHANGE.md), [WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/DOMAI.md](../ENVIRONMENT/DOMAI.md), [WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md](../../L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md). The complete original delivery bytes follow unchanged. Cross-domain explanations here do not override those owners or their explicit open parameters.
 
 # White Genesis Dust — Crown supply dominance, commercial circulation and social privilege

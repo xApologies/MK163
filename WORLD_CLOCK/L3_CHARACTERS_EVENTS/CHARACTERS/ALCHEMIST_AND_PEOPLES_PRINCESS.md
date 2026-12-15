@@ -1,3 +1,11 @@
+# Book Orange Blue · Aiselle and Princess illi
+
+Aiselle, the Alchemist, draws on relationships and favors throughout the kingdom. She can arrange ordinary social engagements independently of royal invitations. No particular guest, dinner or discovery is assigned to her. Kaira travels as illi’s friend. The Crown assignment belongs to Princess illi, with the public audit providing cover for the investigation. The pair use temporary luxury accommodation in City 52’s Violet District, outside White Civic Center hospitality. Kaira keeps her primary home in City 21.
+
+[Book Orange Blue](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Live 005 author selections](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/DECISIONS.md)
+
+---
+
 # illi’s Green Arc native repertoire and certification · cumulative 002
 
 [Complete native repertoire and Prime access limits](ILLI_NATIVE_GENESIS_EXPRESSION.md) · [Offensive certification: 54/91, Green](../EVENTS/ILLI_ACCORD_REGISTRY_CERTIFICATION.md). illi is a White Awakened Blackstone Native Genesis Transduction graduate; her prodigy control and rapid formation do not imply broad repertoire, unlimited endurance or prior dungeon experience. The D06 expedition is her first selected delve. Station 5–13 scores retain their requested assistant allocation status; no specific Prime manifestation timing or general exam-rule change.

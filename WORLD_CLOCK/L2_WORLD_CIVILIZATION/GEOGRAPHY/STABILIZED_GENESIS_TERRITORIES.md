@@ -1,3 +1,13 @@
+# Book Orange · Coastal and inland holdings
+
+**City 70** is a small city directly on the ocean. The shore cuts off the usual ring, leaving a smaller, roughly semicircular arc of surrounding landed territory. Red and Yellow reach the beachfront at opposite ends. Orange lies between them, farthest inland. Orientation and exact boundaries remain OPEN. These ranks apply to surrounding land. The urban Green District contains the Raeon flagship store and the White noble remains the civic audit contact. How this venue fits the [general small-city urban plan](../CIVILIZATION/CHROMATIC_DISTRICTS.md) is OPEN.
+
+**Cities 49 and 69** are small, each with Red, Orange and Yellow landed ranks only. Leave their layouts OPEN. The City 49 Yellow family estate hosts the interview. The siblings’ holding site is unknown. The White District is central to containment in 49. Its schematic assigns no map coordinates or district count. The same layout is not assumed for 69.
+
+[Coastal evidence](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY70_EVIDENCE.md) · [City 49](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY70_TO_49.md) · [Hub I route](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/HUB_I_ROUTE.md) · [Staging land in City 52](RED_VIOLET_DUNGEON_CITY.md)
+
+---
+
 # Stabilized Genesis field territories — author-locked revision 003
 Standard circular stabilization radii (miles): small 80, large 130, capital 200. Increments +50, +70. Supersede provisional 130 small and 180 capital. Small city has three landed noble districts Red, Orange, Yellow; large and capital six Red through Violet. City 44 small, City 40 Blue capital. Other classifications deferred; do not infer from map alone. White lower nobility remains landless civic authority.
 

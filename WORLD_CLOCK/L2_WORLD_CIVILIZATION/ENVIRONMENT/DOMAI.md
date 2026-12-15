@@ -1,3 +1,9 @@
+# Recovery and disposition · L2 Live 005
+
+A mature core remains the principal source of White material. [Rare alternatives](../TECHNOLOGY/GENESIS_CRYSTALS_DUST_AND_VAEN.md) include both failed formations and Black Realm portal recoveries. The [Crown harvest estimate and distribution rules](../ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md) distinguish harvest activity from ownership. References to exchanges in the older records do not imply ordinary White stock. The existing response threshold, competition, geometry and unraveling remain unchanged.
+
+---
+
 # Green 004 character and economic continuity
 
 White Dust: mature domai heart/core sole ordinary White crystal source; breaking core triggers unraveling. Preserve rare incomplete-domai crystal exception from Kaira's history. Crown generally leaves Red/Orange to adventurers/noble houses, intervenes Yellow+, dominates supply without exclusive ownership; elite noble strike teams can harvest. King uses scarce material for trade, contracts, rewards; expensive and intermittently available, wealth not guarantee. Younger nobles may not yet be Awakened. No new price, frequency or yield. Preserve existing economic owners.

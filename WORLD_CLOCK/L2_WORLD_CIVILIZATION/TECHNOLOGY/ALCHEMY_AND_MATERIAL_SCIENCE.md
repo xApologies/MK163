@@ -1,3 +1,34 @@
+# Standard White Awakening · L2 Live 005
+
+Each of six chromatic assemblies carries a 1 kg White crystal anchor and associated chromatic crystal satellites. Three Red satellite anchors illustrate one possibility. The satellite count, chromatic quantities, exact geometry and sigil topology remain OPEN. A seventh White crystal anchor occupies the center. White Dust provides the conductive ru’ne network. This is a specific application of configurable alchemy, independent of the earlier Restoration example and its proposed cuts.
+
+| White input | Mass | Raw reference (ELN) |
+|---|---:|---:|
+| White crystal for the six chromatic assemblies | 6 × 1 kg | 438,000 |
+| Central White crystal | 1 kg | 73,000 |
+| White Dust for the conductive network | 1 kg | 73,000 |
+| Total | 8 kg | 584,000 |
+
+At [73,000 ELN/kg](../ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md), **7 kg of White crystal** accounts for **511,000 ELN** and **1 kg of White Dust** for **73,000 ELN**. The **584,000 ELN** subtotal excludes other resources, processing and services. [Specialty brokers](../ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md) negotiate finished potions. No fixed finished price is selected.
+
+Alchemical transformation organizes the Genesis content into a highly saturated liquid. It need not contain eight kilograms of suspended solids. Consumption, reuse, yield, conservation and energy accounting remain OPEN. The specified White inputs supersede earlier quantity and cost deferrals only for standard Awakening. Kaira’s exceptional Stone Hollow circumstances and the general optional use of Dust remain intact. See [White Awakening](../BIOLOGY/WHITE_AWAKENING.md).
+
+## Genesis suppression in MK163
+
+Recurring suppression blocks personal access for native Shaping, Bindings and Cards. Ordinary suppression passes. Oversaturation can permanently block conscious access to the Genesis Field through the brain’s Genesis channels. The current working explanation is damage to the continuity of existing channels, like fraying strands separating. This replaces the intact-channel binding hypothesis. Precise structure, process, duration, recovery and effects on external enchantments or independent bonded entities remain OPEN. The potion’s name alone does not identify it with AERA-S-0347.
+
+Before City 70 there was no known way to restore access after permanent suppression. The society can impose it for certain magical crimes, with particulars of law and sentencing OPEN. One private restoration at City 70 establishes exceptional possibility. Kaira supplied both companions through Genesis Link, the Black Vaelith stabilized biology through Coherence and the Black Sprite restored access through Resolution. Together they restored the whole existing channel system without creating new channels. The intervention was exceptionally risky. Repeatability, disclosure, institutional response and sentencing consequences remain OPEN. This does not establish a universal remedy or an absolute historical first. It does not establish identical conditions for other survivors.
+
+The later [City 70 record](../../../BOOKS/ORANGE/ARCS/ARC_005/ARC.md) refines Live 005’s effect-only boundary. No operational method or preparation is selected.
+
+[Author decisions](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/DECISIONS.md) · [OPEN items](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/OPEN.md)
+
+## Workstation scope · Master 43
+
+The [optional modular arrangement](ALCHEMICAL_TABLES_AND_HOUSES.md) assigns the six peripheral White positions to the table and the central White position to its inserted slab. Earlier general-purpose layouts do not impose fixed colors on this array. Ingredient masses above come from the standard preparation independently of anchor counts.
+
+---
+
 > **Live Model 007 current authority — 2026-10-20:** Clarifies optional channel dust and narrative-led recipe development without canonizing proposed formulations. Only explicit supersessions below change earlier decisions; all previous record bytes remain intact.
 
 ## Live Model 007 integration

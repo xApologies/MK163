@@ -1,3 +1,9 @@
+# Education in a long-lived society · L2 Live 005
+
+The kingdom’s [research and professional development examples](../PROFESSIONS/PROFESSIONAL_CLASSIFICATION.md) place Blackstone’s conceptual studies in a longer career. They prescribe no enrollment age, change to a semester, new course or revision to the existing recognition rules.
+
+---
+
 # Ordinary paper supply and printing · 2026-11-29
 
 [Paper manufacturing](../TECHNOLOGY/PAPER_MANUFACTURING.md) and [Phase Printing/bookbinding](../TECHNOLOGY/PHASE_PRINTING.md) supply the civilizational context for books and stationery. This reference changes no bookstore transaction, curriculum, dated plan or introduction date. [Existing Maege stationery owner](../TECHNOLOGY/MAEGE_GLASS_AND_CONSTRUCTS.md) continues to govern Days217/224; material retirement and stylus scope remain pending.

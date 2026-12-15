@@ -1,3 +1,25 @@
+# Lifespan and appearance · L2 Live 005
+
+In MK163, **about 150 years** replaces the earlier innate working figure of about 130 years below. Ordinary childhood and puberty lead into adulthood at about 18–20, followed by prolonged youth and accelerated decline late in life.
+
+| Development | Ordinary working range | Advanced or exceptional cases |
+|---|---|---|
+| Innate Neurogenesis | About 150 years | About 200–250 years with advanced maintenance |
+| All six chromatic potions | About 250–270 years, also described more broadly as roughly 250–300 | Approaching 400 years |
+| White Awakened | Typically 400–500 years | Exceptional cases around 700 years |
+
+## Illustrative appearances
+
+- **Innate.** A young adult might look 20–24 for roughly the next fifty years, appear in their late forties at 100 and age rapidly over the last decade.
+- **Chromatic.** Someone might look in their early twenties at 130–150 and about forty at 200. An advanced practitioner might still look in their early twenties at 200.
+- **White Awakened.** A person might look in their twenties at 35, around thirty at 100 and about thirty-five at 200.
+
+These examples define no fixed curve, guaranteed lifespan, universal brain maturity age or formal social age brackets. Longevity after a partial chromatic regimen remains OPEN. See [potion routes and internal circulation](NEUROGENESIS_AND_CHROMATIC_POTIONS.md), [education and professional recognition](../PROFESSIONS/PROFESSIONAL_CLASSIFICATION.md) and [noble households](../CIVILIZATION/NOBILITY_AND_CIVIC_AUTHORITY.md). All other earlier ranges and qualifications retain their scope.
+
+[Author decisions](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/DECISIONS.md) · [OPEN items](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/OPEN.md)
+
+---
+
 # Qualitative aging course — equipment/economy workshop 2026-12-06
 
 Childhood and puberty proceed normally. Aging slows in early adulthood, permitting a prolonged youthful appearance, then accelerates near the end of life. The discussion's ages 20–50 looking youthful are illustrative, not a fixed transformation curve or guaranteed death age. Long lives make extended saving plausible without selecting a compulsory savings rate or progression gate.

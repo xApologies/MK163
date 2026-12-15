@@ -1,3 +1,19 @@
+# Book Orange Blue · Master 43
+
+**Resume inside City 69.** Princess illi and Kaira entered on foot under a limited exception to lockdown. The delegation camps outside. The first encounter, response and departure remain OPEN. City 50 is prospective.
+
+[Full city sequence](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) · [Orange macro](../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Relative continuity](../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Crown case register](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md)
+
+Green remains closed at the palace shrug. The caravan travels 21 → 46 → 49 → 52. The personal investigation follows 52 → 70 → 49 → 69 → 50. The first City 49 transit is separate from the Yellow family interview. The returned City 52 witness saw distant fireworks. The City 70 survivor recalls the ocean scent and regains conscious access privately. City 49’s siblings yield no actionable clue. No absolute days were added. The Violet informant and White dismantling remain ahead.
+
+[White benchmark](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md) · [Cardsmithing](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) · [Affliction and acquired disease](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) · [Integration and source audit](../../CHECKPOINTS/ORANGE_BLUE_LIVE_007_MASTER_43/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier records and their scope
+
+Master 43 governs the current frontier. The earlier discussion milestone, residence wording, demand uncertainty, White valuation, survival estimate and engraving tools below retain historical scope wherever the linked updates supersede them. Earlier sources and unrelated selections remain in force.
+
 # Current certification correction — Orange Blue Live 004
 
 Kaira's existing Book Orange Green Helkir qualification is **Blue, 76/91**. Stations 06 (Muscular Restoration) and 07 (Skeletal Restoration) are revised from 7 to 5; the other eleven scores, all thirteen station labels and Registry rules remain. **Blue Support 77/91** and **illi's Green Offensive 54/91** are unchanged. Sprite and Vaelith jointly heal; Kaira personally performs none. This is a retrospective correction to the same examination, not a new exam, demotion or dated event. Future progress is possible, not automatic promotion.

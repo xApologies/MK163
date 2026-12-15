@@ -1,3 +1,23 @@
+# White acquisition and allocation · L2 Live 005
+
+## Negotiated trade
+
+The public exchange stocks ordinary Red–Violet material. White crystal and White Dust are outside ordinary exchange inventory and the 40% independent crystal buyback. Use the [base schedule](GENESIS_CRYSTAL_MARKET_PRICES.md) for crystal and Dust alike. A specialty broker negotiates raw White crystal, White Dust and finished Awakening Potion sales. The 73,000 ELN/kg raw benchmark guarantees neither a quote nor a supply. Availability is intermittent. Brokerage fees and finished prices remain OPEN. Wealthy domestic and international merchants may acquire material. Other kingdoms’ economies remain undeveloped.
+
+## Crown harvest and vaults
+
+The Crown generally leaves Red and Orange domai to independent groups and intervenes at Yellow through Violet. Its forces conduct an estimated **87–90% of harvesting**. This estimates activity. It fixes neither the mass recovered nor the share held or allocated. The earlier 70–80% ownership or allocation estimate measures something different. No current ownership quota is established. Independent harvests, private holdings and bank reserves remain possible. See [domai competition](../ENVIRONMENT/DOMAI.md) and [exceptional White sources](../TECHNOLOGY/GENESIS_CRYSTALS_DUST_AND_VAEN.md).
+
+The Crown can retain its reserves or release material through contracts, favors, rewards for stewardship or service, negotiated fiscal and tax arrangements, and political agreements. Vaults do not routinely retail White material. The Crown occasionally releases reserves at **commoner-exclusive auctions** for public goodwill. Nobility cannot participate in those designated auctions. Private brokerage remains available. No mandatory entitlement, lot size, timetable, detailed auction rules or individual allocation terms are established.
+
+## Scope of prior records
+
+This supersedes earlier ordinary White exchange access, separate unknown Dust base valuation and uncertainty about whether ordinary crystal buyback covers White. The earlier trade accounts below remain historical in those respects, including the October Delta 005 text. Existing denomination and banking rules, Crown primary supply, historical purchases, Yellow contract, Card and Binding schedules and all unrelated OPEN terms stand.
+
+[Author decisions](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/DECISIONS.md) · [OPEN items](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/OPEN.md)
+
+---
+
 # Current equipment/economy exchange scope · 2026-12-06
 
 **APPROVED / PRESERVED.** In MK163, the Crown controls ordinary Red–Violet [Genesis Mines](../ENVIRONMENT/GENESIS_MINES.md) and supplies the public exchange as its primary commercial crystal source. Independent dungeon harvesters are a separate source: their ordinary crystal buyback is **40% of the unchanged retail reference**, as detailed in [current crystal prices](GENESIS_CRYSTAL_MARKET_PRICES.md). Crown primary supply is not remunerated through that independent-harvester rule. Mining output, extraction/replenishment rates and expedition yields remain unselected.

@@ -1,3 +1,19 @@
+# Aithren livelihoods and Awakening · L2 Live 005
+
+Progress through Red and Orange often takes repeated, demanding work. Yellow marks a strategic threshold as ranged hazards enter the picture. Durable Bindings and suitable equipment help aithren reach higher strata and harvest there. Cards can be lost or damaged. The rupture mechanism and exact Binding capacity remain OPEN. Dimensional storage improves hauling without a fixed carrying allowance.
+
+A vaelum of 50–60 can field smaller groups. An illustrative seven-person team includes a Guardian, two Offensive specialists, one combat Support, one Helkir and two environmental Support members who alternate to manage fatigue. Neither that roster nor equal shares are compulsory.
+
+## Illustrative expedition economics
+
+At [ordinary crystal buyback](../ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md), 100 kg of Violet crystal at 2,000 ELN/kg yields 200,000 ELN gross. Seven equal shares work out to 28,571.43 ELN each before expenses. At that rate, 21 full-share expeditions would cover the [584,000 ELN White input benchmark](../TECHNOLOGY/ALCHEMY_AND_MATERIAL_SCIENCE.md). This uses unrounded shares and excludes all other potion costs. Dust and vaen could earn additional revenue.
+
+With expenses and mixed expeditions, seven to ten years is illustrative for established elite aithren. No yield, savings rate, finished price or individual purchase is guaranteed. Many aithren have already taken chromatic potions, making them [ineligible for White Awakening](../BIOLOGY/NEUROGENESIS_AND_CHROMATIC_POTIONS.md). They may instead finance Awakening for eligible children, as may merchants and other prosperous families. Access depends on availability.
+
+[Author decisions](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/DECISIONS.md) · [OPEN items](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/OPEN.md)
+
+---
+
 # Crown Registry · professional services, locations and access
 
 ## 1. Identity, scope and jurisdiction

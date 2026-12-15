@@ -1,5 +1,12 @@
 # Completed Green Arc — evidence and knowledge boundaries
-Cartel based City67, western Green political Domain, expands across mountain pass into Blue Domain; no Violet Domain ransom operations yet. Author knowledge, not automatic Crown certainty. Regional Green accents differ from Blue (same kingdom, not necessarily separate language). All three victims recall nonlocal accents, affluent residences; good meals supporting observation. Victims returned after ransom, not rescue. Exchange mechanism/goods remain open.
+Cartel based City67, western Green political Domain, expands across mountain pass into Blue Domain; no Violet Domain ransom operations yet. Author knowledge, not automatic Crown certainty. Regional Green accents differ from Blue (same kingdom, not necessarily separate language). All three victims recall nonlocal accents, affluent residences; good meals supporting observation. Victims returned after ransom, not rescue. The exchange mechanism remains OPEN.
+
+## Shared conditions of captivity and Crown interest
+
+In Cities **44, 39 and 65** all three experienced recurring Genesis suppression during captivity. Each lost personal access for native Shaping, Bindings and Cards. This adds no witness recollection or case-specific method, duration, recovery interval, effect on external enchantments or constraint on independently acting companions. Each kidnapping demand includes **1 kg White Genesis Crystal plus money**. The cash amount remains OPEN. These three cases remain separate from the [Blue and Violet registry](ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md). An abnormal pattern of requests for White material from Crown vaults beyond normal allocations gives the Crown another reason to act. The discovery sequence, evidence, source of any payment and cartel purpose remain OPEN. All three returns after paid ransoms stand.
+
+[White reserves and allocation](../../L2_WORLD_CIVILIZATION/ECONOMY/WHITE_DUST_CROWN_POLITICAL_ECONOMY.md) · [Fictional suppression](../../L2_WORLD_CIVILIZATION/TECHNOLOGY/ALCHEMY_AND_MATERIAL_SCIENCE.md)
+
 ## City44 — daughter
 Author location Red territory. Six fragments: expensive distinctive aromatic cigar leaf associated with Red territory; nonlocal speech; alias referring specifically to Red noble (Fox placeholder only, final alias open); affluent suite (bathroom left, sitting room middle, bedroom right; guards converse in sitting room); alias associated with prior City39 Masquerade; nicer meals. Masquerade genuine social event concealing meeting of certain nobles/others concerning ransom network at author level; illi knows reference only. No proof of Red noble guilt from cigar or land alone. Exact estate, scent, alias and words open.
 ## City39 — daughter

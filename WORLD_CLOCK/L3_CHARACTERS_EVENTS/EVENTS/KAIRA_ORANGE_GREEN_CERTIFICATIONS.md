@@ -20,6 +20,12 @@ Author-approved outcomes. Registry attributes bonded entities' operational contr
 Support 77/91, floor(77/13)=5 Blue; one point below Violet. All protected allies survive. Helkir 76/91, floor(76/13)=5 Blue. Sprite and Vaelith jointly perform all healing; Kaira performs none. Lower restoration grades reflect anatomical knowledge and experience, not lack of innate power. Scores selected by assistant at author request and accepted in subsequent macro sequence. Preserve general scoring rules and unresolved damage calibration. No exact techniques or timings assigned. Sequence: illi offense and Kaira support, reunion, illi encourages Helkir, then recruitment.
 
 
+## Scope of credit · Master 43
+
+The Binding allows the Vaelith to count as a summoned entity. The assessment principle extends across Kaira’s summons. The Vaelith carried most of the joint healing with the Sprite. Kaira performed none and has no healer education. Her later energy contribution in City 70 gives her no personal diagnostic authority at City 49. The original scores and test rules stand.
+
+[Author clarification](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/ACCORD_HELKIR.md) · [Registry rules](../../L2_WORLD_CIVILIZATION/INSTITUTIONS/ACCORD_REGISTRY_EXAMINATIONS.md)
+
 ## Retrospective Helkir correction — Orange Blue Live 004
 
 The supplied rebuilt handoff records the author's request for **Blue rather than Violet** and attributes selection of the two revised station scores to the assistant. The correction changes only **station 06, Muscular Restoration: 7 → 5**, and **station 07, Skeletal Restoration: 7 → 5**. All thirteen station names and the other eleven Helkir scores remain unchanged, as do every Support configuration and score. The original eighty-point result is superseded: **80 − 2 − 2 = 76 points**, giving **76/91; floor(76/13) = 5, Blue**. Existing rank bands remain **Blue 65–77, Violet 78–90, White 91**; the Registry's general examination rules are unchanged.

@@ -1,3 +1,11 @@
+# Raw-material cross-reference · L2 Live 005
+
+The White raw crystal quotation in the retained Checkpoint 014 reference below is historical. Use the [current White material benchmark](../ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md). Diamond masses, charge arithmetic, chromatic crystal prices and the distinction between stored energy and crystal structure are unchanged.
+
+The [six comparison Cards bought in City 52](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) are ordinary single-basin charging Cards. Each transfers its matching energy into a diamond. All six active permit charging across six colors. Adventurers commonly carry a charged diamond to draw on when a basin is fatigued. Sale of charged diamonds is also possible. Specific sale arrangements and storage mechanics remain OPEN. This use adds no charge matrix row or Amplification component.
+
+---
+
 # Genesis diamonds · global charge, mass and stored-energy reference
 
 **Current source: pouch 015 / cumulative 014, November 10.** World Clock scope across arcs; this does not change Orange scenes. A charged diamond stores organized, docile energy. Basin extraction/organization fatigue was paid upfront during charging; discharge does not itself incur that extraction fatigue. Concept, geometry, knowledge, conscious Shaping execution and any other physiological/control burden are not automatically removed. Whether every other form of fatigue disappears is OPEN.

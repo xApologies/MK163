@@ -1,3 +1,11 @@
+# Book Orange Blue · City 70 Raeon
+
+The Green District flagship store hosts a major three-day Raeon tournament. Kaira registers and shops for game cards on her second full day in City 70. Competition occupies full days 3–5, weekdays 4–6. Her overall placement is **Blue**. Numerical finish, deck changes, format, rewards and absolute dates are OPEN. This event leaves the recurring salon and shop calendar below intact. Keep these cards separate from the six basin-access Genesis Cards.
+
+[Beach and tournament](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) · [Author schedule](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY70_BEACH.md)
+
+---
+
 # Tournament recurrence cross-reference · 2026-11-21
 
 The King’s Tournament is now **triennial**, superseding the older quadrennial description below. [The single tournament owner](KINGS_TOURNAMENT.md) governs recurrence, unchanged race format and the OPEN absolute schedule for Kaira’s second participation at the end of Book Blue Red. Regular raeon weekday schedules and all dated Book Red selections remain unchanged.

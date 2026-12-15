@@ -2,7 +2,7 @@
 
 ## Arc identity
 
-Stable ID: MK163-ORANGE-ARC-005. Book: Orange. Working title: Blue. Current continuation: rebuilt Live 004, retaining Live 003 and the December 9 scoped author confirmation.
+Stable ID: MK163-ORANGE-ARC-005. Book: Orange. Working title: Blue. Master 43 continues through the City 69 lockdown, retaining the earlier decisions except where explicitly superseded.
 
 ## Narrative objective
 
@@ -10,17 +10,19 @@ Continue illi's Crown investigation alongside Kaira's Amplification-System devel
 
 ## Entry state
 
-Green remains closed at the City 21 palace shrug. The younger Green noble son identified at City 39 remains an early questioning subject without new testimony, guilt or result. Kaira accompanies illi's royal entourage; Day 1801 and all prior dated rows remain unchanged.
+Green remains closed at the City 21 palace shrug. The younger Green noble son identified at City 39 remains an early questioning subject without new testimony, guilt or result. Kaira accompanies illi’s royal entourage as a friend. illi owns the investigation. Aiselle can arrange independent social engagements through her kingdom-wide connections and favors. The Crown is also concerned by unusual requests for White reserves associated with ransom demands. Day 1801 and all prior dated rows remain unchanged.
 
 ## Principal conflict
 
-Crown investigation, research/fabrication/testing and independent delving proceed as parallel tracks. A new group's intended expedition has no selected objective, destination or outcome and need not be connected to the case.
+Crown investigation, research/fabrication/testing and independent delving proceed as parallel tracks. The group returns from a hugely successful first delve independent of the investigation. Its route, objective, encounters, haul and assignments remain OPEN.
 
 ## Major events
 
+The [shared Blue and Violet case register](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md) covers three western hubs and three unassigned locations in one investigation. Its 15 cities and 17 victims (11 female, 6 male) exclude the three earlier Green cases. Each kidnapping demand includes **1 kg White Genesis Crystal plus money**. The cash amount remains OPEN. Joint or separate demands in Cities 49 and 55 and payments for these new cases remain OPEN. No route follows from the register alone.
+
 The [complete current Blue macro](../../BOOK_MACRO_OUTLINE.md#blue-arc-current) owns the full recovered primary cluster, City 52 choice/King's facepalm, three-day City 21 → 46 → 49 → 52 royal-caravan route and public audit/embedded agents. Recovery timestamps are not narrative dates. The [relative continuity view](../../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) adds no absolute day.
 
-The author confirms the **secondary cluster Cities 37, 67, 66 and 35**, **Kaira and illi establishing residence in City 52's Violet District**, and illi beginning with **municipal records and White nobility before the six landed noble houses**. This selects no dialogue, investigative finding, guilt or new character knowledge of the City 67 base.
+The author confirms the **secondary cluster Cities 37, 67, 66 and 35**, **temporary luxury lodging for Kaira and illi in City 52’s Violet District** (Live 005 limits the earlier residence selection and excludes White Civic Center hospitality), and illi beginning with **municipal records and White nobility before the six landed noble houses**. This selects no dialogue, investigative finding, guilt or new character knowledge of the City 67 base.
 
 Approximately **60–70% of City 52 Transductionists have adopted Chainmail Robes**. During Blue, Kaira expands City 52 from **four to eight blacksmiths**. Cities **52, 40 and 21 each have eight smiths and a production target of 24 robes per accounting month**: **24 smiths and 72 robes targeted in total**. Targets are not actual sales, accepted deliveries, revenue or profit. The earlier **4 + 8 + 8 = 20** workforce remains historical canon before this expansion; no absolute date, hiring terms or accounting-month duration is assigned.
 
@@ -32,9 +34,13 @@ The [complete recovered outing table](../../BOOK_MACRO_OUTLINE.md#blue-live-004-
 
 The [certification owner](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) retrospectively corrects Kaira's Helkir result to **Blue 76/91**, through Sprite and Vaelith rather than personal healing. Only stations 06 and 07 change 7 → 5; this is not a new exam or demotion. Kaira's Support 77/91, illi's Offensive 54/91, D06's 80 hours and chronology remain unchanged.
 
+The [full city record](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) follows the **52 → 70 → 49 → 69 → 50** investigation separately from the opening caravan. In City 52 the successful return prompts paper designs, the abecca shop work and later social conversation with a mathematician. The White District garden walk yields affluent accommodation, good food and distant fireworks. Only the author knows the adjacent Red and Violet land assignments. Kaira buys six ordinary study Cards. The future four-Card system and traveling workstation remain unbuilt.
+
+After one travel day the pair spend a day at the beach. City 70 gives Kaira a Blue Raeon finish and an insight from a private exceptional restoration through Link, Coherence and Resolution. Ocean scent is the only location clue. Red versus Yellow remains OPEN. The later City 49 visit brings concurrent local triage and eight-spoke construction against the acquired disease. The Yellow siblings received no suppression potion and yield no actionable evidence. illi wants answers for her father. The companions help protect the traveling party.
+
 ## Exit state and current writing position
 
-Resume at the **Yellow-crystal / Genesis-dust discussion** following the equipment/economy workshop. No new expedition departure, objective, destination, outcome or Black portal is selected. This is an outlined continuation, not the end of Blue; the wider investigation continues. Existing Violet informant and White cartel-dismantling plans remain later outcomes.
+**Resume inside City 69.** Kaira and illi enter on foot under a limited exception to lockdown. The delegation camps outside. First encounter, departure and outcomes are OPEN. City 50 remains prospective. This is an outlined continuation, not the end of Blue; the wider investigation continues. Existing Violet informant and White cartel-dismantling plans remain later outcomes.
 
 ## Dependencies
 
@@ -42,7 +48,7 @@ Resume at the **Yellow-crystal / Genesis-dust discussion** following the equipme
 
 ## Status
 
-Macro outline and scoped recovery. No chapters, prose, exact dialogue or new absolute dates. The [Live 003 clarification](../../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md) governs recruitment. The [December 9 author directive](../../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md) confirms the six cluster, residence, investigation-order, adoption, expansion and production-target decisions; they are no longer pending verification. The unrelated precise council/foothold formulation remains pending, engineering gaps remain OPEN and the Yellow-crystal / Genesis-dust discussion remains the frontier.
+Macro outline and scoped recovery. No chapters, prose, exact dialogue or new absolute dates. The [Live 003 clarification](../../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md) governs recruitment. The [December 9 author directive](../../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md) confirms the six cluster, residence, investigation-order, adoption, expansion and production-target decisions; they are no longer pending verification. The unrelated precise council/foothold formulation remains pending, engineering gaps remain OPEN and Live 005 limits the Violet District stay to temporary lodging. The earlier Yellow-crystal and Dust discussion is retained as a milestone.
 
 The [rebuilt Live 004 source](../../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_004_REBUILT/ORIGINAL/Book_Orange/BLUE_LIVE_004.md) establishes friendship while distinguishing possible later delves from unverified outing recovery. It is reconstructed from Live 003 and a visible response, not the unavailable original Live 004 or an exhaustive transcript. [Scoped integration and validation](../../../../CHECKPOINTS/ORANGE_BLUE_LIVE_004_REBUILT/INTEGRATION_REPORT.md).
 

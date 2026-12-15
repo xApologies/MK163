@@ -1,3 +1,9 @@
+# Access to White Awakening · L2 Live 005
+
+The [standard preparation](../TECHNOLOGY/ALCHEMY_AND_MATERIAL_SCIENCE.md) establishes the White inputs for ordinary practice. [Chromatic enhancement](NEUROGENESIS_AND_CHROMATIC_POTIONS.md) and White Awakening remain mutually exclusive. The [age and appearance examples](LONGEVITY.md) set no mandatory age for Awakening. Individual pigmentation and Kaira’s distinct later eye transformation remain as recorded. [Access through wealth or patronage](../CIVILIZATION/NOBILITY_AND_CIVIC_AUTHORITY.md) confers no title.
+
+---
+
 # Delta 022 · distinguish mutually exclusive potion routes
 
 The [current MK163 potion owner](NEUROGENESIS_AND_CHROMATIC_POTIONS.md) records the author-selected rule that Genesis potions and Awakening potions cannot both be taken. The Alchemist is not Awakened; Kaira's already-established Awakening remains. This adds no new Awakening mechanism, dosage, phenotype or timing and does not rewrite inherited source quotations.

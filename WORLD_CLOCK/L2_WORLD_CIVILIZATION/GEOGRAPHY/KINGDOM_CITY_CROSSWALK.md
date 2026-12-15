@@ -1,3 +1,19 @@
+# Book Orange · Hub I geography
+
+The three-day public caravan goes 21 → 46 → 49 → 52. City 49 is transit there. The personal investigation goes 52 → 70 → 49 → 69 → 50. At the current frontier **illi and Kaira have just entered City 69 on foot under lockdown**. The delegation camps outside and City 50 is prospective. These routes imply no additional political assignments or mapped intercity edges.
+
+| City | Scope |
+| --- | --- |
+| 52 | Green political domain, Blue dungeon B3. Temporary Violet District lodging, White District dinner. [Violet staging land and adjacent Red estate](RED_VIOLET_DUNGEON_CITY.md). |
+| 70 | Small oceanfront city with Green District flagship store. [Three coastal or inland holdings](STABILIZED_GENESIS_TERRITORIES.md). |
+| 49 | Small city, separate return to interview the Yellow family outside the city. |
+| 69 | Small city under lockdown. Like 49, only Red, Orange and Yellow landed ranks. |
+| 50 | Intended next stop only. |
+
+[Investigation and knowledge boundaries](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) · [Full case register](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md)
+
+---
+
 # Scoped Green 004 addition
 
 City44 small/D06 Green dungeon; City39 large, Orange Genesis mine support, six landed territories; City65 small, selected7×7-mile footprint, regional/domain stone-block manufacture, no mine/dungeon; City40 Blue capital; City21 prime/royal capital. City67 cartel origin is author knowledge in western Green political Domain; expansion crosses the mountain pass into Blue, no Violet ransom operations yet. City39 → City65 and City65 → City40 durations remain OPEN. Political domains, urban districts and surrounding landed territories are distinct; no map boundaries or new city counts.

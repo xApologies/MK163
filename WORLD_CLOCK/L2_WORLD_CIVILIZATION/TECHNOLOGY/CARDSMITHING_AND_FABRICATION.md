@@ -1,3 +1,28 @@
+# Kaira’s two Cardsmithing workspaces
+
+## Original desk
+
+Kaira ordered the native-blackwood desk in City 40 on Day 899 of Book Red and installed it on Day 900. The [original purchase and engraving record](#workstation-at-the-green-district-apartment) uses Genesis Chalk on removable gold plates from the outset. Her desk is now at her primary home in the Green District of City 21, the Violet Domain’s royal capital. The date and method of moving it remain OPEN. Compatibility with the later inlay remains OPEN for both the four gold plates from Day 899 and the two large reusable gold plates from Day 1013.
+
+## Traveling table
+
+**Book Orange Blue · author plan.** The second table remains on paper. Kaira sketches it as she works through the Amplification problem after her successful return with the new vaelum. She has no traveling table at the White District dinner. She later buys six finished single-basin Cards to compare, without obtaining a table, plates or crafting materials for this research. The final design below belongs to the author’s plan, beyond what Kaira knows at that point. Her eventual purchase of a separate table and [transport in the White Dimensional Ring](DIMENSIONAL_STORAGE.md) are planned. She has yet to purchase, receive or set up this table. Amplification fabrication and testing remain ahead.
+
+| Component | Selected working design |
+|---|---|
+| Table | Four by six feet, made of the same naturally black native hardwood as her first desk. The timber species is unnamed. The table owns the recessed inlay, permanent vaen anchors, ru’ne channels and peripheral Genesis Crystal anchors. |
+| Energy positions | **24 configurable Genesis Crystal anchors**, six per side. The inserted sigil determines placement and routing. Multiple crystals can share a basin and positions can remain unused. The six chromatic positions in the earlier workbench sketch below describe that example only. |
+| Slab | The specialized sigil and any operation-specific central anchor belong to the interchangeable slab. Spatial locking sigils on its underside pair with those inside the recess to hold alignment. Slabs can be exchanged and stored. |
+| Sizing | Small, medium and large refer to the recess. The outside measurements leave Kaira’s recess class OPEN. |
+
+The selected preparation uses [Genesis Chalk and an enchanted engraving stylus](SIGIL_ENGINEERING.md). Kaira draws the vaen and Genesis Crystal anchor sigils and connecting ru’ne paths to the embedded plate. She activates the stylus and traces the marks. The chalk is consumed and the blackwood dissolves along the lines, leaving permanent recessed channels. The workstation sigil remains unfired. Swapping slabs requires no fresh engraving. This is the method planned for the table, with no new dated scene.
+
+How freehand routing fits the fixed positions and permanent channels across different slabs remains OPEN. So do vaen anchor counts and positions, recess dimensions, adapters, materials for slabs, transport assembled or in parts, table profile, maker, inventory, cost, purchase city, timing, delivery and first use. The design supplies no new recipe, release mechanism, Card compatibility guarantee or change to prior Shield and Beam results.
+
+[AERA modular workstation owner](https://github.com/xApologies/AERA/blob/d4eb1809a99bb99b79e540c65ccbddf50336c505/L2/SIGILS_ARCHITECTS_VELIS.md#modular-transductive-workstations) · [Pinned revision and hashes](../../../CHECKPOINTS/ORANGE_BLUE_LIVE_007_MASTER_43/UPSTREAM_REFERENCE.json) · [Selected implementation](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/BLUE_LIVE007.md) · [Original and traveling equipment](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/TRAVELING_WORKSTATION.md) · [Desk placement and wood](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/BLUE_RETURN.md) · [Engraving decision](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CHALK_DESIGN.md) · [Study Cards](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/SIX_CARDS.md)
+
+---
+
 # Days 1013–1016 · dual-bypass Shield and Genesis Beam
 
 Day 1013 purchases include four vaen, two additional large gold sigil plates for the native-blackwood desk, Genesis Crystals and ordinary fabrication supplies. The plates are rectangular or square, reusable apparatus. Their dimensions, prices and the consumable quantities are open. Three days of work on Days 1014–1016 complete both Cards on Day 1016.
@@ -46,11 +71,15 @@ Day 899 equipment purchases total **3,210 eln**, separate from vaen and consumab
 |---|---:|
 | Thick native-blackwood desk and matching blackwood stool | 3,100 eln |
 | Four blank square gold sigil plates at 15 eln each | 60 eln |
-| Professional precision engraving chisels, hammers, chalk pencils and accessories | 50 eln |
+| Precision engraving stylus, Genesis Chalk and accessories | 50 eln |
 
 The naturally black hardwood desk has an orthogonal inverted-U profile, a thick rectangular top and two full slab sides with open space beneath. It has no drawers, conventional legs or crossbar. The timber species is OPEN. Delivery and installation are on Day 900. At her matching stool, Kaira has her first personally owned professional workspace and her first major luxury furnishing beyond her self-made robe, funded by her robe business.
 
-Gold is phase-field growable in AERA, and its softness suits manual engraving. Underside mass-reduction stamps are possible. Plate size and thickness remain OPEN. On Days 901–902 Kaira marks the removable plates with chalk pencils, engraves custom physical ru’ne sigils by hand with chisel and hammer, and inspects the preparatory work. The interchangeable plates supply purpose-specific apparatus. The separate maege-glass Card substrate carries the persistent encoded manifold. The professional workbench process below still uses a central Card anchor, resource anchors, coupled projection, practitioner styluses and stabilization. Kaira works by the assisted route with paired vaen on Days 903–904. Crystal quantities, placement, material slots, exact geometry, stabilization steps, intermediate attempts, losses and measured performance remain OPEN.
+Gold is phase-field growable in AERA, and its softness suits manual engraving. Underside mass-reduction stamps are possible. Plate size and thickness remain OPEN. On Day 901 Kaira draws custom physical ru’ne sigils in [Genesis Chalk](SIGIL_ENGINEERING.md) on the removable gold plates. She activates the enchanted engraving stylus and follows each line without smearing it. Energy from the chalk dissolves the gold directly beneath the trace, leaving a permanent recessed channel. On Day 902 she completes and inspects the preparatory engraving. The [author correction](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/BOOK_RED_REVISION.md) applies from the original purchase. Hammer and chisel remain a traditional technique elsewhere. No individual tool price or chalk width is selected.
+
+The two projection styluses manipulate the coupled topology during manufacture. Physical interchangeability with the engraving stylus remains OPEN.
+
+The interchangeable plates supply purpose-specific apparatus. The separate maege-glass Card substrate carries the persistent encoded manifold. The professional workbench process below still uses a central Card anchor, resource anchors, coupled projection, practitioner styluses and stabilization. Kaira works by the assisted route with paired vaen on Days 903–904. Crystal quantities, placement, material slots, exact geometry, stabilization steps, intermediate attempts, losses and measured performance remain OPEN.
 
 ### Catalogue and lifecycle
 

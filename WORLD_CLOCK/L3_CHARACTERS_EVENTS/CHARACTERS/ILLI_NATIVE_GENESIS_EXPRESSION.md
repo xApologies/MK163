@@ -18,6 +18,12 @@ Prime Elemental uses Red/Yellow/Violet basin configuration in AERA; ordinary Bin
 Catalog names may require later reconciliation; Genesis Shield is author-selected synonym for Absorption Shield. The other pure geometries are MK163 selections, not verified existing standalone AERA rows. Preserve six-stage lifecycle and fatigue constraints. No new numeric output, speed or persistence limits.
 
 
+## Book Orange Blue · Scope of the City 69 visit
+
+Princess illi specializes in native Genesis Expression and is still short of mastery as a Shaper. She wants answers for her father. The inconclusive City 49 interview leaves her frustrated with the investigation, without blaming the children. The prospect of investigating the City 69 case and the Black Vaelith and Black Sprite’s protection give the pair confidence to proceed. The companions stabilize the traveling party. No immunity, emergency summons, healing authority, promised cure or resumption of formal auditing follows.
+
+The lockdown exception allows only illi and Kaira to enter on foot. The delegation remains outside. Any assistance, first encounter and departure are OPEN. [Yellow family interview](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY49_FAMILY.md) · [Investigative purpose](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/HUB_I_ROUTE.md) · [Entry decision](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY69_ARRIVAL.md)
+
 ## Authority and navigation
 
 [Original complete source](../../../PROVENANCE/WORKSHOP/ORANGE_GREEN_002/ORIGINAL/canon/03_ILLI_NATIVE_EXPRESSION.md) · [Integration and reverse audit](../../../CHECKPOINTS/ORANGE_GREEN_002/INTEGRATION_REPORT.md) · [Book Orange sequence](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md). No absolute date is assigned by this record.

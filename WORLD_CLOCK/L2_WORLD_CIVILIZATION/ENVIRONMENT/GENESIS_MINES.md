@@ -1,3 +1,9 @@
+# Limits of ordinary supply · L2 Live 005
+
+[White material](../TECHNOLOGY/GENESIS_CRYSTALS_DUST_AND_VAEN.md) has no ordinary mine or dungeon cavern deposits. Rare Black Realm portal recovery supplements the two domai sources below. [Exchange rules](../ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md) exclude White from ordinary inventory and 40% buyback. The universal Dust buyback question remains OPEN.
+
+---
+
 # Crown-controlled primary crystal supply · MK163 economy
 
 **APPROVED — equipment/economy workshop, 2026-12-06.** In MK163, the Crown controls ordinary Red–Violet Genesis mines and supplies the public exchange. Mine output is the principal ordinary commercial crystal supply. This is a world-specific ownership/control and supply selection, not a universal requirement imposed on AERA or a new mining yield equation.

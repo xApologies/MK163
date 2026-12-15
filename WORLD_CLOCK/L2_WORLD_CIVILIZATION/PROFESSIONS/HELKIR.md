@@ -1,3 +1,13 @@
+# Book Orange Blue · Individual restoration during the outbreak
+
+A Helkir uses topological Coherence to restore a person’s natural biological state. In Cities 49 and 69, restoring one person leaves propagation of the [acquired geometry](../BIOLOGY/AFFLICTED.md) through the surrounding Genesis Fields unresolved. At triage stations Helkir care for patients while [Architects stabilize the field](ARCHITECTS_AND_VELIS.md). Whether Coherence alone removes every acquired distortion remains OPEN. No patient outcome is selected.
+
+Kaira has no healer education. Her [Accord Registry assessment](../INSTITUTIONS/ACCORD_REGISTRY_EXAMINATIONS.md) credits her bound companions’ performance. In [City 70](../../L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md), Kaira supplied energy during an exceptional reversal of suppression. That cooperation establishes neither personal diagnostic skill nor a treatment for the outbreak.
+
+[Helkir attribution](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/ACCORD_HELKIR.md) · [Individual care and distributed stabilization](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/AFFLICTION_AND_OUTBREAK.md) · [Triage](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY49_CONTAINMENT.md)
+
+---
+
 # Helkir assessment and environmental Support
 
 **Book Red consolidation · 2026-11-07.** [The 13 Helkir stations](../INSTITUTIONS/ACCORD_REGISTRY/HELKIR.md) assess sustainment and restoration of projected biological manifolds. The chosen Book Red Blue research contract is environmental **Support**: Kaira protects the expedition from domain pressure; she is not a dedicated combat helkir. This does not revoke the independent environmental coherence helkir role or settle the later proposed Vaelith scenario.

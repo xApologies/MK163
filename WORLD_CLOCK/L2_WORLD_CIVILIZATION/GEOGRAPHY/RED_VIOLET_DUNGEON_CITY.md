@@ -1,3 +1,13 @@
+# City 52 · B3 land and staging rights
+
+The city is in the **Green political domain**. B3 is a **Blue-ranked dungeon**. A **Violet-ranked landed noble** owns the land containing the dungeon and its permanent staging settlement, manages the staging area and derives substantial income from it. The approximately two-by-two-mile settlement covers about four square miles within a larger holding. Dungeon ownership itself, amounts and revenue mechanism are OPEN.
+
+**Author geography.** The neighboring **Red-ranked** holding borders that Violet territory. Its estate held the City 52 abductee within view of the distant staging-community fireworks. Red replaces the proposed Blue neighbor only. The adjacency follows Red → Orange → Yellow → Green → Blue → Violet → Red. The earlier approximately five miles describe city to settlement, with endpoints OPEN. That estimate gives no sightline length, estate location, orientation of the shared border, surrounding layout or landholder culpability. Keep the map unchanged.
+
+[City 52 evidence boundaries](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) · [Author decisions 10–14](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/WHITE_DISTRICT_DINNER.md)
+
+---
+
 # Corrected Book Red city identities · checkpoint 012
 
 City **43** is the original village hub (no new political assignment). **City 52**, in the Green political domain, is Kaira’s first independent city and the **B3 Blue-ranked dungeon** market; its original chainmail operation has **4 smiths**. **City 46** is the Green Domain capital, **V2 Violet-ranked dungeon**, and the Day **209** arrival/Day **210** stay at Aiselle’s residence. Departure from City 52 remains Day **202**, caravan travel Days **202–208**, and **City 40**, Blue capital/Blue dungeon/Blackstone, is reached Day **211**. City 40’s exact B-number is unassigned here; it is not assigned B3. **City 21** is the Violet/kingdom capital. City 46 is not a fourth production site. The earlier 010 City46-first-residence claim and its route contradiction are superseded/resolved; no date or unrelated dungeon is changed.

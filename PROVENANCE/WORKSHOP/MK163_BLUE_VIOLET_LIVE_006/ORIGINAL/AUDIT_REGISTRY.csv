@@ -1,0 +1,16 @@
+hub,city,victims,female_count,male_count
+I,52,female,1,0
+I,70,female,1,0
+I,49,brother and sister,1,1
+I,50,male,0,1
+I,69,female,1,0
+II,37,female,1,0
+II,67,male,0,1
+II,66,male,0,1
+II,35,female,1,0
+III,26,female,1,0
+III,64,female,1,0
+III,27,male,0,1
+Additional,42,female,1,0
+Additional,54,male,0,1
+Additional,55,two sisters; children,2,0

@@ -1,3 +1,15 @@
+# Generations and investment in Awakening · L2 Live 005
+
+[Long lives](../BIOLOGY/LONGEVITY.md) bring young adult nobles into the company of elders with centuries of experience. A relative lack of experience does not make these adults minors or inferior. Age, rank, authority and skill remain independent.
+
+Noble families often invest in White Awakening at maturity or later. Traditional expectations of house leadership and marriage alliances can motivate that investment. Society values prolonged youth and Awakened symmetry. These preferences neither determine a person’s worth nor impose compulsory gender roles. Individual agency and pigmentation remain intact.
+
+The kingdom’s established royal and noble demographics allow for young nobles who have yet to Awaken. [Crown allocations, designated auctions and private brokerage](../ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md) shape access. Commoners can obtain Awakening, which grants no noble rank. Family investment creates no requirement for a particular individual to pursue Awakening.
+
+[Author decisions](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/DECISIONS.md) · [OPEN items](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/OPEN.md)
+
+---
+
 # Scoped Green 004 addition
 
 White lower noble is landless civic administrator (may own private residence); landed nobles administer respective chromatic urban districts, collect residential/commercial property taxes, maintain district and support White administrator. Nobility and extramural land grants reward service. Extramural landowners may lease land/estates, collect property taxes, grow trees/vineyards or develop independent enterprises. City economic specialization does not dictate territorial enterprises. No new tax rates or legal instruments.

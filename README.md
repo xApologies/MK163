@@ -1,3 +1,23 @@
+# Book Orange Blue · Master 43
+
+**Resume inside City 69.** Princess illi and Kaira entered on foot under a limited exception to lockdown. The delegation camps outside. The first encounter, response and departure remain OPEN. City 50 is prospective.
+
+[Full city sequence](WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) · [Orange macro](BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Relative continuity](CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Crown case register](WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md)
+
+The audit covers 15 cities and 17 victims, separate from the three paid Green returns. Every demand includes 1 kg White Genesis Crystal plus money. The initial caravan passes through City 49 on the way to 52. Personal visits follow 52 → 70 → 49 → 69 → 50. City 52’s Violet District lodging is temporary. The first delve with Kaira’s new friends succeeds, while the recovered route, roles and haul remain unverified. The six purchased Cards are study examples. The traveling workstation and four-Card Amplification system remain plans.
+
+Distant fireworks in City 52 and ocean scent in City 70 give limited leads. Only the author knows the Red estate borders Violet staging land at B3. City 70’s Red versus Yellow choice stays OPEN. The private restoration combines Link, Coherence and Resolution. Kaira has no healer training. Her Blue Helkir 76/91, Support 77/91, illi’s Green Offensive 54/91 and D06’s 80 hours stand. City 49’s unsuppressed Yellow siblings yield no actionable clue. Local triage and eight-spoke stabilization are concurrent. No outcome is selected.
+
+White material is 73,000 ELN/kg, with 584,000 ELN of raw White inputs for standard Awakening. Book Red’s original engraving uses Genesis Chalk and an enchanted stylus. The inherited Affliction is distinct from the acquired disease. All calendar coordinates, the palace shrug, robe enterprise, Violet informant and White resolution stand.
+
+[White benchmark](WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md) · [Cardsmithing](WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) · [Affliction and acquired disease](WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) · [Integration and source audit](CHECKPOINTS/ORANGE_BLUE_LIVE_007_MASTER_43/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier records and their scope
+
+Master 43 governs the current frontier. The earlier discussion milestone, residence wording, demand uncertainty, White valuation, survival estimate and engraving tools below retain historical scope wherever the linked updates supersede them. Earlier sources and unrelated selections remain in force.
+
 # Orange Blue Live 004 — Helkir correction and vaelum friendship
 
 Kaira's Book Orange Green Helkir result is retrospectively **Blue, 76/91**, with only stations **06 Muscular Restoration** and **07 Skeletal Restoration** changed from 7/White to 5/Blue. The other eleven station scores, all thirteen tests and general Registry rules remain. `floor(76/13)=5`; Support remains **77/91 Blue**, illi Offensive **54/91 Green**, and **D06 remains 80 hours** across three 31-hour days. Sprite and Vaelith perform healing jointly; Kaira performs none. This corrects the original examination, not a new exam or in-story demotion. Earlier 80/Violet and 54/77/80 labels below are superseded only in this qualification scope. No calendar coordinate changes. [Canonical certification record](WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md).

@@ -1,0 +1,36 @@
+{
+  "repository": "https://github.com/xApologies/AERA",
+  "branch": "main",
+  "commit": "d4eb1809a99bb99b79e540c65ccbddf50336c505",
+  "verification": "GitHub commit API, ls-remote and fetched main matched at publication. SHA-256 values are over Git file bytes.",
+  "files": {
+    "L2/SIGILS_ARCHITECTS_VELIS.md": {
+      "sha256": "450ac2c5dfb3b15351ead3cd620c95f6bb1b3fb76edff5f80068a804cfbdb4b7",
+      "url": "https://github.com/xApologies/AERA/blob/d4eb1809a99bb99b79e540c65ccbddf50336c505/L2/SIGILS_ARCHITECTS_VELIS.md"
+    },
+    "L2/ALCHEMY_VAEN.md": {
+      "sha256": "89ccaaeb102e022f8d9565b22f8f9b082e2ab7d23dfda20436b1984af932e3f2",
+      "url": "https://github.com/xApologies/AERA/blob/d4eb1809a99bb99b79e540c65ccbddf50336c505/L2/ALCHEMY_VAEN.md"
+    },
+    "L1/SHAPINGS/SHAPINGS_MASTER.csv": {
+      "sha256": "4883f5ad5f81cf7918916815de49ca274ce4b720b97eae4acad64bd18c456c6a",
+      "url": "https://github.com/xApologies/AERA/blob/d4eb1809a99bb99b79e540c65ccbddf50336c505/L1/SHAPINGS/SHAPINGS_MASTER.csv"
+    },
+    "L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md": {
+      "sha256": "4334cc98658973549001aacb28318c195193c87de1a841fa5ad8d647d083d2d2",
+      "url": "https://github.com/xApologies/AERA/blob/d4eb1809a99bb99b79e540c65ccbddf50336c505/L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md"
+    },
+    "L1/RESOLUTION.md": {
+      "sha256": "5b1ac3fa880371a5cf139a9ce6ce4c34d99a1b579132de315855c12aa18f4d4f",
+      "url": "https://github.com/xApologies/AERA/blob/d4eb1809a99bb99b79e540c65ccbddf50336c505/L1/RESOLUTION.md"
+    },
+    "provenance/master-43/INTEGRATION_REPORT.md": {
+      "sha256": "92d4aec4d44e65e41221c08059c3cc2702f772854ee80b39b3e81a5cf0e01328",
+      "url": "https://github.com/xApologies/AERA/blob/d4eb1809a99bb99b79e540c65ccbddf50336c505/provenance/master-43/INTEGRATION_REPORT.md"
+    },
+    "provenance/master-43/VALIDATION.json": {
+      "sha256": "04527ba6b50031b36c9d42f37b52511223cabef6d416c8d9a0e0a37afdc535ef",
+      "url": "https://github.com/xApologies/AERA/blob/d4eb1809a99bb99b79e540c65ccbddf50336c505/provenance/master-43/VALIDATION.json"
+    }
+  }
+}

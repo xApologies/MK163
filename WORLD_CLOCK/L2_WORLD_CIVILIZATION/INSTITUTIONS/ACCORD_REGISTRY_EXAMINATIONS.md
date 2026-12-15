@@ -14,6 +14,12 @@
 
 The numeric rule applies to these four role credentials, not every craft or profession. Twelve White stations and one Violet give 90/13, hence Violet. A completed failed station is distinct from an abandoned exam. Role-specific scores are not dungeon ranks, political domains, Tournament placement or a measure of absolute power. Multiple practitioners, interfaces and summons may serve a role. Kaira’s companions contribute to her single profile, not separately issued credentials or a transfer of agency.
 
+## Credit for bound summons
+
+For assessment, the Accord Registry treats each of Kaira’s bound summons as an extension of her. The Binding allows the Black Vaelith to count as a summoned entity. The loophole concerns credit for performance alone. Each companion retains agency and Kaira acquires none of their knowledge by being rated.
+
+The Black Vaelith carried most of the healing work in Kaira’s [Book Orange Green Helkir examination](../../L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md), working jointly with the Black Sprite. Kaira performed none herself and has no healer training. Her **76/91 Blue** belongs to the original thirteen-station exam under the unchanged scoring rule. The credential grants no personal diagnostic skill or special outbreak authority. [Author clarification](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/ACCORD_HELKIR.md)
+
 ## Detailed station sequences and grading
 
 - [Helkir](ACCORD_REGISTRY/HELKIR.md)

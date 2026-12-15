@@ -1,3 +1,11 @@
+# Current scope · L2 Live 005
+
+[Standard White Awakening and suppression](ALCHEMY_AND_MATERIAL_SCIENCE.md) distinguishes the selected crystal and Dust inputs from the general operating examples below. The exact transfer profile and consumption remain OPEN. Standard input masses do not assign Kaira’s exceptional preparation a retrospective recipe. Suppression is documented by its fictional effects only.
+
+The legacy general-purpose example below does not assign permanent colors to the [optional modular workstation](ALCHEMICAL_TABLES_AND_HOUSES.md). Its Awakening configuration uses six peripheral White crystal positions on the table and a seventh White position on the slab.
+
+---
+
 > **Delta 005 supplied supplement — preserved source, not a competing canonical owner.** Active decisions are reconciled in [BOOKS/RED/ARCS/ARC_001/ARC.md](../../../BOOKS/RED/ARCS/ARC_001/ARC.md), [WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/ALCHEMY_AND_MATERIAL_SCIENCE.md](ALCHEMY_AND_MATERIAL_SCIENCE.md). The complete original delivery bytes follow unchanged. Cross-domain explanations here do not override those owners or their explicit open parameters.
 
 # Operational model of sigil-guided alchemy — detailed author workshop record

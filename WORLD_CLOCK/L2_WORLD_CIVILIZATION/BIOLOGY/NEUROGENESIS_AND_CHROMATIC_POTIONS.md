@@ -1,3 +1,17 @@
+# Ordered chromatic growth and circulation · L2 Live 005
+
+The full chromatic route uses one potion per basin in **Red → Orange → Yellow → Green → Blue → Violet** order, with recovery and adaptation between stages. Each successive graft builds on the existing six-strand crystalline fiber. Premature growth in a higher strand may occupy space needed by a lower one. Precise consequences, starting age, recovery intervals, prices and [partial-regimen longevity](LONGEVITY.md) remain OPEN.
+
+Chromatic potions and [White Awakening](WHITE_AWAKENING.md) remain mutually exclusive in MK163. Neither route requires the other. This confirms Delta 022 and leaves individual histories and the underlying exclusivity mechanism intact.
+
+## Everyday circulation
+
+Internal circulation of native White-superposed energy is widespread in the kingdom, comparable to Tai Chi in cultural prevalence. In this fictional setting it supports personal maintenance and conscious energy transfer to compatible energy-activated equipment. This practice alone establishes neither Shaping mastery nor a White Awakening. No fixed technique, effectiveness or real-world health claim follows. [Native and Binding throughput](AEN_TRAINING_AND_THROUGHPUT.md) and the separate [Card lifecycle](../../L1_FANTASY/GENESIS_CARDS.md) retain their existing limits.
+
+[Author decisions](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/DECISIONS.md) · [OPEN items](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/OPEN.md)
+
+---
+
 # MK163 potion routes · selected mutual exclusivity
 
 **Delta 022 author decision:** one cannot take both **Genesis potions** and an **Awakening potion**. These routes are mutually exclusive in current MK163 canon. The earlier undecided question about prior chromatic doses as an Awakening prerequisite is superseded within MK163; it is not a new upstream AERA edit. Compatible inherited definitions remain, and no biological mechanism, effect, dose or timing is invented.

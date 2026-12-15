@@ -1,3 +1,15 @@
+# White Genesis material · L2 Live 005
+
+Mature [domai cores](../ENVIRONMENT/DOMAI.md) are the principal White source. Rare Black Realm portal recoveries and residual crystals from failed domai formation are also possible. White has no ordinary mines or ordinary dungeon cavern deposits. One portal recovery might yield about 1 kg, and a failed formation might leave the equivalent of two or three 25 mm cubes. Both are illustrations. Neither sets a standard yield or revises Kaira’s particular recovery.
+
+A 25 mm White cube is lighter than Violet and roughly in the Yellow–Green mass range. Its exact mass and density and the 7 mm valuation remain OPEN. The suggested 150 g was never approved. Preserve all six chromatic calibrations and both cube sizes below. White material might also serve specialty alloys and enchantments. No recipe is selected for either use.
+
+The [current mass schedule](../ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md) supersedes earlier statements below that Dust lacks a base valuation. Equal-mass crystal and Dust share the benchmark within each basin and for White. Their forms, equipment roles and service costs remain distinct. See [standard Awakening architecture](ALCHEMY_AND_MATERIAL_SCIENCE.md).
+
+[Author decisions](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/DECISIONS.md) · [OPEN items](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/OPEN.md)
+
+---
+
 # Resource morphology and prepared anchors — equipment checkpoint 2026-12-06
 
 Genesis crystals are structured Genesis energy; Genesis Dust is the same resource in fine crystalline morphology. Morphology does not erase differences in recipe roles, processing, structural geometry or market scope. Pulverizing crystals does not bypass [dimensional storage bandwidth](DIMENSIONAL_STORAGE.md). `vaen` remain specialized identity-bearing materials, not merely high energy, and charged diamonds remain distinct reservoirs rather than substitutes for required intrinsic crystal structure.

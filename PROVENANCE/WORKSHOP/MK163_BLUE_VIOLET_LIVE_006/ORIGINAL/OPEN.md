@@ -1,0 +1,2 @@
+# Open
+Exact ages except City 55 children; names; household identities; ransom amounts beyond White component; joint/separate demands for 49 and 55; payment status for new cases; timing; investigative discoveries; city visits, routes and allocation between Blue/Violet; operational roles and intercity edges; cartel purpose for White material. No new map geometry or narrative events. Preserve all earlier unrelated open items.

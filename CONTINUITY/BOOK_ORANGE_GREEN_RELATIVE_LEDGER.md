@@ -4,6 +4,8 @@ Existing Day 1801 is an arc boundary, not the date of a scene below. No row here
 
 **Helkir correction — Live 004:** G-04 retains the same examination and order. Only Muscular Restoration (06) and Skeletal Restoration (07) change from 7 to 5, producing **76/91, Blue** instead of the superseded **80/91, Violet**. All other station scores, Support 77/Blue, illi's Offensive 54/Green, companion healing and independent agency remain. No new examination, demotion, absolute date or D06 duration change is selected. [Full certification owner](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) · [Exact correction](../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_004_REBUILT/ORIGINAL/Book_Orange/KAIRA_HELKIR_BLUE_REVISION.md) · [Integration audit](../CHECKPOINTS/ORANGE_BLUE_LIVE_004_REBUILT/INTEGRATION_REPORT.md).
 
+The returned victims in Cities 44, 39 and 65 each experienced recurring Genesis suppression during captivity, blocking personal use of native Shaping, Bindings and Cards. Each kidnapping demand includes **1 kg White Genesis Crystal plus money**. The cash amount remains OPEN. Unusual requests against Crown reserves give the Crown an additional reason to investigate. Timing and discovery evidence remain OPEN. Preserve each paid return and the original testimony. [Evidence and limits](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_GREEN_RANSOM_EVIDENCE.md). No additional scheduled event.
+
 | Order | Relative selection | Boundary |
 |---|---|---|
 | G-01 | Travel to City 44 for Spring Blossom Gala; gala and introductions | Spring begins Aelora; exact gala date/tree OPEN; not an assigned date |

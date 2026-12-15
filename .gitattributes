@@ -240,3 +240,8 @@ PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.
 
 # Preserve exact rebuilt Live 004 source bytes, including supplied CSV line endings.
 PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_004_REBUILT/ORIGINAL/** -text -whitespace
+
+# Keep the original Master 43 workshop records and both scoped sources byte-exact.
+PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/** -text -whitespace
+PROVENANCE/WORKSHOP/MK163_BLUE_VIOLET_LIVE_006/ORIGINAL/** -text -whitespace
+PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/** -text -whitespace

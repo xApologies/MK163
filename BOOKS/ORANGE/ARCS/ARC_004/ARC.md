@@ -18,6 +18,8 @@ Repeated noble kidnapping and ransom cases require discreet investigation. City 
 
 ## Major events
 
+The returned victims in Cities 44, 39 and 65 each experienced recurring Genesis suppression during captivity, blocking personal use of native Shaping, Bindings and Cards. Each kidnapping demand includes **1 kg White Genesis Crystal plus money**. The cash amount remains OPEN. Unusual requests against Crown reserves give the Crown an additional reason to investigate. Timing and discovery evidence remain OPEN. Preserve each paid return and the original testimony.
+
 Spring Blossom Gala → invitation → approximate downtime → Registry examinations/recruitment → D06 upper Yellow delve → three-day City44 Tea Ring → City39 Estate Gala → City65 private interview → City40/City21 workshop checks → palace shrug closure. Tentative hangover/recovery beats stay tentative; no new dates, chapters or dialogue. [Complete controlling cumulative 004 record](../../BOOK_MACRO_OUTLINE.md) preserves every supplied detail. [Relative ledger](../../../../CONTINUITY/BOOK_ORANGE_GREEN_RELATIVE_LEDGER.md) records ordering without absolute assignments.
 
 [Complete author-selected Green Arc record](../../BOOK_MACRO_OUTLINE.md#green-arc-current) owns all supplied details, qualifications and exclusions. This contract is navigation in addition to that full record; no omitted scene is implied.

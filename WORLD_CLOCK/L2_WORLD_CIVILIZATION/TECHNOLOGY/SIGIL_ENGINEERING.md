@@ -1,3 +1,14 @@
+# Genesis Chalk in MK163
+
+[AERA’s Genesis Chalk rules](https://github.com/xApologies/AERA/blob/d4eb1809a99bb99b79e540c65ccbddf50336c505/L2/SIGILS_ARCHITECTS_VELIS.md#genesis-chalk) govern the medium. Drawn chalk stands above the surface and carved ru’ne sit in recesses. Given the same intact, valid closed geometry and required inputs they perform the same operation with equal power and precision. The chalk is easier to disrupt. Its Genesis Dust usually spans Red through Violet. Pigment, the thin, medium or broad width of a stick, and the workstation’s recess class are independent.
+
+- **Field inscription.** Ordinary activation spends the stored charge in that drawing once. A faint spent outline cannot power another activation. A sigil designed to access basins can sustain one activation while the geometry holds. Complexity alone supplies no energy. Breaking the required ru’ne geometry disrupts even a sustained sigil. No fixed duration or general consequence for an already manifested effect follows.
+- **Engraving.** The enchanted engraving stylus follows the line without disturbing it. The chalk defines the path and its Dust supplies the energy. The enchantment interacts with the Dust and tracing consumes the chalk to dissolve the surface along that path. The result is a permanent recessed channel that can receive fresh resources later. This step leaves the prepared workstation sigil unfired. The chalk’s charge is spent only once. The cutting-tip proposal is retired. Hammer and chisel remain a separate traditional method.
+
+[Book Red’s gold plates and the future blackwood table](CARDSMITHING_AND_FABRICATION.md) apply this same method to different objects. Other ordinary chalk references retain their original scope. [AERA engraving owner](https://github.com/xApologies/AERA/blob/d4eb1809a99bb99b79e540c65ccbddf50336c505/L2/SIGILS_ARCHITECTS_VELIS.md#engraving-with-genesis-chalk) · [Pinned revision and hashes](../../../CHECKPOINTS/ORANGE_BLUE_LIVE_007_MASTER_43/UPSTREAM_REFERENCE.json) · [Book Red correction](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/BOOK_RED_REVISION.md) · [Book Orange design](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CHALK_DESIGN.md)
+
+---
+
 # Reusable prepared sigils and routine service — equipment checkpoint 2026-12-06
 
 A complete closed sigil/Binding Circle is reusable engineered apparatus. An enchanter places the object (a robe can be folded) at the target anchor and the correct crystals/vaen/required Dust at designated resource positions, checks compatibility/setup, then activates. Designated consumables are spent in restructuring; the properly built sigil remains for later work with maintenance. A master designs the geometry; a trained operator can repeatedly run the established table without redesigning its mathematics. The technician analogy does not waive training or process instructions.

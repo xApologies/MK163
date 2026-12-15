@@ -1,3 +1,27 @@
+# Crystal and Dust base values · L2 Live 005
+
+Crystal and Dust have the same base value for equal masses of the same Genesis material. They differ in form and use. Processing and specialty services cost extra. This extends the earlier Yellow parity across the schedule and replaces the earlier White price of 31,000 ELN/kg. White is a superposition of the six basins.
+
+| Material | ELN/kg | ELN/100 g | ELN/g | Independent crystal buyback ELN/kg | Buyback ELN/100 g |
+|---|---:|---:|---:|---:|---:|
+| Red | 200 | 20 | 0.20 | 80 | 8 |
+| Orange | 350 | 35 | 0.35 | 140 | 14 |
+| Yellow | 600 | 60 | 0.60 | 240 | 24 |
+| Green | 1,100 | 110 | 1.10 | 440 | 44 |
+| Blue | 2,300 | 230 | 2.30 | 920 | 92 |
+| Violet | 5,000 | 500 | 5.00 | 2,000 | 200 |
+| White | 73,000 | 7,300 | 73.00 | excluded | excluded |
+
+Independent harvesters receive **40% of retail** for ordinary Red–Violet raw crystals. No universal Dust buyback is selected. White crystal and White Dust are excluded from ordinary exchange inventory and the 40% rule. The White figure is a [negotiating benchmark](CURRENCY_AND_COMMODITY_EXCHANGE.md). The [standard Awakening input](../TECHNOLOGY/ALCHEMY_AND_MATERIAL_SCIENCE.md) uses it before all other costs. White cube mass, density and 7 mm valuation remain OPEN.
+
+## Reading the earlier schedules
+
+The old White row, White/Violet ratio, White price and buyback uncertainty, and Yellow-only limits on base parity below are historical. The ordinary ladder, twelve chromatic cube calculations, harvest example and dated Yellow terms remain in force in their original scope. The 35 + 7 + 7 ELN contract split per 100 g remains historical, with prospective use OPEN. Diamond, vaen and finished-item prices do not follow from mass parity.
+
+[Author decisions](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/DECISIONS.md) · [OPEN items](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/OPEN.md)
+
+---
+
 # Current crystal retail and independent-harvest buyback
 
 **APPROVED / PRESERVED — equipment/economy workshop, 2026-12-06.** The existing retail ladder is unchanged. Independent dungeon harvesters sell ordinary Red–Violet raw Genesis crystals for **40% of retail**. This is a separate transaction from Crown primary commercial supply; the Crown is not paid this harvester rate for its mine output.

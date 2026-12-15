@@ -1,3 +1,29 @@
+# The inherited Affliction and the acquired disease in Cities 69 and 49
+
+**MK163 author decisions 33–36.** Both conditions divert naturally absorbed Genesis energy into the body’s structures. Energy builds up in skin, hair and internal organs as calcification advances. A person can carry excess stored energy and still have very little available for conscious use. Neither condition establishes that person’s earlier level of access.
+
+| Feature | The Affliction | Regional outbreak |
+|---|---|---|
+| Origin | People born with the inherited mutation are **Afflicted**. Uptake exceeds what their bodies can normally integrate. The Affliction cannot be caught. | The unnamed disease is contagious. An acquired abnormal geometry in the Genesis Field diverts native energy. Its first origin is OPEN. |
+| Appearance | Before Awakening, diffusely white skin, white hair and steel-gray eyes. | Hair turns white. Chalky, calcified white patches contrast with the person’s retained skin color. Eyes keep their original color. A small patch may be the first change anyone notices. Onset is easy to miss. |
+| Course | Ordinarily fatal at approximately **13–17 local years**. The longest-lived reported case reached their thirties, exact age OPEN. Kaira’s survival to 23 is exceptional. | Access declines rapidly with oversaturation. Roughly one year is a tentative **survival duration**. Exact prognosis is OPEN. |
+
+The updated age range and open record age supersede the earlier 11–17 and exact 37 figures in MK163. The inherited six-channel recursive containment described below stands. Its precise relation to excessive uptake remains OPEN. [White Awakening](WHITE_AWAKENING.md) and [Kaira’s individual pigmentation](../../L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md) remain unchanged.
+
+## The acquired geometry
+
+The Genesis Field carries a person’s biological identity forward through successive field states. In this disease the abnormal geometry persists as part of that pattern within one lifetime. This is the sense of *self-inheritance* here. The geometry can also pass between people. Precise transfer conditions remain OPEN. The environmental pulse proposal is superseded and synchronization remains unconfirmed. Neither the inherited mutation nor its characteristic recursive channel structure can be inferred in patients.
+
+The energy increasingly consumed by structural changes is the native supply that sustains living tissue, independent of conscious use of chromatic basins. At the terminal stage the body is a withered husk with none of that sustaining supply left. This requires no conscious magic and establishes no basin shutdown. Keep [Genesis suppression](../TECHNOLOGY/ALCHEMY_AND_MATERIAL_SCIENCE.md) separate.
+
+The resemblance makes the mistaken fear of catching the Affliction socially consequential. This outbreak illustrates the taboo. Its historical origin and any earlier outbreaks remain undated. A character’s knowledge can differ from these author-established facts.
+
+[Helkir care](../PROFESSIONS/HELKIR.md) and [Architect stabilization](../PROFESSIONS/ARCHITECTS_AND_VELIS.md) serve different needs. Treatment efficacy, containment and outcomes in both cities remain OPEN. [Author clarifications and decisions](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/AFFLICTION_AND_OUTBREAK.md) · [City 49 response](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY49_CONTAINMENT.md) · [Investigative continuity](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md)
+
+## Earlier biological record retained in its historical scope
+
+---
+
 > **Delta 005 current authority — integrated 2026-10-19:** Adds cross-references to new scoped owners; no inherited mechanism is rewritten. This section governs the identified changes. The complete prior record is retained after it as provenance; only explicitly superseded statements cease to govern.
 
 ## Delta 005 current integration

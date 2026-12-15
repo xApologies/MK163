@@ -1,0 +1,2 @@
+# MK163 L2 Live 005 — White Genesis economy and civilization
+Current-workshop cumulative checkpoint. Start with Executable.md. DECISIONS.md contains scoped author directions and explicitly illustrative examples; OPEN.md excludes unapproved proposals. This is a synthesized handoff, not a verbatim transcript or full repository snapshot. Prior Live004 remains in repository and must not be replayed. No remote edits have been performed in preparing this package.

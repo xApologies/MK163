@@ -35,9 +35,9 @@ After Blackstone graduation on Day 786, Kaira stays with Aiselle in the Blue Dis
 | 891 | Familiar staging-area Registry staff refer Kaira to the examination administrator. Of the four roles she chooses Support Specialist. Companions may contribute voluntarily to her single assessment. |
 | 892–894 | Shield design begins on 892. Day 893 addresses geometry and topology. Day 894 fixes the protected individual’s Genesis field as the point of attachment. |
 | 895–897 | Resolution, bandwidth, persistence and basin constraints on 895. Revised topology and fabrication constraints on 896. Initial notebook design complete on 897. |
-| 899 | Kaira buys four vaen after counter projection and orders blackwood furniture, four gold plates and engraving tools for her Green District apartment. |
+| 899 | Kaira buys four vaen after counter projection. For her City 40 Green District apartment she orders a native-blackwood desk and matching stool, four blank gold plates and a 50 eln kit with a precision engraving stylus, Genesis Chalk and accessories. Furniture and equipment total 3,210 eln, separate from the vaen. |
 | 900 | Delivery and installation. Sitting at her own blackwood desk marks her first independent professional workspace, paid for by robe work. |
-| 901–902 | On 901 she chalks and manually engraves custom ru’ne sigils. On 902 she finishes and inspects enough plate work to begin manufacture. |
+| 901–902 | On 901 she draws custom ru’ne sigils on the removable gold plates in Genesis Chalk. She activates the engraving stylus and follows each line without disturbing it. Energy from the chalk dissolves the gold beneath each trace, leaving a recessed channel. On 902 she finishes and inspects the preparatory engraving needed to begin manufacture. |
 | 903–904 | Manufacture starts on 903. On 904 both the optimized Fireball and new individual Genesis Shield are complete. |
 | 905 | With Nyx and the Black Sprite, Kaira completes all thirteen Support Specialist stations at the Blue Dungeon staging-area Crown Accord Registry. Every projected protected ally survives. She earns Green, 54/91. |
 

@@ -10,6 +10,12 @@ MK163 uses **rings and bracelets**. Preserve the existing general statement that
 
 Dungeon hauling uses carried expedition equipment or dimensional devices. A vaelum may buy a shared device carried by one member. If that member falls and the group cannot recover the item, the expedition may lose the cargo. This is a logistical risk, not a new rule that death destroys storage or makes it automatically available to another person. Multiple devices add expense and capacity. No caravan throughput is assumed inside the dungeon.
 
+## Book Orange Blue · Portable workshop
+
+Kaira carries her notebook in the White Dimensional Ring awarded at the end of Book Red. Princess illi keeps dresses for different occasions in her Dimensional Bracelet. In the later plan Kaira uses the Ring to carry a [second Cardsmithing table](CARDSMITHING_AND_FABRICATION.md), equipment, tools and any specialized slabs she acquires from one residence to another. The original desk stays at her City 21 home. No purchase or transport of the new table has occurred. Assembly state in transit, exact capacity and first setup remain OPEN. These individual uses set no universal load or reach rule.
+
+[City 52 dinner](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/WHITE_DISTRICT_DINNER.md) · [Traveling workstation plan](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/TRAVELING_WORKSTATION.md)
+
 [Accumulated model](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/ACCUMULATED_MODEL.md) · [Decision ledger](../../../PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/ORIGINAL/DECISION_LEDGER.md) · [Integration audit](../../../CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md)
 
 ---

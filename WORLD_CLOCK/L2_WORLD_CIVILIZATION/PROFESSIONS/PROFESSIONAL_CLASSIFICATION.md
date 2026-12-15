@@ -1,3 +1,13 @@
+# Education and professional recognition · L2 Live 005
+
+[Long lives](../BIOLOGY/LONGEVITY.md) allow education, research and professional recognition to unfold over decades. An illustrative trajectory puts a junior researcher at about twenty years, an established researcher around forty and mastery perhaps another thirty years away. Advanced elemental study can take twenty to thirty years. Field projection alone may take several years. These examples set no compulsory accreditation ages, minimum training periods or fixed academic calendar. Practical crafts and exceptional talent can progress faster.
+
+Conceptual understanding affects efficiency, precision and throughput in native and Binding work. An operational [Genesis Card](../../L1_FANTASY/GENESIS_CARDS.md) handles its [Transduction lifecycle](../../L1_FANTASY/TRANSDUCTION_LIFECYCLE.md) while its user still activates, directs and aims the Shaping. Earlier limits on shared basin use and [aen throughput](../BIOLOGY/AEN_TRAINING_AND_THROUGHPUT.md) remain in force. Neither study duration nor equipment ownership confers an automatic rank. Binding capacity remains OPEN.
+
+[Author decisions](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/DECISIONS.md) · [OPEN items](../../../PROVENANCE/WORKSHOP/MK163_L2_LIVE_005/ORIGINAL/OPEN.md)
+
+---
+
 # Professional identity is distinct from interface and rank
 
 **Project:** MK163  

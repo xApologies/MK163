@@ -1,3 +1,16 @@
+# Book Orange Blue · Architect response to the outbreak
+
+In the affected cities, Architects model engineered local anchors on naturally forming velis. Stabilizing the local Genesis Field slows propagation of the [acquired geometry](../BIOLOGY/AFFLICTED.md) between people within the protected area. City 49’s outbreak is active across the city and still growing when the travelers arrive. Two efforts run concurrently.
+
+- **Triage.** Each station functions as a local anchor. Small engineered anchors stabilize the space where [Helkir](HELKIR.md) attend patients, including hospital triage. This buys time. Complete protection and any effect on disease already present remain unestablished.
+- **Citywide construction.** Starting at the central White District, Architects work outward through the districts on eight spokes, four cardinal and four diagonal. Large engineered anchors operate as independent nodes linked in a distributed system. The goal is stabilization of the whole city’s Genesis Field before the spread causes mass fatalities.
+
+Distributed stabilization is necessary to interrupt citywide propagation. Whether it can clear the geometry from local fields, what coordination it requires and whether construction succeeds in time remain OPEN. Coverage at arrival, station and node counts, district count, timing, patient numbers and the travelers’ assignments are unselected. No cure, regional eradication or matching City 69 layout follows.
+
+[City 49 schematic](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY49_ANCHORS.svg) illustrates directions of expansion and local triage only. It supplies no geographic coordinates, district boundaries, prescribed spacing, anchor count or construction sequence. [Field decisions 35–36](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/AFFLICTION_AND_OUTBREAK.md) · [City 49 decision 37](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY49_CONTAINMENT.md)
+
+---
+
 # Scoped Green 004 addition
 
 City65 commercial forestry applies existing engineered local anchors and Alchemist-enriched soil to cyclic planting/growth/harvesting/replanting. This is living-tree growth, distinct from elemental stone/material growth. The natural velis versus artificial analogue distinction remains unchanged; no rate, yield, new geometry or upstream rule.

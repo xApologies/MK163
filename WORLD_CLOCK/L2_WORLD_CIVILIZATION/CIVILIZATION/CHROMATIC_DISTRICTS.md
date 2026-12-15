@@ -1,3 +1,11 @@
+# City 70 · Urban district question
+
+Master 43 expressly retains the **Green District** Raeon flagship store and the White noble’s audit in small coastal City 70. The general small-city urban sequence below omits Green. **OPEN** — how this named district fits the urban plan. Preserve both the selected venue and the general rule without inventing an extra ring, changing the city’s size or moving the shop. The three surrounding landed territories are a separate classification and supply no urban layout.
+
+[Author clarification](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY70_EVIDENCE.md) · [Selected venue](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY70_BEACH.md) · [Coastal land](../GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md)
+
+---
+
 > **Live Model 006 current authority — 2026-10-19:** Links newly approved economic references without deriving geography or ranks from prices. Only the explicitly identified changes supersede earlier statements. All prior record bytes and evidence remain below.
 
 ## Live Model 006 integration
