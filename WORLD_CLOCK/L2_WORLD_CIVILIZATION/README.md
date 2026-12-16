@@ -1,8 +1,16 @@
-# Book Orange Blue · Live 009 cumulative 13
+# Book Orange · Blue complete · Live 009 cumulative 14
 
-**Resume at the second City 37 estate visit, before the interview.** The family returned 17 days after the first visit, while the party was underground. Kaira and Princess illi have rejoined the envoy and reached the Blue family’s estate. The testimony, holding site and clue remain OPEN. [Estate arrival](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-37-return)
+**Book Orange Blue is complete at macro level.** Princess illi delivers her report to the King in City 21. **Resume with Violet** and the consequences of the report. [Report](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#blue-report) · [Violet entry](../../BOOKS/ORANGE/ARCS/ARC_006/ARC.md#entry-state) · [Revision 14 audit](../../CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/INTEGRATION_REPORT.md)
 
-Opening transit **21 → 46 → 49 → 52** precedes personal visits **52 → 70 → 50 → 69 → 49**.
+Opening transit **21 → 46 → 49 → 52** precedes Hub I visits **52 → 70 → 50 → 69 → 49**.
+
+**Personal visits** · 52 → 70 → 50 → 69 → 49 → 42 → 67 → 37 → 66 → 35. City 42 falls between the hubs. Ten cities and eleven victims yield six circumstantial leads and four dead ends. The pattern supports coordinated access to noble properties. The shared register still covers 15 cities and 17 victims.
+
+In City 37 the hardwood floor and the father’s memory of a costly import point to Yellow holdings. In City 66 the scent of a rare imported ornamental flower points to Orange estates. Bandits intercept the envoy before City 35. About one third of its operational strength is unavailable. No death toll, method or cartel connection is established. In City 35 the Violet survivor recalls too little to give a lead.
+
+**Return** · 35 → 67 → 46 → 21. Reduced personnel and resources rule out Hub III. The King’s Highway portals link 46 directly to 21. No personal continuation is scheduled. Keep Hub III’s 26, 64 and 27 and unassigned 54 and 55 in the register. The King’s response, particular arrests, methods and questioning results remain OPEN. Keep the City 67 base and the collaborators’ identities outside Crown knowledge until discovered. Preserve Violet’s separate coastal evidence and informant, and White’s dismantling of the cartel.
+
+## Earlier stages of the journey
 
 [Full city sequence](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) · [Orange macro](../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Relative continuity](../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Crown case register](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md)
 
@@ -14,17 +22,17 @@ The inherited Affliction is noncontagious. The acquired disease propagates geome
 
 At the third stop, the City 50 survivor recounts a conversation between guards about fearsome mounts. The account points toward Green’s Vaerath breeding line. Neither captivity site nor guilt follows. During illi’s City 69 audit Kaira spends two days assisting her companions at triage. On the way from 69 to 49 the women conceive mass healing. Only illi and Kaira enter quarantined City 49 on foot by royal exception. The envoy camps outside. The White noble gives directions, but the family is away and there is no interview.
 
-**49 → 42 → 67 → 37.** In City 49 one combined Shaping joins the Black Sprite’s Genesis Veil and the Vaelith’s Topological Coherence through Kaira as Link, aided by the existing velis network. It heals the city. People who fled earlier are beyond its reach. Kaira falls into a coma from Genesis saturation. In transit outside the hubs, City 42 gives illi the roasting abecca lead. The Orange family’s son in City 67 died. There is no survivor interview or actionable lead. Kaira wakes at the Orange estate before illi chooses the direct leg to City 37. Cities 66 and 35 remain pending.
+**49 → 42 → 67 → 37.** In City 49 one combined Shaping joins the Black Sprite’s Genesis Veil and the Vaelith’s Topological Coherence through Kaira as Link, aided by the existing velis network. It heals the city. People who fled earlier are beyond its reach. Kaira falls into a coma from Genesis saturation. In transit outside the hubs, City 42 gives illi the roasting abecca lead. The Orange family’s son in City 67 died. There is no survivor interview or actionable lead. Kaira wakes at the Orange estate before illi chooses the direct leg to City 37. The next personal stops are 66 and 35.
 
-During the three-day City 37 audit Kaira buys the second blackwood workstation and tools. The table goes into her Ring. Engraving, fabrication and testing remain ahead. The successful D14 / B02 expedition lasts 17 days from entry, after recruitment. The family’s 17 days start at the first visit, before recruitment. Only the author knows of the City 67 Red collaborator and City 37 Yellow collaborator. Keep the latter separate from Violet’s informant.
+During the three-day City 37 audit Kaira buys the second blackwood workstation and tools. The table goes into her Ring. She still has the workstation and tools at the report. Engraving, fabrication and testing of the four-Card Amplification System remain ahead. The successful D14 / B02 expedition lasts 17 days from entry, after recruitment. The family’s 17 days start at the first visit, before recruitment. Only the author knows of the City 67 Red collaborator and City 37 Yellow collaborator. Keep the latter separate from Violet’s informant.
 
-[Prestige mounts](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/PRESTIGE_MOUNTS/README.md) · [Genesis-enhanced mounts](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/PRESTIGE_MOUNTS/GENESIS_ENHANCED/README.md) · [Live 009 integration](../../CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_13/INTEGRATION_REPORT.md) · [Current questions](../../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion)
+[Prestige mounts](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/PRESTIGE_MOUNTS/README.md) · [Genesis-enhanced mounts](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/PRESTIGE_MOUNTS/GENESIS_ENHANCED/README.md) · [Revision 13 integration](../../CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_13/INTEGRATION_REPORT.md) · [Current questions](../../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion)
 
 ---
 
 ## Earlier records and their scope
 
-Live 009 extends Live 008’s Hub I route and case locations. It updates the City 69 audit, healing, equipment and writing position. The other Live 008 and Master 43 decisions stand. The earlier discussion milestone, residence wording, demand uncertainty, White valuation, survival estimate and engraving tools below retain historical scope wherever the linked updates supersede them. Earlier sources and unrelated selections remain in force.
+Live 009 extends Live 008’s Hub I route and case locations. Revision 13 covers the City 69 audit, healing, equipment and second estate arrival. Revision 14 continues from that arrival through the report. The other Live 008 and Master 43 decisions stand. The earlier discussion milestone, residence wording, demand uncertainty, White valuation, survival estimate and engraving tools below retain historical scope wherever the linked updates supersede them. Earlier sources and unrelated selections remain in force.
 
 # Current certification correction — Orange Blue Live 004
 

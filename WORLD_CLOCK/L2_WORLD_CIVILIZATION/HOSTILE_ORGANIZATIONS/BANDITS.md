@@ -8,9 +8,13 @@ Bandits are the lowest organizational/reach level of the selected human antagoni
 
 Ordinary travel remains necessary even with the King's Highway: villages, estates, dungeons, mines, small/large cities and farms are not all directly joined by capital gates. Travelers consequently hire guards or aithren/vaelum escorts. Patrols and security contracts have persistent economic purpose.
 
-Bandits can appear throughout Red–White. Early encounters can be dangerous; later encounters can be serious, comic, embarrassing for the bandits or dramatic. The author particularly likes late bandits underestimating Kaira because they see an Afflicted-looking young woman rather than understanding her capability. No specific encounter or uniform bandit leader has been created.
+Bandits can appear throughout Red–White. Early encounters can be dangerous; later encounters can be serious, comic, embarrassing for the bandits or dramatic. The author particularly likes late bandits underestimating Kaira because they see an Afflicted-looking young woman rather than understanding her capability. No uniform bandit leader has been selected.
 
 The original Genesis Point source includes floating Sanctuaries, a rotating suppression ring, central disc and portable suppression cubes. Those devices, old Domai merging/campaign rules and old named societal structures are retained in the original PDF as historical source, **not** installed as MK163 infrastructure. Current Wilds, sigils, velis and domai definitions govern. Source bounty structures can inform later work but no permanent universal bounty system has been fixed.
+
+## Book Orange Blue · Between Cities 66 and 35
+
+Bandits intercept the royal delegation before City 35. It arrives with depleted resources and approximately one third of its operational strength unavailable. The loss of capacity makes onward travel to Hub III untenable. No fatality count, individual fate, cause, method or connection to the cartel is established. The general examples above supply no incident details. [Event and limits](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#interception) · [Corridor travel](../INFRASTRUCTURE/ROADS_WILDS_AND_SECURITY.md#corridor-travel)
 
 ## Author-source evidence
 

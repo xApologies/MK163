@@ -8,6 +8,8 @@
 
 **City 42** is a large Blue Genesis mining city with six chromatic noble territories. Green’s plantation includes processing and roasting facilities and multiple residences. **City 67** is small with Red, Orange and Yellow districts and landed houses. Its Orange hosts live outside the city proper. The delegation continues directly to **City 37**. The [city crosswalk](KINGDOM_CITY_CROSSWALK.md) separates urban venues and noble holdings from dungeon ranks.
 
+**City 66** is small, with Red, Orange and Yellow holdings. The [garden scent](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-66) suggests Orange estates without identifying a residence. **City 35** is a large city founded around an Orange Genesis mine, with noble ranks from Red through Violet. No specific holding site follows from either case.
+
 [Coastal evidence](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY70_EVIDENCE.md) · [City 69 containment](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-69-containment) · [Hub I route](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/ROUTE.md) · [Staging land in City 52](RED_VIOLET_DUNGEON_CITY.md)
 
 ---

@@ -1,12 +1,12 @@
-# Book Orange · The Crown investigation from City 52 to City 37
+# Book Orange · Blue investigation and report to the King
 
-**Resume at the [second arrival at the Blue family’s estate in City 37](#city-37-return), before the interview.** The family returned during the successful D14 expedition. Testimony, clue and place of confinement remain OPEN.
+**Book Orange Blue is complete at macro level.** Princess illi delivers her report to the King in City 21. **Resume with Violet** and the consequences of the report. [Report and evidence limits](#blue-report) · [Violet entry](../../../BOOKS/ORANGE/ARCS/ARC_006/ARC.md#entry-state)
 
-[Relative order](../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Blue macro and party](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Case register](ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md) · [Author geography](../../L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) · [Live 008 route](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/ROUTE.md) · [Live 009 decisions](../../../CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_13/INTEGRATION_REPORT.md) · [Live 008 relative beats](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/LEDGER.md)
+[Relative order](../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Blue macro and party](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Case register](ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md) · [Author geography](../../L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) · [Live 008 route](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/ROUTE.md) · [Live 009 closeout](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/ORIGINAL/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/BLUE_CLOSEOUT.md) · [Revision 13 decisions](../../../CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_13/INTEGRATION_REPORT.md) · [Live 008 relative beats](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/LEDGER.md)
 
-## Two journeys
+## Opening caravan, personal visits and return
 
-After the Green palace shrug, illi chooses City 52 for its dungeon. The King facepalms. The public Crown audit brings the large royal caravan and embedded agents from **21 → 46 → 49 → 52** over three days. City 49 is transit only on that journey. Neither the later quarantine nor a family interview occurs on this pass. The five personal visits in Hub I follow **52 → 70 → 50 → 69 → 49** without a diversion to 42 or 59. They continue **49 → 42 → 67 → 37**. City 42 is a transit stop outside all hubs. Hub II opens at City 67. Cities 66 and 35 remain pending in no selected order. The pair have no obligation to visit all fifteen cities. Hub labels are author knowledge. Only the specific observations below enter the travelers’ knowledge.
+After the Green palace shrug, illi chooses City 52 for its dungeon. The King facepalms. The public Crown audit brings the large royal caravan and embedded agents from **21 → 46 → 49 → 52** over three days. City 49 is transit only on that journey. Neither the later quarantine nor a family interview occurs on this pass. The five personal visits in Hub I follow **52 → 70 → 50 → 69 → 49** without a diversion to 42 or 59. City 42 is a transit stop between hubs with an inquiry of its own. Hub II follows **67 → 37 → 66 → 35**. The full personal route is **52 → 70 → 50 → 69 → 49 → 42 → 67 → 37 → 66 → 35**. The return **35 → 67 → 46 → 21** adds no cases. The pair have no obligation to visit all fifteen cities. Hub labels are author knowledge. Only the specific observations below enter the travelers’ knowledge.
 
 ## City 52 · Friends and paper designs
 
@@ -125,7 +125,7 @@ Because of the quarantine they go straight to the civic center. The White noble 
 
 Only a skeleton crew remains to maintain the property. The family retains the estate but has temporarily withdrawn with the young woman to another residence in a different city to escape the quarantine. The destination city, timing of their departure and family rank remain OPEN. The quarantine continues. The delegation obtains **no interview and no new lead**.
 
-The goal is to build strong grounds for suspecting noble-house involvement. The timing remains [OPEN for author review](../../../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion). The Green lead in City 50 falls short of proof. The City 69 interview and City 49 estate visit are both dead ends. Violet’s informant and White’s dismantling of this specific cartel stand.
+By the [report](#blue-report) the accumulated evidence supports coordinated access to noble properties. The [first point of strong suspicion](../../../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion) remains OPEN. The Green lead in City 50 falls short of proof. The City 69 interview and City 49 estate visit are both dead ends. Violet’s informant and White’s dismantling of this specific cartel stand.
 
 <a id="city-49-healing"></a>
 
@@ -169,7 +169,7 @@ The son is dead. There is no survivor interview and no actionable lead. The fami
 
 **Author knowledge only.** The son was killed during an escape attempt. A Red-ranked noble collaborated with the cartel in the abduction. City 67 is the cartel’s base. Keep the escape circumstances, Red involvement and base outside the investigators’ established knowledge. The precise headquarters, captivity site and any wider Red involvement remain OPEN. Exposure and consequences belong to Violet or White.
 
-**Kaira wakes before departure.** An attendant has been tending to her. She regains consciousness in a bedroom on the Orange family’s estate, feeling physically battered and suffering a massive migraine. After she wakes, illi chooses City 37. The next leg is **directly from City 67 to City 37**. Cities 66 and 35 remain pending.
+**Kaira wakes before departure.** An attendant has been tending to her. She regains consciousness in a bedroom on the Orange family’s estate, feeling physically battered and suffering a massive migraine. After she wakes, illi chooses City 37. The next leg is **directly from City 67 to City 37**. City 66 follows the work in City 37. City 35 is the final personal inquiry.
 
 <a id="city-37"></a>
 
@@ -214,6 +214,60 @@ R040 offers a Red crystal field and O030 has natural velis potential. Y014 overl
 
 ## City 37 · Second arrival at the Blue family’s estate
 
-**The family returns 17 days after the first estate visit, during the expedition.** The group’s own 17 days begin later, on dungeon entry. The expedition succeeds. When the group emerges, the family is already home. Kaira and illi regroup with the royal envoy and travel to the Blue-ranked family’s estate. **Stop at arrival, before the interview.**
+**The family returns 17 days after the first estate visit, during the expedition.** The group’s own 17 days begin later, on dungeon entry. The expedition succeeds. When the group emerges, the family is already home. Kaira and illi regroup with the royal envoy and travel to the Blue-ranked family’s estate. This is the arrival recorded at OB-040. The [revised City 37 ending](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/ORIGINAL/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CITY37.md) places the interview after that beat.
 
-**Author knowledge only.** The returned abductee is a Blue-ranked noblewoman. A separate Yellow-ranked noble participated with the cartel. The Crown has no selected clue identifying this collaborator. The holding site, particular estate, testimony and clue remain OPEN. A house can own several residences. No access to the principal household follows. No proposed clue is adopted. Keep this collaborator separate from Violet’s informant unless the author decides otherwise.
+<a id="city-37-interview"></a>
+
+## City 37 · The hardwood floor
+
+At the second visit the returned Blue-ranked noblewoman describes the striking hardwood floor in her accommodations. [Wood is scarce](../../L2_WORLD_CIVILIZATION/AGRICULTURE/COMMERCIAL_FORESTRY_AND_LANDED_ESTATES.md). Her father remembers a noble at a formal dinner years earlier boasting about the cost of importing enough distinctive hardwood to furnish several residences. The description and his recollection together point toward the Yellow family’s holdings.
+
+The Crown could look for import records to corroborate the purchase. No completed check is established. A house may own numerous secondary estates. The clue identifies neither a particular residence nor an individual culprit. Leave the wood species, precise holding site and any access to the principal household OPEN.
+
+**Author knowledge only.** A Yellow-ranked noble participated with the cartel. Preserve the distinction between the Blue victim, that collaborator and the separate informant in Violet. The Crown has a reason to investigate the holdings without knowing the collaborator’s identity.
+
+<a id="city-66"></a>
+
+## City 66 · A garden fragrance
+
+The delegation goes on to City 66, a small city with Red, Orange and Yellow noble holdings. The returned Red-ranked man recalls the distinctive scent of a rare imported ornamental flower from a garden. Its association with the Orange household’s estates gives the Crown a territorial lead. The particular residence and flower species remain OPEN. Keep this remembered smell separate from the [visible flowering trees in City 39](ORANGE_GREEN_RANSOM_EVIDENCE.md) and the [commercial roasting of abecca in City 42](#city-42).
+
+**Author knowledge only.** An Orange noble collaborated in the abduction. The scent alone establishes no individual guilt.
+
+<a id="interception"></a>
+
+## Between Cities 66 and 35 · The diminished delegation
+
+Bandits intercept the delegation after the City 66 inquiry and before arrival in City 35. The envoy reaches City 35 with depleted resources and **approximately one third of its operational strength unavailable**. That estimate measures capacity. It supplies no death toll. Exact losses, individual fates, the reason for the interception, how it happened and any connection to the cartel remain OPEN.
+
+The [corridor travel record](../../L2_WORLD_CIVILIZATION/INFRASTRUCTURE/ROADS_WILDS_AND_SECURITY.md#corridor-travel) distinguishes the far-end anchor from the paired Genesis Card used for military-grade travel. Ordinary anchor access establishes no compromise of that pairing. Neither the travel context nor general bandit practices explain this incident.
+
+<a id="city-35"></a>
+
+## City 35 · Last personal inquiry
+
+This large city grew around an Orange Genesis mine. Its noble ranks span Red through Violet. The returned Violet-ranked woman paid too little attention to her surroundings to provide actionable evidence. Her account yields **no lead**. The garden fragrance belongs to City 66 alone. No named estate or substitute clue is selected.
+
+**Author knowledge only.** A noble from Yellow territory participated in this abduction. The Crown does not learn this from the survivor. Keep this person separate from other Yellow collaborators and from the later informant.
+
+<a id="return-to-city-21"></a>
+
+## Return through the Green Domain capital
+
+The loss of personnel and resources makes continuing into Hub III untenable. After completing the City 35 inquiry, Princess illi takes the diminished envoy back **35 → 67 → 46 → 21**. On this return, City 67 and City 46 are transit stops. From City 46, the Green Domain capital, the party uses the [King’s Highway portals](../../L2_WORLD_CIVILIZATION/INFRASTRUCTURE/KINGS_HIGHWAY.md) directly to City 21, the kingdom capital. The passage through City 67 adds no new interview or discovery.
+
+<a id="blue-report"></a>
+
+## Blue ends with the report
+
+**Princess illi delivers her report to the King in City 21.** The [ten personal investigations](ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md#blue-personal-visits) cover **11 victims in 10 cities**. Cities 52, 70, 50, 42, 37 and 66 yielded six circumstantial leads. Cities 69, 49, 67 and 35 were four dead ends. The evidence varies by household. Together the leads support coordinated access to noble properties. No individual conviction follows. Every demand includes **1 kg of White Genesis Crystal plus money**. Payment, how many demands covered siblings and the material’s purpose remain OPEN. Report dialogue and the King’s response remain unselected.
+
+Kaira retains the traveling workstation and tools. The four-Card Amplification System remains unfinished. The return establishes no engraving, fabrication or test.
+
+### Violet handoff
+
+Begin with the consequences of the report. The Crown can pursue inquiries and question arrested associates. No particular arrest, interrogation result, royal decision, method, date or scene is selected. Five locations remain in the shared register outside the tour. Hub III comprises Cities 26, 64 and 27. Cities 54 and 55 remain unassigned. No personal continuation of this tour is scheduled.
+
+Retain the later independent coastal evidence for City 70 and the distinct Yellow-ranked informant discovery in an unnamed Green Domain city. City 67 remains the cartel base at author level until discovered. Dismantling this cartel belongs to White.
+
+[Closeout decisions](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/ORIGINAL/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/BLUE_CLOSEOUT.md) · [Visit evidence](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/ORIGINAL/review/BLUE_VISITS.csv) · [Coverage and supersessions](../../../CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/INTEGRATION_REPORT.md)

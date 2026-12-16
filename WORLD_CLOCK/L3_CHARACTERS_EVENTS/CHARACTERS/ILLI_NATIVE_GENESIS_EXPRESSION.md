@@ -18,7 +18,7 @@ Prime Elemental uses Red/Yellow/Violet basin configuration in AERA; ordinary Bin
 Catalog names may require later reconciliation; Genesis Shield is author-selected synonym for Absorption Shield. The other pure geometries are MK163 selections, not verified existing standalone AERA rows. Preserve six-stage lifecycle and fatigue constraints. No new numeric output, speed or persistence limits.
 
 
-## Book Orange Blue · From the City 69 audit to City 37
+## Book Orange Blue · From the City 69 audit to the report
 
 Princess illi specializes in native Genesis Expression and is still short of mastery as a Shaper. She wants answers for her father. The inconclusive interview with the Yellow siblings outside City 69 leaves her frustrated with the investigation, without blaming the children. The prospect of pursuing the remaining female case in City 49 and the Black Vaelith and Black Sprite’s protection give the pair confidence to proceed. The companions stabilize the traveling party. The audit in City 69 stands. Its exact overlap with the direct White noble inquiry and family interview is OPEN. The companions’ support implies no immunity, emergency summons, healing authority or promised cure.
 
@@ -26,7 +26,11 @@ After the two days of triage, illi and Kaira conceive mass healing on the road t
 
 In transit through City 42 illi briefs the White noble and learns of the repeated smell of commercial abecca roasting. It points toward Green’s holdings. She seeks an interview with the Orange family at City 67. The son died and she has no actionable lead. Kaira wakes on the estate before illi chooses to go directly to City 37. Keep the [author-only facts](../EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md#author-knowledge-only) outside her knowledge.
 
-illi and her aides conduct the three-day public audit. After the first estate visit she grants the envoy leave, allowing Kaira more time to recover. She limits the delve to Orange or Yellow, adds offense to the new vaelum and completes her second dungeon expedition, [D14](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#d14), in 17 days. The family’s separate 17 days run from the first visit. **Resume at the second City 37 estate visit, before the interview.** The family returned 17 days after the first visit, while the party was underground. Kaira and Princess illi have rejoined the envoy and reached the Blue family’s estate. The testimony, holding site and clue remain OPEN.
+illi and her aides conduct the three-day public audit. After the first estate visit she grants the envoy leave, allowing Kaira more time to recover. She limits the delve to Orange or Yellow, adds offense to the new vaelum and completes her second dungeon expedition, [D14](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#d14), in 17 days. The family’s separate 17 days run from the first visit. The family is back before the group emerges. illi and Kaira regroup with the envoy and return to the Blue family’s estate.
+
+The hardwood description and the father’s memory point toward Yellow holdings in City 37. The imported garden flower’s scent suggests Orange estates in City 66. Bandits intercept the delegation before City 35, which yields no lead. About one third of its operational strength is unavailable and resources are depleted. illi abandons further travel to Hub III and returns via 67 and 46 to City 21, using the King’s Highway from 46.
+
+[Her report to the King](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#blue-report) closes Blue. Ten cities and eleven victims yield six circumstantial leads and four dead ends. The pattern supports coordinated access to noble properties. It identifies no individual culprit. The King’s response, any further questioning and the point at which illi first strongly suspects cooperation remain OPEN.
 
 [Yellow family interview](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-69-family) · [Investigative purpose](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/LEDGER.md) · [Entry decision](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-49-entry)
 

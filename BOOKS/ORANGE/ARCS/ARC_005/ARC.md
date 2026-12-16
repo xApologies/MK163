@@ -2,7 +2,7 @@
 
 ## Arc identity
 
-Stable ID: MK163-ORANGE-ARC-005. Book: Orange. Working title: Blue. Live 009 reaches the second City 37 estate visit before the interview.
+Stable ID: MK163-ORANGE-ARC-005. Book: Orange. Working title: Blue. Live 009 cumulative 14 closes the macro outline with illi’s report to the King in City 21.
 
 ## Narrative objective
 
@@ -52,11 +52,19 @@ During the three-day City 37 audit Kaira feels about 80% recovered. She buys a s
 
 For illi’s second dungeon expedition the women apply to a Yellow-bound vaelum, interview the following day at the Registry and get acquainted in an abecca shop. The trio accepts them and closes recruitment with five adventurers and three companions. Entry follows the next day. The [D14 / B02 expedition](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#d14) succeeds in 17 days underground. The family’s separate 17-day clock starts at the first estate visit.
 
+Kaira and illi regroup with the envoy and return to the Blue family’s estate after the family has come home. OB-040 is the arrival. In the ensuing [City 37 interview](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-37-interview) the Blue noblewoman recalls striking hardwood flooring. Her father remembers a costly import for several residences mentioned at a formal dinner years earlier. His recollection points to Yellow holdings. Import records could corroborate it. No search result, species, residence, principal household access or individual guilt follows.
+
+In small City 66 the returned Red nobleman remembers the garden scent of a rare imported ornamental flower. The association suggests Orange estates, with species and residence OPEN. City 39’s flowering trees were visible. Bandits intercept the delegation on the way from 66 to 35. It arrives with depleted resources and approximately one third of its operational strength unavailable. The figure establishes no fatalities. Leave individual fates, precise losses, method, cause and any cartel link OPEN.
+
+City 35, a large Orange Genesis mining city, is the last inquiry. The returned Violet woman paid too little attention to her surroundings to provide a lead. No flower or estate clue follows. Only the author knows about the Yellow participant in City 37, the Orange collaborator in City 66 and the participant from Yellow territory in City 35. No shared identity follows. Violet’s informant remains separate.
+
 ## Exit state and current writing position
 
-**Resume at the second City 37 estate visit, before the interview.** The family returned 17 days after the first visit, while the party was underground. Kaira and Princess illi have rejoined the envoy and reached the Blue family’s estate. The testimony, holding site and clue remain OPEN.
+The personal order is **52 → 70 → 50 → 69 → 49 → 42 → 67 → 37 → 66 → 35**. Depletion makes Hub III untenable. After City 35 the diminished delegation returns **35 → 67 → 46 → 21**. The intervening stops are transit. The King’s Highway portals take them directly from the Green Domain capital to the kingdom capital.
 
-The Blue-ranked woman is the returned victim. The Yellow collaborator remains author knowledge and separate from Violet’s informant. No access to the principal household or proposed clue is selected. Cities 66 and 35 remain pending without an order. Strong suspicion of noble-house involvement remains a goal. Its [timing is OPEN for author review](../../../../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion). Blue remains in progress. The Violet informant and White cartel dismantling stand.
+**Book Orange Blue is complete at macro level.** Princess illi delivers her report to the King in City 21. **Resume with Violet** and the consequences of the report. The [report](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#blue-report) covers 10 cities, 11 victims, six circumstantial leads and four dead ends. The pattern supports coordinated access to noble properties. Evidence varies by household. The [first point of strong suspicion](../../../../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion) stays OPEN. The report establishes no individual conviction, royal reaction or exact dialogue.
+
+Kaira has the workstation and tools. The four-Card Amplification System remains unfinished, with no engraving, fabrication or testing milestone. The [Violet entry](../ARC_006/ARC.md#entry-state) keeps the five remaining locations in the register without scheduling further personal visits. City 70’s coastal evidence, the separate Violet informant and White dismantling stand.
 
 ## Dependencies
 
@@ -64,7 +72,7 @@ The Blue-ranked woman is the returned victim. The Yellow collaborator remains au
 
 ## Status
 
-Macro outline and scoped recovery. No chapters, prose, exact dialogue or new absolute dates. The [Live 003 clarification](../../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md) governs recruitment. The [December 9 author directive](../../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md) confirms the six cluster, residence, investigation-order, adoption, expansion and production-target decisions; they are no longer pending verification. The unrelated precise council/foothold formulation remains pending, engineering gaps remain OPEN and Live 005 limits the Violet District stay to temporary lodging. The earlier Yellow-crystal and Dust discussion is retained as a milestone.
+Complete macro outline and scoped recovery. No chapters, prose, exact dialogue or new absolute dates. The [Live 003 clarification](../../../../PROVENANCE/WORKSHOP/MK163_AERA_LIVE_003/ORIGINAL/MK163/ORANGE_DELTA.md) governs recruitment. The [December 9 author directive](../../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_AUTHOR_CONFIRMATION_2026_12_09/AUTHOR_DIRECTIVE.md) confirms the six cluster, residence, investigation-order, adoption, expansion and production-target decisions; they are no longer pending verification. The unrelated precise council/foothold formulation remains pending, engineering gaps remain OPEN and Live 005 limits the Violet District stay to temporary lodging. The earlier Yellow-crystal and Dust discussion is retained as a milestone.
 
 The [rebuilt Live 004 source](../../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_004_REBUILT/ORIGINAL/Book_Orange/BLUE_LIVE_004.md) establishes friendship while distinguishing possible later delves from unverified outing recovery. It is reconstructed from Live 003 and a visible response, not the unavailable original Live 004 or an exhaustive transcript. [Scoped integration and validation](../../../../CHECKPOINTS/ORANGE_BLUE_LIVE_004_REBUILT/INTEGRATION_REPORT.md).
 

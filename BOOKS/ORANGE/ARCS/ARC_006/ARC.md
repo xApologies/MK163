@@ -10,6 +10,10 @@ Identify the Yellow-ranked noble informant.
 
 ## Entry state
 
+Begin with the consequences of [illi’s report to the King in City 21](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#blue-report). This report closes Blue. Six circumstantial leads and four dead ends across ten cities and eleven victims support coordinated access to noble properties. Evidence differs by household. The Crown can pursue inquiries and question arrested associates. No royal decisions, particular arrests, methods, interrogation results, chronology or opening scene have been selected.
+
+The diminished envoy has returned. No further personal tour is scheduled. Hub III’s Cities 26, 64 and 27 and unassigned Cities 54 and 55 remain in the shared register. Keep City 67’s role as the cartel base at author level until discovered. No shared identity among the Yellow participants or with the informant follows from rank. Kaira retains her traveling workstation and tools. Her four-Card Amplification System remains unfinished.
+
 illi’s investigation follows intelligence flows into an unnamed Green Domain city. Unspecified dates, locations and incidental circumstances remain OPEN.
 
 ## Principal conflict
@@ -24,7 +28,7 @@ Later independent intelligence places the City 70 survivor on a beachfront noble
 
 ## Exit state
 
-The discovery provides a lead for the cartel operation; leadership identity remains OPEN.
+The discovery provides a lead for the operation that dismantles this cartel in [White](../ARC_007/ARC.md). Leadership identity remains OPEN.
 
 ## Dependencies
 

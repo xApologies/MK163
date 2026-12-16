@@ -252,3 +252,7 @@ PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/** -text -whites
 # Preserve the original Live 009 cumulative 13 evidence, including CSV line endings.
 PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_13/ORIGINAL/** -text -whitespace
 CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_13/CHANGES.json text eol=lf
+
+# Preserve the new Live 009 revision 14 source records byte for byte.
+PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/ORIGINAL/** -text -whitespace
+CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/CHANGES.json text eol=lf

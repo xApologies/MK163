@@ -12,6 +12,14 @@ Animal ownership is uncommon. Nobles with land and resources can maintain [prest
 
 [Author's transport review](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_13/ORIGINAL/review/TRANSPORT_REVIEW.md)
 
+<a id="corridor-travel"></a>
+
+## Corridor travel
+
+A forward traveler flies ahead and activates a corridor construct. The construct anchors the far end. For military-grade travel a paired Genesis Card serves as the connecting key for the Shaping. Ordinary access to the anchor establishes no compromise of that pairing. The [interception between Cities 66 and 35](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#interception) has no selected mechanism.
+
+The [King’s Highway](KINGS_HIGHWAY.md) provides the permanent capital links. The returning delegation uses its direct portals between Cities 46 and 21. [Travel context and return](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/ORIGINAL/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/BLUE_CLOSEOUT.md)
+
 ---
 
 # Current stabilized territory standards — cumulative 004

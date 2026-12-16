@@ -1,6 +1,6 @@
-# Book Orange Blue · The second City 37 estate visit
+# Book Orange Blue · Return to City 21
 
-Kaira accompanies Princess illi as a friend. illi conducts the investigation. **Resume at the second City 37 estate visit, before the interview.** The family returned 17 days after the first visit, while the party was underground. Kaira and Princess illi have rejoined the envoy and reached the Blue family’s estate. The testimony, holding site and clue remain OPEN. [Current itinerary](../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Second visit](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-37-return)
+Kaira accompanies Princess illi as a friend. illi conducts the investigation. After the successful D14 expedition the family is home. At the second estate visit the Blue woman’s account and her father’s recollection point toward Yellow holdings. The delegation continues to City 66. Bandits intercept it before City 35. It returns through 67 and 46 to City 21, where illi reports to the King. Kaira retains the traveling workstation and tools. The four-Card Amplification System remains unfinished. No engraving, fabrication or testing milestone follows from the return. [Current itinerary](../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Second visit](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-37-interview) · [Blue report](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#blue-report)
 
 ## The new vaelum and Kaira’s research
 
