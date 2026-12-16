@@ -2,7 +2,7 @@
 
 ## Arc identity
 
-Stable ID: MK163-ORANGE-ARC-005. Book: Orange. Working title: Blue. Master 43 continues through the City 69 lockdown, retaining the earlier decisions except where explicitly superseded.
+Stable ID: MK163-ORANGE-ARC-005. Book: Orange. Working title: Blue. Live 008 places the next episode in City 50 and extends the outline through City 49 entry.
 
 ## Narrative objective
 
@@ -18,9 +18,9 @@ Crown investigation, research/fabrication/testing and independent delving procee
 
 ## Major events
 
-The [shared Blue and Violet case register](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md) covers three western hubs and three unassigned locations in one investigation. Its 15 cities and 17 victims (11 female, 6 male) exclude the three earlier Green cases. Each kidnapping demand includes **1 kg White Genesis Crystal plus money**. The cash amount remains OPEN. Joint or separate demands in Cities 49 and 55 and payments for these new cases remain OPEN. No route follows from the register alone.
+The [shared Blue and Violet case register](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md) covers three western hubs and three unassigned locations in one investigation. Its 15 cities and 17 victims (11 female, 6 male) exclude the three earlier Green cases. Each kidnapping demand includes **1 kg White Genesis Crystal plus money**. The cash amount remains OPEN. Joint or separate demands in Cities 69 and 55 and payments for these new cases remain OPEN. No route follows from the register alone.
 
-The [complete current Blue macro](../../BOOK_MACRO_OUTLINE.md#blue-arc-current) owns the full recovered primary cluster, City 52 choice/King's facepalm, three-day City 21 → 46 → 49 → 52 royal-caravan route and public audit/embedded agents. Recovery timestamps are not narrative dates. The [relative continuity view](../../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) adds no absolute day.
+The [complete current Blue macro](../../BOOK_MACRO_OUTLINE.md#blue-arc-current) owns the full recovered primary cluster, City 52 choice/King's facepalm, three-day City 21 → 46 → 49 → 52 royal-caravan route and public audit/embedded agents. Recovery timestamps are not narrative dates. The [relative continuity view](../../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) adds no absolute day. The opening City 49 stop is transit only.
 
 The author confirms the **secondary cluster Cities 37, 67, 66 and 35**, **temporary luxury lodging for Kaira and illi in City 52’s Violet District** (Live 005 limits the earlier residence selection and excludes White Civic Center hospitality), and illi beginning with **municipal records and White nobility before the six landed noble houses**. This selects no dialogue, investigative finding, guilt or new character knowledge of the City 67 base.
 
@@ -34,13 +34,19 @@ The [complete recovered outing table](../../BOOK_MACRO_OUTLINE.md#blue-live-004-
 
 The [certification owner](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) retrospectively corrects Kaira's Helkir result to **Blue 76/91**, through Sprite and Vaelith rather than personal healing. Only stations 06 and 07 change 7 → 5; this is not a new exam or demotion. Kaira's Support 77/91, illi's Offensive 54/91, D06's 80 hours and chronology remain unchanged.
 
-The [full city record](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) follows the **52 → 70 → 49 → 69 → 50** investigation separately from the opening caravan. In City 52 the successful return prompts paper designs, the abecca shop work and later social conversation with a mathematician. The White District garden walk yields affluent accommodation, good food and distant fireworks. Only the author knows the adjacent Red and Violet land assignments. Kaira buys six ordinary study Cards. The future four-Card system and traveling workstation remain unbuilt.
+The [full city record](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) follows the **52 → 70 → 50 → 69 → 49** investigation separately from the opening caravan. In City 52 the successful return prompts paper designs, the abecca shop work and later social conversation with a mathematician. The White District garden walk yields affluent accommodation, good food and distant fireworks. Only the author knows the adjacent Red and Violet land assignments. Kaira buys six ordinary study Cards. The future four-Card system and traveling workstation remain unbuilt.
 
-After one travel day the pair spend a day at the beach. City 70 gives Kaira a Blue Raeon finish and an insight from a private exceptional restoration through Link, Coherence and Resolution. Ocean scent is the only location clue. Red versus Yellow remains OPEN. The later City 49 visit brings concurrent local triage and eight-spoke construction against the acquired disease. The Yellow siblings received no suppression potion and yield no actionable evidence. illi wants answers for her father. The companions help protect the traveling party.
+After one travel day the pair spend a day at the beach. City 70 gives Kaira a Blue Raeon finish and an insight from a private exceptional restoration through Link, Coherence and Resolution. Ocean scent is the only location clue. Red versus Yellow remains OPEN. After another couple of days they leave for City 50.
+
+City 50 was founded for the Orange Genesis mine marked by the orange circle on the Kingdom 1 map. The large city has six chromatic districts and corresponding landed noble houses spanning Red, Orange, Yellow, Green, Blue and Violet. Mine ownership remains OPEN. No link to the kidnapping is established. The male case and all scene details remain OPEN.
+
+On the approach to City 69 after City 50 they hear rumors. In City 69 they learn that the contagion has spread from City 49 to City 69. Local triage and construction along eight spokes from the White District proceed concurrently. There is no formal audit. Neither child of the Yellow family outside City 69 received a suppression potion. The interview yields no actionable evidence. Frustrated, illi still wants to answer her father and pursue the remaining female case in City 49. The companions help protect the traveling party.
 
 ## Exit state and current writing position
 
-**Resume inside City 69.** Kaira and illi enter on foot under a limited exception to lockdown. The delegation camps outside. First encounter, departure and outcomes are OPEN. City 50 remains prospective. This is an outlined continuation, not the end of Blue; the wider investigation continues. Existing Violet informant and White cartel-dismantling plans remain later outcomes.
+**Next episode to develop — City 50.** The male case and all scenes there remain OPEN. **Furthest outlined event — City 49 entry.** Under quarantine, only Princess illi and Kaira enter on foot by royal exception. The delegation camps outside. The first encounter, response and exit remain OPEN.
+
+Strong suspicion of noble-house involvement remains a goal. Its [timing is OPEN for author review](../../../../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion). No discovery at City 50 or breakthrough at City 49 is assigned. City 42 is the onward direction beyond Hub I. No further stop, duration or arrival is outlined. Blue remains in progress. The Violet informant and White cartel dismantling stand.
 
 ## Dependencies
 

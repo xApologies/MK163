@@ -1,6 +1,6 @@
-# Book Orange Blue · City 69 entry
+# Book Orange Blue · City 50 development and City 49 entry
 
-Kaira accompanies Princess illi as a friend. illi conducts the investigation. The two have just entered City 69 on foot under a limited exception to lockdown. The delegation camps outside. The first encounter, any aid and departure arrangements remain OPEN. City 50 lies ahead. [Current itinerary](../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Decision 42](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY69_ARRIVAL.md)
+Kaira accompanies Princess illi as a friend. illi conducts the investigation. City 50 is the next episode to develop. The furthest outlined event is the return to City 49 under quarantine, separate from the earlier caravan transit. Only illi and Kaira enter on foot by royal exception. The delegation camps outside. The first encounter, any aid and departure arrangements remain OPEN. [Current itinerary](../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Entry under quarantine](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-49-entry)
 
 ## The new vaelum and Kaira’s research
 
@@ -24,7 +24,7 @@ In City 70 Kaira visits the ocean for the first time with illi and places Blue o
 
 [AERA source verification](../../../CHECKPOINTS/ORANGE_BLUE_LIVE_007_MASTER_43/UPSTREAM_REFERENCE.json) distinguishes Genesis Link (AERA-S-0011, rank 4, Genesis Expression, Individual, Link) from the two companions’ disciplines. Red, Green, Blue and Violet are a proposed set for Link. Supplying both companions together in this case is an MK163 author decision. The potion’s name alone does not identify it with AERA-S-0347.
 
-The companions help stabilize the traveling party against the [acquired disease](../../L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) in City 49 and on the way to City 69. No specific Shaping, immunity or patient assignment is established. Kaira’s exceptional survival to 23 with the inherited Affliction is a separate matter. Its revised typical fatal age is approximately 13–17 local years, superseding the earlier estimate below. [Party protection](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY49_FAMILY.md) · [Decision to continue](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/HUB_I_ROUTE.md) · [Cases and knowledge boundaries](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md)
+The companions help stabilize the traveling party against the [acquired disease](../../L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) in City 69 and on the way to City 49. No specific Shaping, immunity or patient assignment is established. Kaira’s exceptional survival to 23 with the inherited Affliction is a separate matter. Its revised typical fatal age is approximately 13–17 local years, superseding the earlier estimate below. [Yellow family and party protection](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-69-family) · [Decision to continue](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/LEDGER.md) · [Cases and knowledge boundaries](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md)
 
 ## Earlier evidence limits
 

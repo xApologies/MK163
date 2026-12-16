@@ -1,14 +1,16 @@
 # Book Orange · Hub I geography
 
-The three-day public caravan goes 21 → 46 → 49 → 52. City 49 is transit there. The personal investigation goes 52 → 70 → 49 → 69 → 50. At the current frontier **illi and Kaira have just entered City 69 on foot under lockdown**. The delegation camps outside and City 50 is prospective. These routes imply no additional political assignments or mapped intercity edges.
+The three-day opening caravan goes **21 → 46 → 49 → 52**. City 49 is transit only, with no interview or quarantine implied at that time. The five personal visits follow **52 → 70 → 50 → 69 → 49**. City 50 is the next episode to develop. The furthest outlined event is entry into City 49 under quarantine. City 42 gives the onward direction outside Hub I. No further leg, duration or arrival is selected. City numbers, map coordinates, artwork, colors and political assignments remain unchanged.
 
 | City | Scope |
 | --- | --- |
 | 52 | Green political domain, Blue dungeon B3. Temporary Violet District lodging, White District dinner. [Violet staging land and adjacent Red estate](RED_VIOLET_DUNGEON_CITY.md). |
 | 70 | Small oceanfront city with Green District flagship store. [Three coastal or inland holdings](STABILIZED_GENESIS_TERRITORIES.md). |
-| 49 | Small city, separate return to interview the Yellow family outside the city. |
-| 69 | Small city under lockdown. Like 49, only Red, Orange and Yellow landed ranks. |
-| 50 | Intended next stop only. |
+| 50 | City 50 was founded for the Orange Genesis mine marked by the orange circle on the Kingdom 1 map. The large city has six chromatic districts and corresponding landed noble houses spanning Red, Orange, Yellow, Green, Blue and Violet. Mine ownership remains OPEN. No link to the kidnapping is established. The male case is OPEN. |
+| 69 | Small city with Red, Orange and Yellow landed ranks. The outbreak spreads here from City 49. Local triage and eight-spoke construction proceed together. The Yellow siblings are interviewed outside City 69. |
+| 49 | Small city with Red, Orange and Yellow landed ranks. Its female case has no assigned house. On the later visit, only illi and Kaira enter on foot by royal exception. The delegation camps outside. |
+
+The [City 50 founding decision](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/CITY50.md) identifies a resource. The [general Crown control of ordinary mines](../ENVIRONMENT/GENESIS_MINES.md) remains in force without deciding title to this mine or granting it to a landed house. City 39’s existing Orange mine remains separate. [Current Hub I order](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/ROUTE.md)
 
 [Investigation and knowledge boundaries](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) · [Full case register](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md)
 

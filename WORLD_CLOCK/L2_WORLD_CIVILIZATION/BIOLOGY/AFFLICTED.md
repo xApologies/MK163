@@ -1,4 +1,4 @@
-# The inherited Affliction and the acquired disease in Cities 69 and 49
+# The inherited Affliction and the acquired disease in Cities 49 and 69
 
 **MK163 author decisions 33–36.** Both conditions divert naturally absorbed Genesis energy into the body’s structures. Energy builds up in skin, hair and internal organs as calcification advances. A person can carry excess stored energy and still have very little available for conscious use. Neither condition establishes that person’s earlier level of access.
 
@@ -18,7 +18,9 @@ The energy increasingly consumed by structural changes is the native supply that
 
 The resemblance makes the mistaken fear of catching the Affliction socially consequential. This outbreak illustrates the taboo. Its historical origin and any earlier outbreaks remain undated. A character’s knowledge can differ from these author-established facts.
 
-[Helkir care](../PROFESSIONS/HELKIR.md) and [Architect stabilization](../PROFESSIONS/ARCHITECTS_AND_VELIS.md) serve different needs. Treatment efficacy, containment and outcomes in both cities remain OPEN. [Author clarifications and decisions](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/AFFLICTION_AND_OUTBREAK.md) · [City 49 response](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY49_CONTAINMENT.md) · [Investigative continuity](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md)
+The acquired disease has spread **from City 49 to City 69**. After City 50 the travelers hear rumors on the approach to City 69 and learn the direction of spread on arrival. The first origin remains OPEN. The later quarantine entry in City 49 establishes no treatment outcome.
+
+[Helkir care](../PROFESSIONS/HELKIR.md) and [Architect stabilization](../PROFESSIONS/ARCHITECTS_AND_VELIS.md) serve different needs. Treatment efficacy, containment and outcomes in both cities remain OPEN. [Author clarifications and decisions](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/AFFLICTION_AND_OUTBREAK.md) · [City 69 response](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-69-containment) · [City 49 quarantine](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-49-entry) · [Live 008 chronology](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/LEDGER.md)
 
 ## Earlier biological record retained in its historical scope
 

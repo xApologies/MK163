@@ -1,20 +1,22 @@
-# Book Orange Blue · Master 43
+# Book Orange Blue · Live 008 cumulative 03
 
-**Resume inside City 69.** Princess illi and Kaira entered on foot under a limited exception to lockdown. The delegation camps outside. The first encounter, response and departure remain OPEN. City 50 is prospective.
+**Next episode to develop — City 50.** The male case and all scenes there remain OPEN. **Furthest outlined event — City 49 entry.** Under quarantine, only Princess illi and Kaira enter on foot by royal exception. The delegation camps outside. The first encounter, response and exit remain OPEN.
+
+Opening transit **21 → 46 → 49 → 52** precedes personal visits **52 → 70 → 50 → 69 → 49**.
 
 [Full city sequence](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) · [Orange macro](../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Relative continuity](../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Crown case register](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md)
 
 White material is 73,000 ELN/kg outside ordinary stock and buyback. Standard Awakening uses seven kilograms of White crystal and one of White Dust, 584,000 ELN before other costs. Crown harvesting and ownership are distinct. Follow the [market](ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md), [longevity](BIOLOGY/LONGEVITY.md), [Awakening and suppression](TECHNOLOGY/ALCHEMY_AND_MATERIAL_SCIENCE.md), [modular tables](TECHNOLOGY/ALCHEMICAL_TABLES_AND_HOUSES.md), [Genesis Chalk](TECHNOLOGY/SIGIL_ENGINEERING.md), [landholdings](GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) and [Architects](PROFESSIONS/ARCHITECTS_AND_VELIS.md).
 
-The inherited Affliction is noncontagious. The acquired disease in 69 and 49 propagates geometrically. Individual restoration and distributed field stabilization have separate scopes. No control outcome is assigned.
+The inherited Affliction is noncontagious. The acquired disease propagates geometrically and has spread from City 49 to City 69. City 69’s triage and eight-spoke construction run concurrently. City 50 is a large city founded for its Orange Genesis mine. The specific owner remains OPEN. Individual restoration and distributed field stabilization have separate scopes. No control outcome is assigned.
 
-[White benchmark](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md) · [Cardsmithing](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) · [Affliction and acquired disease](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) · [Integration and source audit](../../CHECKPOINTS/ORANGE_BLUE_LIVE_007_MASTER_43/INTEGRATION_REPORT.md)
+[White benchmark](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md) · [Cardsmithing](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) · [Affliction and acquired disease](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) · [Live 008 integration](../../CHECKPOINTS/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/INTEGRATION_REPORT.md) · [Master 43 audit](../../CHECKPOINTS/ORANGE_BLUE_LIVE_007_MASTER_43/INTEGRATION_REPORT.md)
 
 ---
 
 ## Earlier records and their scope
 
-Master 43 governs the current frontier. The earlier discussion milestone, residence wording, demand uncertainty, White valuation, survival estimate and engraving tools below retain historical scope wherever the linked updates supersede them. Earlier sources and unrelated selections remain in force.
+Live 008 governs the personal route, case locations, containment example and writing position. The remaining Master 43 decisions stand. The earlier discussion milestone, residence wording, demand uncertainty, White valuation, survival estimate and engraving tools below retain historical scope wherever the linked updates supersede them. Earlier sources and unrelated selections remain in force.
 
 # Current certification correction — Orange Blue Live 004
 

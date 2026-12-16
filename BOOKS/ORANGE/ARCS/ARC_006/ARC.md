@@ -28,7 +28,7 @@ The discovery provides a lead for the cartel operation; leadership identity rema
 
 ## Dependencies
 
-The [shared Blue and Violet case register](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md) covers three western hubs and three unassigned locations in one investigation. Its 15 cities and 17 victims (11 female, 6 male) exclude the three earlier Green cases. Each kidnapping demand includes **1 kg White Genesis Crystal plus money**. The cash amount remains OPEN. Joint or separate demands in Cities 49 and 55 and payments for these new cases remain OPEN. No route follows from the register alone.
+The [shared Blue and Violet case register](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md) covers three western hubs and three unassigned locations in one investigation. Its 15 cities and 17 victims (11 female, 6 male) exclude the three earlier Green cases. Each kidnapping demand includes **1 kg White Genesis Crystal plus money**. The cash amount remains OPEN. Joint or separate demands in Cities 69 and 55 and payments for these new cases remain OPEN. No route follows from the register alone.
 
 [Series structure](../../../../WORLD_CLOCK/L4_NARRATIVE_REALIZATION/SERIES_STRUCTURE.md) · [Bond order and agency](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/SIX_BLACK_BONDS.md) · [Scoped supersessions](../../../../CHECKPOINTS/BOOK_MACROS_2026_11_20/REVERSE_DIFF.md) · [Preceding arc](../ARC_005/ARC.md)
 

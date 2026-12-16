@@ -1,3 +1,15 @@
+<a id="hub-i-suspicion"></a>
+
+# Book Orange Blue · Hub I investigation timing
+
+**OPEN for author review.** illi and Kaira should accumulate strong grounds to suspect noble-house involvement. The earlier “by City 50” target depended on its former position at the end of Hub I. City 50 is now third. No deadline is selected and no breakthrough is assigned automatically to City 49. Keep the City 69 interview unproductive and preserve Violet’s informant and White’s dismantling of this cartel.
+
+City 50 is the next episode to develop. Its male case, mine ownership and scene content remain OPEN. No link between the mine and the kidnapping is established. City 49 entry under quarantine is the furthest outlined event. Its female victim’s house, the first encounter inside, response and exit are unassigned. City 42 gives the onward direction alone. No arrival or duration follows.
+
+[Current route](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) · [Author route revision](WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/ROUTE.md)
+
+---
+
 # Violet Genesis Robe · 010 resolved dates and remaining questions
 
 The first Genesis Robe is completed on Day 1303, with Kaira its sole creator/owner through Violet. The 35 work days and five milestones are selected. Exact breakthroughs, field performance and protection limits, the Day 1326 bargain’s terms/acceptance/outcome, any later robe recipients or completions, and chapter dialogue remain OPEN. Aiselle, illi and the King have no completed Genesis Robe in Violet. [Owner](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/GENESIS_ROBE.md) · [010 audit](../CHECKPOINTS/VIOLET_CUMULATIVE_010/INTEGRATION_REPORT.md).

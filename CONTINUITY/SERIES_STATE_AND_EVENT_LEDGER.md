@@ -1,18 +1,18 @@
-# Book Orange Blue · Master 43
+# Book Orange Blue · Live 008 cumulative 03
 
-**Resume inside City 69.** Princess illi and Kaira entered on foot under a limited exception to lockdown. The delegation camps outside. The first encounter, response and departure remain OPEN. City 50 is prospective.
+**Next episode to develop — City 50.** The male case and all scenes there remain OPEN. **Furthest outlined event — City 49 entry.** Under quarantine, only Princess illi and Kaira enter on foot by royal exception. The delegation camps outside. The first encounter, response and exit remain OPEN.
 
 [Full city sequence](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) · [Orange macro](../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Relative continuity](../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Crown case register](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md)
 
-Green remains closed at the palace shrug. The caravan travels 21 → 46 → 49 → 52. The personal investigation follows 52 → 70 → 49 → 69 → 50. The first City 49 transit is separate from the Yellow family interview. The returned City 52 witness saw distant fireworks. The City 70 survivor recalls the ocean scent and regains conscious access privately. City 49’s siblings yield no actionable clue. No absolute days were added. The Violet informant and White dismantling remain ahead.
+Green remains closed at the palace shrug. The caravan travels 21 → 46 → 49 → 52. The personal investigation follows 52 → 70 → 50 → 69 → 49. The first City 49 transit is separate from the later quarantine. The Orange Genesis mine is the reason City 50 was founded. Ownership remains OPEN. The returned City 52 witness saw distant fireworks. The City 70 survivor recalls the ocean scent and regains conscious access privately. The contagion spreads from City 49 to City 69, where the Yellow siblings yield no actionable clue. No absolute days were added. The Violet informant and White dismantling remain ahead.
 
-[White benchmark](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md) · [Cardsmithing](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) · [Affliction and acquired disease](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) · [Integration and source audit](../CHECKPOINTS/ORANGE_BLUE_LIVE_007_MASTER_43/INTEGRATION_REPORT.md)
+[White benchmark](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md) · [Cardsmithing](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) · [Affliction and acquired disease](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) · [Live 008 integration](../CHECKPOINTS/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/INTEGRATION_REPORT.md) · [Master 43 audit](../CHECKPOINTS/ORANGE_BLUE_LIVE_007_MASTER_43/INTEGRATION_REPORT.md)
 
 ---
 
 ## Earlier records and their scope
 
-Master 43 governs the current frontier. The earlier discussion milestone, residence wording, demand uncertainty, White valuation, survival estimate and engraving tools below retain historical scope wherever the linked updates supersede them. Earlier sources and unrelated selections remain in force.
+Live 008 governs the personal route, case locations, containment example and writing position. The remaining Master 43 decisions stand. The earlier discussion milestone, residence wording, demand uncertainty, White valuation, survival estimate and engraving tools below retain historical scope wherever the linked updates supersede them. Earlier sources and unrelated selections remain in force.
 
 # Current certification correction — Orange Blue Live 004
 

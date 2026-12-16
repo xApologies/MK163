@@ -1,12 +1,12 @@
-# Book Orange · From the City 52 storefront to City 69
+# Book Orange · Hub I from City 52 to the City 49 quarantine
 
-**Resume inside City 69.** Only Princess illi and Kaira have entered on foot. Lockdown continues and the delegation camps outside. The first encounter and departure arrangements are OPEN. City 50 is still ahead.
+**Next episode to develop — City 50.** The male case and all scenes there remain OPEN. **Furthest outlined event — City 49 entry.** Under quarantine, only Princess illi and Kaira enter on foot by royal exception. The delegation camps outside. The first encounter, response and exit remain OPEN.
 
-[Relative order](../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Blue macro and party](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Case register](ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md) · [Author geography](../../L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) · [Supplied sequence](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/CONTINUITY.md)
+[Relative order](../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Blue macro and party](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Case register](ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md) · [Author geography](../../L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) · [Live 008 route](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/ROUTE.md) · [Relative beats](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/LEDGER.md)
 
 ## Two journeys
 
-After the Green palace shrug, illi chooses City 52 for its dungeon. The King facepalms. The public Crown audit brings the large royal caravan and embedded agents from **21 → 46 → 49 → 52** over three days. City 49 is a transit stop on that journey. The personal investigation follows **52 → 70 → 49 → 69 → 50**. The pair intend to cover Hub I personally. There is no diversion to 42 or 59 and no requirement to visit all fifteen cities. The hub labels belong to the author’s register. Only the specific observations below enter the travelers’ knowledge.
+After the Green palace shrug, illi chooses City 52 for its dungeon. The King facepalms. The public Crown audit brings the large royal caravan and embedded agents from **21 → 46 → 49 → 52** over three days. City 49 is transit only on that journey. Neither the later quarantine nor a family interview occurs on this pass. The five personal visits follow **52 → 70 → 50 → 69 → 49**. The pair cover Hub I without a diversion to 42 or 59. They have no obligation to visit all fifteen cities. Hub labels are author knowledge. Only the specific observations below enter the travelers’ knowledge.
 
 ## City 52 · Friends and paper designs
 
@@ -72,29 +72,43 @@ Before this case no known practice could restore access after permanent suppress
 
 Excess suppression left her dazed in captivity. She paid little attention to her surroundings. The food was good. Her **only location clue** is that she could still smell the ocean. She cannot identify a house or territory. No beach view is selected. The scent suggests the coast, plausibly around City 70. Red and Yellow are the leading candidates. Orange cannot be excluded by scent, and the food adds little geographical information. Neither noble ownership nor guilt can be established from these observations.
 
-**Author knowledge and Violet.** She was held on noble land. Independent intelligence as the network comes to light in Violet will narrow that to one coastal holding. **Red versus Yellow remains OPEN.** Questioning a network member is only one possible source. Specific source, estate and owner knowledge remain undecided. Keep this separate from City 52’s Red holding and preserve the Yellow-ranked informant. After the restoration and account they remain in City 70 another couple of days, then leave for City 49. Intervening activities, departure date and journey duration remain OPEN.
+**Author knowledge and Violet.** She was held on noble land. Independent intelligence as the network comes to light in Violet will narrow that to one coastal holding. **Red versus Yellow remains OPEN.** Questioning a network member is only one possible source. Specific source, estate and owner knowledge remain undecided. Keep this separate from City 52’s Red holding and preserve the Yellow-ranked informant. After the restoration and account they remain in City 70 another couple of days, then leave for City 50. Intervening activities, departure date and journey duration remain OPEN.
 
-## City 49 · Parallel containment
+<a id="city-50"></a>
 
-On the way the travelers hear talk of a regional outbreak. At arrival they learn it has spread from City 69, where conditions are severe. City 49 is managing a growing crisis active throughout the city. No link to the kidnappings is established. The [acquired geometric disease](../../L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) is distinct from the noncontagious inherited Affliction.
+## City 50 · Third visit and next episode to develop
+
+City 50 was founded for the Orange Genesis mine marked by the orange circle on the Kingdom 1 map. The large city has six chromatic districts and corresponding landed noble houses spanning Red, Orange, Yellow, Green, Blue and Violet. Mine ownership remains OPEN. No link to the kidnapping is established. The Hub I register identifies one male victim. His case, the details of the onward journey and all scene content here remain OPEN. [Founding decision](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/CITY50.md) · [City crosswalk](../../L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md)
+
+<a id="city-69-containment"></a>
+
+## City 69 · Fourth visit and parallel containment
+
+After City 50 the travelers hear regional outbreak rumors on the approach to City 69. Only on arrival in City 69 do they learn the contagion has spread **from City 49 to City 69**. Conditions are severe in City 49. City 69 is managing a growing crisis active throughout the city. Both are small cities with only Red, Orange and Yellow landed ranks. No link to the kidnappings is established. The [acquired geometric disease](../../L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) is distinct from the noncontagious inherited Affliction.
 
 - **Triage is operating.** Architects stabilize local fields with small engineered anchors at triage stations, including hospital triage. This slows transmission locally while Helkir work with patients through topological Coherence.
 - **Distributed construction is underway concurrently.** From the central White District, Architects extend the network along eight spokes, four cardinal and four diagonal. Large engineered anchors modeled on natural velis operate as independent connected nodes. The pressure is whether construction can outpace mass fatalities. Individual care alone cannot interrupt propagation throughout the city.
 
-[Original eight-spoke illustration](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY49_ANCHORS.svg) · [Architects](../../L2_WORLD_CIVILIZATION/PROFESSIONS/ARCHITECTS_AND_VELIS.md) · [Helkir](../../L2_WORLD_CIVILIZATION/PROFESSIONS/HELKIR.md). The sketch conveys directions only. Infer no geographic coordinates, spacing, counts of nodes or districts, build sequence or City 69 layout. Coverage on arrival, schedule, assignments, patient counts, outcome, cure and regional control remain OPEN.
+[City 69 schematic of eight spokes from the White District and concurrent local triage](../../L2_WORLD_CIVILIZATION/PROFESSIONS/CITY69_ANCHORS.svg) · [Architects](../../L2_WORLD_CIVILIZATION/PROFESSIONS/ARCHITECTS_AND_VELIS.md) · [Helkir](../../L2_WORLD_CIVILIZATION/PROFESSIONS/HELKIR.md). The sketch conveys directions only. Infer no geographic coordinates, spacing, counts of nodes or districts, build sequence or City 49 layout. Coverage on arrival, schedule, assignments, patient counts, outcome, cure and regional control remain OPEN.
 
-## City 49 · The Yellow family
+<a id="city-69-family"></a>
 
-The Black Vaelith and Black Sprite help stabilize the traveling party as it moves through the city. There is no formal audit here. The pair ask the White noble directly where to find the family and go outside the city to the Yellow-ranked noble house’s estate. It is the meeting place. The site of captivity is unknown.
+## City 69 · The Yellow family
+
+The Black Vaelith and Black Sprite help stabilize the traveling party as it moves through the city. There is no formal audit in City 69. The pair ask the White noble directly where to find the family and go outside the city to the Yellow-ranked noble house’s estate. It is the meeting place. The site of captivity is unknown.
 
 The brother and sister are children, working ages about eleven and thirteen. Which is older remains OPEN. Neither received a Genesis suppression potion. Their captors saw no need for one with these children. Bored and with little to do, they paid scant attention to the accommodations. One may casually remark that the captors talked funny. This optional detail supplies no accent, imitation, distinctive pronunciation, region, identity, link or later recognition. The outbreak is too recent for the proposed overheard discussion. No abduction dates are synchronized.
 
-**The interview yields no actionable clue.** Neither captors nor location can be narrowed down. After the slight coastal lead, another setback wears on illi. She is frustrated by the lack of progress without blaming the children. Her expression of it, the family name, the holding territory, joint or separate demands and actual payments stay OPEN.
+**The interview yields no actionable clue.** Neither captors nor location can be narrowed down. After the slight coastal lead, another setback wears on illi. She is frustrated by the lack of progress without blaming the children. Her expression of it, the family name, the holding territory, joint or separate demands for the City 69 siblings and actual payments stay OPEN.
 
-## City 69 · Entry under lockdown
+<a id="city-49-entry"></a>
 
-After the interview Kaira and illi discuss continuing to City 69. Its female abductee’s case still needs attention. illi wants answers, wants to succeed in her father’s assignment and knows she must eventually report to him. The Black Vaelith and Black Sprite stabilize the traveling party on the journey and the pair are confident they can go. Neither universal immunity nor a specific Shaping follows. illi specializes in native Genesis Expression. She goes to investigate, with no special healing authority, emergency summons, promised cure or restored audit. Dialogue, exact age, departure date, duration and what help they might offer remain OPEN.
+## City 49 · Fifth visit and entry under quarantine
 
-The royal delegation finds City 69 under lockdown. No one may enter or leave. Once Princess illi’s membership in the royal delegation becomes known, **only illi and Kaira enter on foot** under a limited exception. **The rest of the delegation camps outside.** Lockdown remains in force. The exception covers entry alone. No departure arrangement, first encounter inside, intervention or solution has been chosen.
+After the interview Kaira and illi discuss continuing from City 69 to City 49. The remaining female abductee’s case still needs attention. Her house is unassigned. illi wants answers, wants to succeed in her father’s assignment and knows she must eventually report to him. The Black Vaelith and Black Sprite stabilize the traveling party on the journey and the pair are confident they can go. Neither universal immunity nor a specific Shaping follows. illi specializes in native Genesis Expression. She goes to investigate, with no special healing authority, emergency summons, promised cure or restored audit. Dialogue, exact age, departure date, duration and what help they might offer remain OPEN.
 
-**Prospective only.** City 50 is next. By that stage accumulated evidence should give them strong grounds to suspect noble-house involvement. Specific discoveries, perpetrators and proof remain OPEN. The City 49 interview stays a dead end. Violet’s informant and White’s dismantling of this specific cartel stand.
+The royal delegation returns to City 49 and finds it under quarantine. No one may enter or leave. Once Princess illi’s membership in the royal delegation becomes known, **only illi and Kaira enter on foot** under a limited exception. **The rest of the delegation camps outside.** The lockdown remains in force. The exception covers entry alone. No departure arrangement, first encounter inside, intervention or solution has been chosen.
+
+This entry is the **furthest outlined event**. City 42 is the onward direction outside Hub I. No leg, duration, stop or arrival there is selected.
+
+The goal is to build strong grounds for suspecting noble-house involvement. The timing remains [OPEN for author review](../../../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion). No discovery at City 50 or breakthrough at City 49 is implied. Specific discoveries, perpetrators and proof remain OPEN. The City 69 interview stays a dead end. Violet’s informant and White’s dismantling of this specific cartel stand.

@@ -20,9 +20,9 @@ Author-approved outcomes. Registry attributes bonded entities' operational contr
 Support 77/91, floor(77/13)=5 Blue; one point below Violet. All protected allies survive. Helkir 76/91, floor(76/13)=5 Blue. Sprite and Vaelith jointly perform all healing; Kaira performs none. Lower restoration grades reflect anatomical knowledge and experience, not lack of innate power. Scores selected by assistant at author request and accepted in subsequent macro sequence. Preserve general scoring rules and unresolved damage calibration. No exact techniques or timings assigned. Sequence: illi offense and Kaira support, reunion, illi encourages Helkir, then recruitment.
 
 
-## Scope of credit · Master 43
+## Scope of credit · Master 43 with Live 008 placement
 
-The Binding allows the Vaelith to count as a summoned entity. The assessment principle extends across Kaira’s summons. The Vaelith carried most of the joint healing with the Sprite. Kaira performed none and has no healer education. Her later energy contribution in City 70 gives her no personal diagnostic authority at City 49. The original scores and test rules stand.
+The Binding allows the Vaelith to count as a summoned entity. The assessment principle extends across Kaira’s summons. The Vaelith carried most of the joint healing with the Sprite. Kaira performed none and has no healer education. Her later energy contribution in City 70 gives her no personal diagnostic authority during [City 69 triage](ORANGE_BLUE_CITY_INVESTIGATION.md#city-69-containment). The original scores and test rules stand.
 
 [Author clarification](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/ACCORD_HELKIR.md) · [Registry rules](../../L2_WORLD_CIVILIZATION/INSTITUTIONS/ACCORD_REGISTRY_EXAMINATIONS.md)
 

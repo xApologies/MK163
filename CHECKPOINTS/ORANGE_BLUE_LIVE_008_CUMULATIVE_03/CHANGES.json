@@ -1,0 +1,152 @@
+{
+  "base": "8e0a708db86a1898849a861a81159d98ccab18cf",
+  "source": "MK163_Blue_Live008_Cumulative_03_Codex.zip",
+  "archive_sha256": "25ae62a740ac79e3c5c5c46a0ad4b74573f3d5b0744b341290b3266de782158c",
+  "inventory": {
+    "path": "CHECKPOINTS/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/CHANGES.json",
+    "operation": "A"
+  },
+  "counts": {
+    "added": 12,
+    "modified": 23,
+    "deleted": 0
+  },
+  "files": {
+    ".gitattributes": {
+      "operation": "M",
+      "sha256": "f7a5f35f08b104201144616212ef87d9afb0930d9b77e88c93e23f543ff81d95"
+    },
+    "AGENTS.md": {
+      "operation": "M",
+      "sha256": "5eea3e62c76266b52434d29d33175b5fe4535b625fc90d743dd66d11106e90c2"
+    },
+    "BOOKS/ORANGE/ARCS/ARC_005/ARC.md": {
+      "operation": "M",
+      "sha256": "e879591ab01b5c955cede2564919e64c7a2430ea23fe4f5deab01483370ae733"
+    },
+    "BOOKS/ORANGE/ARCS/ARC_006/ARC.md": {
+      "operation": "M",
+      "sha256": "2d8f9859bd9df592f0318ccae6387dbcfadf76bfed7ade160f2598ff57f1d828"
+    },
+    "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md": {
+      "operation": "M",
+      "sha256": "e6e23750a54a435b96c47389cfbb2b686ea78f7d085b11d6f4b7f315842a76f5"
+    },
+    "BOOKS/ORANGE/BOOK_OVERVIEW.md": {
+      "operation": "M",
+      "sha256": "9c496bd97312f4daad6199a0040a0d21d4f4918080502ee8b460bb1a85186ed8"
+    },
+    "CHECKPOINTS/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/INTEGRATION_REPORT.md": {
+      "operation": "A",
+      "sha256": "525739c13a46bf0818c8b106150f0e508e5d360f6e032f1380b1ea340fee7551"
+    },
+    "CHECKPOINTS/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/validate.py": {
+      "operation": "A",
+      "sha256": "712ac26f1b37446eac6d9782956b80aebdd9e7963ab643aed75d128eb64e7fab"
+    },
+    "CHECKPOINTS/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/VALIDATION.md": {
+      "operation": "A",
+      "sha256": "bbf449b43a2ae03a4588edbfe922c1949523f34f831fd937723fc1cfdcfd9687"
+    },
+    "CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md": {
+      "operation": "M",
+      "sha256": "1faf3793fc022570e152ddd75263539b62a784f8f87b0692d3af560ee1108bd0"
+    },
+    "CONTINUITY/SERIES_STATE_AND_EVENT_LEDGER.md": {
+      "operation": "M",
+      "sha256": "9f66dfb08b85786215a2f256f916674f3510999aabd6920424e8428564391977"
+    },
+    "PROVENANCE/OPEN_QUESTIONS_CURRENT.md": {
+      "operation": "M",
+      "sha256": "20dc4a86c4a1d053e6873e5fe1f66c1b6da726f7ccd2ca99c773426681970960"
+    },
+    "PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/BASELINE.md": {
+      "operation": "A",
+      "sha256": "1f04635ca79191cf6fe8d2d98161231d5a6d5d635b2fd510ee5310d42cfea417"
+    },
+    "PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/CITY50.md": {
+      "operation": "A",
+      "sha256": "bfe4c1cd804c96dc5a58a650e8bc4559c8da384ae00f57b475c247c30f16074f"
+    },
+    "PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/executable.md": {
+      "operation": "A",
+      "sha256": "601f7938f900b1a55ecadd2134a90496c615f7b1da696a44955c8c245166913c"
+    },
+    "PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/EXPECTED_REGISTRY.csv": {
+      "operation": "A",
+      "sha256": "9a7f8d9707af67ba5eba10a85abdfe388b8e6990d52b0fddc67b45d816b60e6a"
+    },
+    "PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/LEDGER.md": {
+      "operation": "A",
+      "sha256": "18099c0bbf4a0d8a65789c12b316cbcfceec09baf867e57d084911d29a0c2118"
+    },
+    "PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/MANIFEST.json": {
+      "operation": "A",
+      "sha256": "5cbdab562bf4ff4a15d8aa966fcb8235d6137388b182dd720605b72287ce2066"
+    },
+    "PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/ROUTE.md": {
+      "operation": "A",
+      "sha256": "b7d83ff92c13a1b13bda65575923f6f70085f4290d06d3a14f09e1755f01ae17"
+    },
+    "README.md": {
+      "operation": "M",
+      "sha256": "b2d37d182a3189bfc71c2c0d23215446dc88cd4ed3750c53528efa5385f99955"
+    },
+    "WORLD_CLOCK/CURRENT_MODEL_INDEX.md": {
+      "operation": "M",
+      "sha256": "56dbb63d3856e7248f0bddf76b58a0edbc317742a80b9748eddd46ec0915fc61"
+    },
+    "WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md": {
+      "operation": "M",
+      "sha256": "0b05ca9edec9be6503a15af8a0004bd611c445a95d394282bebba3c022a9cda4"
+    },
+    "WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md": {
+      "operation": "M",
+      "sha256": "a0be6396e315a7502195b1b60e47f53a7888bf3d54e335f32e24d962697dde7a"
+    },
+    "WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md": {
+      "operation": "M",
+      "sha256": "697fb565d29a13625de6e4dd2a97b6539baa49b33db24b0e8f57fe8e1f18b0c4"
+    },
+    "WORLD_CLOCK/L2_WORLD_CIVILIZATION/PROFESSIONS/ARCHITECTS_AND_VELIS.md": {
+      "operation": "M",
+      "sha256": "e6d81fcead42294ae285fdf9d8e9fbdbb65adeedf5f081c6b1580963d092e9b8"
+    },
+    "WORLD_CLOCK/L2_WORLD_CIVILIZATION/PROFESSIONS/CITY69_ANCHORS.svg": {
+      "operation": "A",
+      "sha256": "4d8f68a754c1bd35c7ad7d1ffee5ca9cf57889ff5053ca2de3f5ae5960523547"
+    },
+    "WORLD_CLOCK/L2_WORLD_CIVILIZATION/PROFESSIONS/HELKIR.md": {
+      "operation": "M",
+      "sha256": "f2c2650efe8ad630caee6eadb7349a20ed8d6183bec12f68d084cef1a916acd0"
+    },
+    "WORLD_CLOCK/L2_WORLD_CIVILIZATION/README.md": {
+      "operation": "M",
+      "sha256": "7630f75e5bdcf40d8a67bc0d9b0452de1042ee5dd7477e00fcc64273bfa51e45"
+    },
+    "WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/ILLI_NATIVE_GENESIS_EXPRESSION.md": {
+      "operation": "M",
+      "sha256": "e709b639b239d7c6a3fd2051186d7adccf8a2548a8ac31b5123ab01a9dce0852"
+    },
+    "WORLD_CLOCK/L3_CHARACTERS_EVENTS/CHARACTERS/KAIRA.md": {
+      "operation": "M",
+      "sha256": "eda15feaecd87bd797a0a1e6a5ac9fa7e0ed2db860514c078b754214fe69bcb9"
+    },
+    "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CHAINMAIL_ROBE_AND_AGE_OF_KNOWLEDGE.md": {
+      "operation": "M",
+      "sha256": "d1b13af6dfed72d488a245e8243a41f6d536322bbfa6cf03d3e97f51f7b7b494"
+    },
+    "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md": {
+      "operation": "M",
+      "sha256": "3caa377e93ae4e1748cd6786cecef89e3d75487c1fbf2381e371a6c05389c98c"
+    },
+    "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md": {
+      "operation": "M",
+      "sha256": "d122ee2e4017e9a52cfd2e446ffe39b93b212955df64bb1952fc466309b24303"
+    },
+    "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md": {
+      "operation": "M",
+      "sha256": "a0347eb777960dbf82441fb5e4adf64622ac118588d8a43c0c99f240bf82cb80"
+    }
+  }
+}

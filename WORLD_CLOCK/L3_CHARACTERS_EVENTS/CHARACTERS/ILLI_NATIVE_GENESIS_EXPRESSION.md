@@ -18,11 +18,11 @@ Prime Elemental uses Red/Yellow/Violet basin configuration in AERA; ordinary Bin
 Catalog names may require later reconciliation; Genesis Shield is author-selected synonym for Absorption Shield. The other pure geometries are MK163 selections, not verified existing standalone AERA rows. Preserve six-stage lifecycle and fatigue constraints. No new numeric output, speed or persistence limits.
 
 
-## Book Orange Blue · Scope of the City 69 visit
+## Book Orange Blue · The City 69 interview and City 49 entry
 
-Princess illi specializes in native Genesis Expression and is still short of mastery as a Shaper. She wants answers for her father. The inconclusive City 49 interview leaves her frustrated with the investigation, without blaming the children. The prospect of investigating the City 69 case and the Black Vaelith and Black Sprite’s protection give the pair confidence to proceed. The companions stabilize the traveling party. No immunity, emergency summons, healing authority, promised cure or resumption of formal auditing follows.
+Princess illi specializes in native Genesis Expression and is still short of mastery as a Shaper. She wants answers for her father. The inconclusive interview with the Yellow siblings outside City 69 leaves her frustrated with the investigation, without blaming the children. The prospect of pursuing the remaining female case in City 49 and the Black Vaelith and Black Sprite’s protection give the pair confidence to proceed. The companions stabilize the traveling party. No immunity, emergency summons, healing authority, promised cure or resumption of formal auditing follows.
 
-The lockdown exception allows only illi and Kaira to enter on foot. The delegation remains outside. Any assistance, first encounter and departure are OPEN. [Yellow family interview](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY49_FAMILY.md) · [Investigative purpose](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/HUB_I_ROUTE.md) · [Entry decision](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/CITY69_ARRIVAL.md)
+City 50 is the next episode to develop. City 49 entry is the furthest outlined event. Once illi’s royal status is known, the quarantine exception allows only illi and Kaira to enter on foot. The delegation camps outside. Any assistance, first encounter and departure are OPEN. [Yellow family interview](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-69-family) · [Investigative purpose](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/LEDGER.md) · [Entry decision](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-49-entry)
 
 ## Authority and navigation
 

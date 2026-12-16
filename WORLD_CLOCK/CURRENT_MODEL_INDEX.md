@@ -1,22 +1,22 @@
-# Book Orange Blue · Master 43
+# Book Orange Blue · Live 008 cumulative 03
 
-**Resume inside City 69.** Princess illi and Kaira entered on foot under a limited exception to lockdown. The delegation camps outside. The first encounter, response and departure remain OPEN. City 50 is prospective.
+**Next episode to develop — City 50.** The male case and all scenes there remain OPEN. **Furthest outlined event — City 49 entry.** Under quarantine, only Princess illi and Kaira enter on foot by royal exception. The delegation camps outside. The first encounter, response and exit remain OPEN.
 
 [Full city sequence](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) · [Orange macro](../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Relative continuity](../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Crown case register](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md)
 
-The audit covers 15 cities and 17 victims, separate from the three paid Green returns. Every demand includes 1 kg White Genesis Crystal plus money. The initial caravan passes through City 49 on the way to 52. Personal visits follow 52 → 70 → 49 → 69 → 50. City 52’s Violet District lodging is temporary. The first delve with Kaira’s new friends succeeds, while the recovered route, roles and haul remain unverified. The six purchased Cards are study examples. The traveling workstation and four-Card Amplification system remain plans.
+The audit covers 15 cities and 17 victims, separate from the three paid Green returns. Every demand includes 1 kg White Genesis Crystal plus money. The three-day caravan goes 21 → 46 → 49 → 52 with transit only at City 49. Personal visits follow 52 → 70 → 50 → 69 → 49. City 50 is a large city founded for its Orange Genesis mine. Ownership remains OPEN. City 52’s Violet District lodging is temporary. The first delve with Kaira’s new friends succeeds, while the recovered route, roles and haul remain unverified. The six purchased Cards are study examples. The traveling workstation and four-Card Amplification system remain plans.
 
-Distant fireworks in City 52 and ocean scent in City 70 give limited leads. Only the author knows the Red estate borders Violet staging land at B3. City 70’s Red versus Yellow choice stays OPEN. The private restoration combines Link, Coherence and Resolution. Kaira has no healer training. Her Blue Helkir 76/91, Support 77/91, illi’s Green Offensive 54/91 and D06’s 80 hours stand. City 49’s unsuppressed Yellow siblings yield no actionable clue. Local triage and eight-spoke stabilization are concurrent. No outcome is selected.
+Distant fireworks in City 52 and ocean scent in City 70 give limited leads. Only the author knows the Red estate borders Violet staging land at B3. City 70’s Red versus Yellow choice stays OPEN. The private restoration combines Link, Coherence and Resolution. Kaira has no healer training. Her Blue Helkir 76/91, Support 77/91, illi’s Green Offensive 54/91 and D06’s 80 hours stand. The contagion spreads from City 49 to City 69. In City 69 the unsuppressed Yellow siblings yield no actionable clue. Local triage and eight-spoke construction proceed concurrently. No outcome is selected.
 
 White material is 73,000 ELN/kg, with 584,000 ELN of raw White inputs for standard Awakening. Book Red’s original engraving uses Genesis Chalk and an enchanted stylus. The inherited Affliction is distinct from the acquired disease. All calendar coordinates, the palace shrug, robe enterprise, Violet informant and White resolution stand.
 
-[White benchmark](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md) · [Cardsmithing](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) · [Affliction and acquired disease](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) · [Integration and source audit](../CHECKPOINTS/ORANGE_BLUE_LIVE_007_MASTER_43/INTEGRATION_REPORT.md)
+[White benchmark](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md) · [Cardsmithing](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) · [Affliction and acquired disease](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) · [Live 008 integration](../CHECKPOINTS/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/INTEGRATION_REPORT.md) · [Master 43 audit](../CHECKPOINTS/ORANGE_BLUE_LIVE_007_MASTER_43/INTEGRATION_REPORT.md)
 
 ---
 
 ## Earlier records and their scope
 
-Master 43 governs the current frontier. The earlier discussion milestone, residence wording, demand uncertainty, White valuation, survival estimate and engraving tools below retain historical scope wherever the linked updates supersede them. Earlier sources and unrelated selections remain in force.
+Live 008 governs the personal route, case locations, containment example and writing position. The remaining Master 43 decisions stand. The earlier discussion milestone, residence wording, demand uncertainty, White valuation, survival estimate and engraving tools below retain historical scope wherever the linked updates supersede them. Earlier sources and unrelated selections remain in force.
 
 # Orange Blue Live 004 — Helkir correction and vaelum friendship
 
