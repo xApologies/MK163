@@ -4,6 +4,16 @@ The full chromatic route uses one potion per basin in **Red → Orange → Yello
 
 Chromatic potions and [White Awakening](WHITE_AWAKENING.md) remain mutually exclusive in MK163. Neither route requires the other. This confirms Delta 022 and leaves individual histories and the underlying exclusivity mechanism intact.
 
+<a id="genesis-saturation"></a>
+
+## Genesis saturation in a living body
+
+Standard Genesis potions reinforce the brain’s Genesis channels. Ordinary Transductionists generally fatigue in the particular basin they draw on before the energy passing through them can overwhelm their bodies. People who take the Awakening potion can reach saturation. Neither an automatic threshold nor a recovery time is established.
+
+Kaira’s unusual biology permits an extraordinary draw before fatigue. During the [City 49 healing](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-49-healing), energy passes through her faster than her body can tolerate even while she can still draw. She collapses into a potentially fatal coma with little structural damage. Restorative Shaping cannot speed her recovery. An attendant provides supportive care as she stabilizes. Her [return to consciousness](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-67) at the Orange estate is a recovery event distinct from her earlier White Awakening.
+
+Keep this acute overload separate from the [inherited Affliction and transmissible distortion](AFFLICTED.md), [suppression-potion injury](../TECHNOLOGY/ALCHEMY_AND_MATERIAL_SCIENCE.md) and [saturation of equipment](https://github.com/xApologies/AERA/blob/d4eb1809a99bb99b79e540c65ccbddf50336c505/L2/EQUIPMENT/EQUIPMENT_FRAMEWORK.md). [Author record](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_13/ORIGINAL/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CITY42_TO_67.md)
+
 ## Everyday circulation
 
 Internal circulation of native White-superposed energy is widespread in the kingdom, comparable to Tai Chi in cultural prevalence. In this fictional setting it supports personal maintenance and conscious energy transfer to compatible energy-activated equipment. This practice alone establishes neither Shaping mastery nor a White Awakening. No fixed technique, effectiveness or real-world health claim follows. [Native and Binding throughput](AEN_TRAINING_AND_THROUGHPUT.md) and the separate [Card lifecycle](../../L1_FANTASY/GENESIS_CARDS.md) retain their existing limits.

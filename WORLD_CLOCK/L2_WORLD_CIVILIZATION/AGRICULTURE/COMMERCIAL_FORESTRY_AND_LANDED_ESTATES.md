@@ -1,3 +1,9 @@
+# City 50’s Green breeding house
+
+City 50 grew around an Orange Genesis Crystal mine. Its Green house specializes in breeding [Vaerath](../ENVIRONMENT/PRESTIGE_MOUNTS/README.md#vaerath) for the saddle. Maintaining the line takes land, handlers, shelter and a continuing supply of meat. Mine ownership, breeding acreage and animal prices remain OPEN.
+
+---
+
 # Landed governance and commercial forestry
 City65 small 7×7 mi urban footprint, 80 mi stabilization radius, Red/Orange/Yellow landed nobles. City stone-block manufacturing serves region/domain, not whole kingdom. City39 large 130 mi radius, Orange Genesis mine support, six territories. City44 small; City40 Blue capital; City21 prime royal capital. Existing territorial shares in 07 unchanged; actual boundaries open.
 White lower noble is landless civic administrator (may own private residence); landed nobles administer respective chromatic urban districts, collect residential/commercial property taxes, maintain district and support White administrator. Nobility and extramural land grants reward service. Extramural landowners may lease land/estates, collect property taxes, grow trees/vineyards or develop independent enterprises. City economic specialization does not dictate territorial enterprises. No new tax rates or legal instruments.

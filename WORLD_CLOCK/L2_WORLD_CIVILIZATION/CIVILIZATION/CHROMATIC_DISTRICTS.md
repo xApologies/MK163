@@ -1,4 +1,6 @@
-# City 70 · Urban district question
+# Cities 69 and 70 · Small-city district questions
+
+In small City 69, the [two days of triage](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-69-containment) take place at a Green District station during illi’s audit. The White District remains the center of the eight-spoke construction effort. **OPEN** — how this local Green District fits the general small-city plan below. Preserve both the station and the map. The surrounding landed houses remain Red, Orange and Yellow only. [City 69 author selection](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_13/ORIGINAL/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/CITY69_TRIAGE.md)
 
 Master 43 expressly retains the **Green District** Raeon flagship store and the White noble’s audit in small coastal City 70. The general small-city urban sequence below omits Green. **OPEN** — how this named district fits the urban plan. Preserve both the selected venue and the general rule without inventing an extra ring, changing the city’s size or moving the shop. The three surrounding landed territories are a separate classification and supply no urban layout.
 

@@ -1,0 +1,8 @@
+from,to,edge,passage_mi,cumulative_mi,difficulty,obstacle
+R001,R030,E0003,1.428047,1.428047,medium,shaft_or_steep_natural_chute
+R030,R040,E0037,0.656545,2.084592,medium,shaft_or_steep_natural_chute
+R040,O030,E0711,1.574183,3.658775,hard,shaft_or_steep_natural_chute
+O030,Y014,E0733,2.746522,6.405297,hard,shaft_or_steep_natural_chute
+Y014,Y015,E0310,0.735691,7.140988,low,uneven_natural_floor
+Y015,Y025,E0212,0.897388,8.038376,medium,steep_natural_ledge
+Y025,Y007,E0209,1.297791,9.336167,medium,shaft_or_steep_natural_chute

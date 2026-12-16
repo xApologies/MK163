@@ -1,24 +1,24 @@
-# Book Orange · Hub I from City 52 to the City 49 quarantine
+# Book Orange · The Crown investigation from City 52 to City 37
 
-**Next episode to develop — City 50.** The male case and all scenes there remain OPEN. **Furthest outlined event — City 49 entry.** Under quarantine, only Princess illi and Kaira enter on foot by royal exception. The delegation camps outside. The first encounter, response and exit remain OPEN.
+**Resume at the [second arrival at the Blue family’s estate in City 37](#city-37-return), before the interview.** The family returned during the successful D14 expedition. Testimony, clue and place of confinement remain OPEN.
 
-[Relative order](../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Blue macro and party](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Case register](ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md) · [Author geography](../../L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) · [Live 008 route](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/ROUTE.md) · [Relative beats](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/LEDGER.md)
+[Relative order](../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Blue macro and party](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Case register](ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md) · [Author geography](../../L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md) · [Live 008 route](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/ROUTE.md) · [Live 009 decisions](../../../CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_13/INTEGRATION_REPORT.md) · [Live 008 relative beats](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/LEDGER.md)
 
 ## Two journeys
 
-After the Green palace shrug, illi chooses City 52 for its dungeon. The King facepalms. The public Crown audit brings the large royal caravan and embedded agents from **21 → 46 → 49 → 52** over three days. City 49 is transit only on that journey. Neither the later quarantine nor a family interview occurs on this pass. The five personal visits follow **52 → 70 → 50 → 69 → 49**. The pair cover Hub I without a diversion to 42 or 59. They have no obligation to visit all fifteen cities. Hub labels are author knowledge. Only the specific observations below enter the travelers’ knowledge.
+After the Green palace shrug, illi chooses City 52 for its dungeon. The King facepalms. The public Crown audit brings the large royal caravan and embedded agents from **21 → 46 → 49 → 52** over three days. City 49 is transit only on that journey. Neither the later quarantine nor a family interview occurs on this pass. The five personal visits in Hub I follow **52 → 70 → 50 → 69 → 49** without a diversion to 42 or 59. They continue **49 → 42 → 67 → 37**. City 42 is a transit stop outside all hubs. Hub II opens at City 67. Cities 66 and 35 remain pending in no selected order. The pair have no obligation to visit all fifteen cities. Hub labels are author knowledge. Only the specific observations below enter the travelers’ knowledge.
 
 ## City 52 · Friends and paper designs
 
 The temporary luxury lodging is in the Violet District. illi starts with municipal records and White nobility before the six landed houses. Aiselle can arrange independent social engagements. This particular estate invitation comes through illi. Kaira accompanies her as a friend, pursues her own interests and checks the Chainmail Robe storefront with its manager. Recruitment at the Registry, the five members and the Yellow Genesis Crystal and Dust discussion precede the return.
 
-The first delve with the four newer adventurers is hugely successful. Kaira has tremendous fun. Their excitement recalls her own first expeditions and reminds her of the equipment, Bindings and work they still need to progress through the strata. The friendship stands on its own. Leave route, stratum, extension, departure, duration, assignments, encounters, Ring use underground, harvest, earnings and any further expedition unselected.
+The first delve with the four newer adventurers is hugely successful. Kaira has tremendous fun. Their excitement recalls her own first expeditions and reminds her of the equipment, Bindings and work they still need to progress through the strata. The friendship stands on its own. Leave route, stratum, extension, departure, duration, assignments, encounters, Ring use underground, harvest, earnings and any further expedition with these friends unselected.
 
 How could she amplify what the group can already do? Could a red or orange fireball burn with a blue flame? The thought may begin underground. Keep the exact instant OPEN. The nickname is informal. The question selects no encounter, temperature rule, basin recipe, rank change or successful cast.
 
 After returning, Kaira buys notebooks, pens and paper. She anticipates changing residences as she travels. At the **abecca** shop she works on Amplification and sketches a traveling Cardsmithing table, drawing on substantial Blackstone theory and mathematics while still limited in expertise. She takes notes, revises and tries alternatives. Dinner with illi that evening precedes another round of design. The work becomes an obsession. Its duration and draft count are OPEN.
 
-The [traveling workstation](../../L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) remains a design on paper. Its planned purchase and use with her White Dimensional Ring lie ahead. The original desk stays at home in City 21’s Green District. The author’s modular design and [four-Card allocation](../../L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md) exceed Kaira’s present knowledge. She has no table, plates or other crafting supplies for this project. Setup, engraving, fabrication, a working solution and testing lie ahead.
+At this point in City 52 the [traveling workstation](../../L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) remains a design on paper. Its purchase and storage in her White Dimensional Ring come [later in City 37](#city-37). The original desk stays at home in City 21’s Green District. The author’s modular design and [four-Card allocation](../../L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md) exceed Kaira’s knowledge here. She has no table, plates or other crafting supplies for this project in City 52. Setup, engraving, fabrication, a working solution and testing lie ahead.
 
 ## City 52 · White District dinner and garden walk
 
@@ -40,7 +40,7 @@ The fireworks are the principal lead. They suggest the wider B3 area, as a dista
 
 ## City 52 · Six study Cards and departure
 
-The next day illi has about two days of audit work left. Continuing public duties sustains the appearance of a routine Crown inspection. Kaira buys six ordinary Genesis Cards for comparison, one each for **Red, Orange, Yellow, Green, Blue and Violet**. She learned one way of making a single-color basin-access Card early at Blackstone. Orange is possible for that exercise, with color undecided. She lacks table, materials and plates on this trip.
+The next day illi has about two days of audit work left. Continuing public duties sustains the appearance of a routine Crown inspection. Kaira buys six ordinary Genesis Cards for comparison, one each for **Red, Orange, Yellow, Green, Blue and Violet**. She learned one way of making a single-color basin-access Card early at Blackstone. Orange is possible for that exercise, with color undecided. She still lacks table, materials and plates at this stop.
 
 Each Card accesses its matching basin solely to transfer energy into a diamond. With all six active an adventurer can charge across six colors. Charged diamonds can be sold. Adventurers commonly carry one as a reserve to draw on when a particular basin is fatigued. Sale arrangements and storage mechanics remain OPEN. Kaira wants to reverse engineer the topology and Genesis Field interaction of each finished example. Different methods can give the same function. She has yet to separate what basin access requires from each maker’s choices. This purchase establishes no discovery, experiment or working Amplification system.
 
@@ -76,9 +76,17 @@ Excess suppression left her dazed in captivity. She paid little attention to her
 
 <a id="city-50"></a>
 
-## City 50 · Third visit and next episode to develop
+## City 50 · Third visit and the guards’ conversation
 
-City 50 was founded for the Orange Genesis mine marked by the orange circle on the Kingdom 1 map. The large city has six chromatic districts and corresponding landed noble houses spanning Red, Orange, Yellow, Green, Blue and Violet. Mine ownership remains OPEN. No link to the kidnapping is established. The Hub I register identifies one male victim. His case, the details of the onward journey and all scene content here remain OPEN. [Founding decision](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/CITY50.md) · [City crosswalk](../../L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md)
+City 50 was founded for the Orange Genesis mine marked by the orange circle on the Kingdom 1 map. The mine harvests Orange Genesis Crystals exclusively. This sets no restriction on materials traded in the city. The large city has six chromatic districts and corresponding landed noble houses spanning Red, Orange, Yellow, Green, Blue and Violet. Mine ownership remains OPEN. No link to the kidnapping is established. [Founding decision](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/CITY50.md) · [City crosswalk](../../L2_WORLD_CIVILIZATION/GEOGRAPHY/KINGDOM_CITY_CROSSWALK.md)
+
+The sole victim is a **31-year-old male noble**, an adult still considered young among nobles who live for centuries. His father has begun preparing him for a future role in the house. He is just learning about neighboring nobles and their affairs. Male nobles commonly hold formal power, while women exercise social influence through relationships and gatherings such as tea parties. His own house, rank, responsibilities, formal duties and succession status remain OPEN.
+
+The Green-ranked house breeds [Vaerath, the Silver Mantle](../../L2_WORLD_CIVILIZATION/ENVIRONMENT/PRESTIGE_MOUNTS/README.md#vaerath). Its domesticated riding lines go back many generations. The mounts carry adults at speed and are prized for their graceful movement through town. Meat for even one of these carnivores makes ownership a conspicuous display of wealth. Sustaining a breeding population demands still greater resources and brings the house prestige among nobles. Plate 01 gives the hornless adult design. Kaira riding Nyx offers only a conceptual comparison. Her Green Realm companion remains distinctive as the feline mount. The Green house’s specialty leaves the original source of individual animals undecided.
+
+**Evidence.** The subordinates on watch discuss how frightening the mounts look. The guards think anyone willing to climb onto one must be crazy. To them the beasts look ready to tear a rider limb from limb. This records their impression. No attack is established. The captive hears only their conversation. He neither sees nor smells a mount. No call, keeper whistle, host appearance or revelation about the noble behind the guards supplies evidence. The animals’ proximity and the exact dialogue remain OPEN.
+
+His developing knowledge of local households lets him connect what he heard to Green’s breeding specialty. That gives illi a **Green lead**. The conversation establishes neither a captivity site nor complicity, and identifies no individual mount’s owner. Even knowledge of a private transaction alone could not identify the holding house. Details of the onward journey remain OPEN apart from the approach to City 69.
 
 <a id="city-69-containment"></a>
 
@@ -89,26 +97,123 @@ After City 50 the travelers hear regional outbreak rumors on the approach to Cit
 - **Triage is operating.** Architects stabilize local fields with small engineered anchors at triage stations, including hospital triage. This slows transmission locally while Helkir work with patients through topological Coherence.
 - **Distributed construction is underway concurrently.** From the central White District, Architects extend the network along eight spokes, four cardinal and four diagonal. Large engineered anchors modeled on natural velis operate as independent connected nodes. The pressure is whether construction can outpace mass fatalities. Individual care alone cannot interrupt propagation throughout the city.
 
-[City 69 schematic of eight spokes from the White District and concurrent local triage](../../L2_WORLD_CIVILIZATION/PROFESSIONS/CITY69_ANCHORS.svg) · [Architects](../../L2_WORLD_CIVILIZATION/PROFESSIONS/ARCHITECTS_AND_VELIS.md) · [Helkir](../../L2_WORLD_CIVILIZATION/PROFESSIONS/HELKIR.md). The sketch conveys directions only. Infer no geographic coordinates, spacing, counts of nodes or districts, build sequence or City 49 layout. Coverage on arrival, schedule, assignments, patient counts, outcome, cure and regional control remain OPEN.
+[City 69 schematic of eight spokes from the White District and concurrent local triage](../../L2_WORLD_CIVILIZATION/PROFESSIONS/CITY69_ANCHORS.svg) · [Architects](../../L2_WORLD_CIVILIZATION/PROFESSIONS/ARCHITECTS_AND_VELIS.md) · [Helkir](../../L2_WORLD_CIVILIZATION/PROFESSIONS/HELKIR.md). The sketch conveys directions only. Infer no geographic coordinates, spacing, counts of nodes or districts, build sequence or City 49 layout. Coverage on arrival, build schedule, further assignments, patient counts, eventual outcome and regional control remain OPEN.
+
+**During illi’s audit**, Kaira spends **two days** helping patients recover at a **Green District triage station**. The Black Vaelith and Black Sprite perform the healing together. Kaira assists them without personal healer training. All three are exhausted by the end of the second day. The outbreak remains active and managed. There is no citywide cure in City 69. The Green District location stands locally. Its fit with the [small-city plan](../../L2_WORLD_CIVILIZATION/CIVILIZATION/CHROMATIC_DISTRICTS.md) remains OPEN. The three landed ranks and the map stay unchanged.
 
 <a id="city-69-family"></a>
 
 ## City 69 · The Yellow family
 
-The Black Vaelith and Black Sprite help stabilize the traveling party as it moves through the city. There is no formal audit in City 69. The pair ask the White noble directly where to find the family and go outside the city to the Yellow-ranked noble house’s estate. It is the meeting place. The site of captivity is unknown.
+The Black Vaelith and Black Sprite help stabilize the traveling party as it moves through the city. illi and Kaira ask the White noble directly where to find the family and go outside the city to the Yellow-ranked noble house’s estate. The inquiry and interview remain part of this visit, with their exact timing relative to the audit and triage OPEN. The estate is the meeting place. The site of captivity is unknown.
 
 The brother and sister are children, working ages about eleven and thirteen. Which is older remains OPEN. Neither received a Genesis suppression potion. Their captors saw no need for one with these children. Bored and with little to do, they paid scant attention to the accommodations. One may casually remark that the captors talked funny. This optional detail supplies no accent, imitation, distinctive pronunciation, region, identity, link or later recognition. The outbreak is too recent for the proposed overheard discussion. No abduction dates are synchronized.
 
-**The interview yields no actionable clue.** Neither captors nor location can be narrowed down. After the slight coastal lead, another setback wears on illi. She is frustrated by the lack of progress without blaming the children. Her expression of it, the family name, the holding territory, joint or separate demands for the City 69 siblings and actual payments stay OPEN.
+**The interview yields no actionable clue.** Neither captors nor location can be narrowed down. After the slight coastal lead in City 70 and the guards’ conversation in City 50, another setback wears on illi. She is frustrated by the lack of progress without blaming the children. Her expression of it, the family name, the holding territory, joint or separate demands for the City 69 siblings and actual payments stay OPEN.
 
 <a id="city-49-entry"></a>
 
 ## City 49 · Fifth visit and entry under quarantine
 
-After the interview Kaira and illi discuss continuing from City 69 to City 49. The remaining female abductee’s case still needs attention. Her house is unassigned. illi wants answers, wants to succeed in her father’s assignment and knows she must eventually report to him. The Black Vaelith and Black Sprite stabilize the traveling party on the journey and the pair are confident they can go. Neither universal immunity nor a specific Shaping follows. illi specializes in native Genesis Expression. She goes to investigate, with no special healing authority, emergency summons, promised cure or restored audit. Dialogue, exact age, departure date, duration and what help they might offer remain OPEN.
+After the interview Kaira and illi discuss continuing from City 69 to City 49. The remaining female abductee’s case still needs attention. Her house is unassigned. illi wants answers, wants to succeed in her father’s assignment and knows she must eventually report to him. The Black Vaelith and Black Sprite stabilize the traveling party on the journey and the pair are confident they can go. Neither universal immunity nor a specific Shaping for travel follows. illi specializes in native Genesis Expression. She goes to investigate, with no special healing authority, emergency summons, promised cure or formal audit in City 49. Dialogue, the abductee’s exact age, departure date and journey duration remain OPEN.
 
-The royal delegation returns to City 49 and finds it under quarantine. No one may enter or leave. Once Princess illi’s membership in the royal delegation becomes known, **only illi and Kaira enter on foot** under a limited exception. **The rest of the delegation camps outside.** The lockdown remains in force. The exception covers entry alone. No departure arrangement, first encounter inside, intervention or solution has been chosen.
+**On the road from City 69**, Kaira and illi compare what they have learned from the outbreak and the two days of patient care at triage. Together they conceive the idea of mass healing for all of City 49 before they reach the gates.
 
-This entry is the **furthest outlined event**. City 42 is the onward direction outside Hub I. No leg, duration, stop or arrival there is selected.
+The royal delegation returns to City 49 and finds it under quarantine. No one may enter or leave. Once Princess illi’s membership in the royal delegation becomes known, **only illi and Kaira enter on foot** under a limited exception. **The rest of the delegation camps outside.** The lockdown remains in force. The exception covers entry alone.
 
-The goal is to build strong grounds for suspecting noble-house involvement. The timing remains [OPEN for author review](../../../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion). No discovery at City 50 or breakthrough at City 49 is implied. Specific discoveries, perpetrators and proof remain OPEN. The City 69 interview stays a dead end. Violet’s informant and White’s dismantling of this specific cartel stand.
+Because of the quarantine they go straight to the civic center. The White noble gives them directions to the abducted young woman’s family estate. They return through the gates, rejoin the entourage outside and travel together directly to the estate. The terms of their exit remain OPEN.
+
+Only a skeleton crew remains to maintain the property. The family retains the estate but has temporarily withdrawn with the young woman to another residence in a different city to escape the quarantine. The destination city, timing of their departure and family rank remain OPEN. The quarantine continues. The delegation obtains **no interview and no new lead**.
+
+The goal is to build strong grounds for suspecting noble-house involvement. The timing remains [OPEN for author review](../../../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion). The Green lead in City 50 falls short of proof. The City 69 interview and City 49 estate visit are both dead ends. Violet’s informant and White’s dismantling of this specific cartel stand.
+
+<a id="city-49-healing"></a>
+
+## City 49 · One combined Shaping
+
+City 49 is the center of the regional crisis. Its citywide velis network is already in place, while construction continues in City 69. Propagation in City 49 is so widespread that the field still cannot stabilize. The city is nearly lost.
+
+After the estate visit, the **Black Sprite and Black Vaelith jointly perform one Shaping**. The Sprite contributes Genesis Veil, a Green Realm sprite ability in this application. The Vaelith contributes Topological Coherence. Kaira acts as the **Link** supplying energy, with no personal healer training. The existing velis network supports field stabilization. Together they break the propagation of the abnormal geometry and heal the city. The healing does not reach those who already fled. Visual staging and formal quarantine orders remain OPEN.
+
+[AERA-S-0423 · Genesis Veil](https://github.com/xApologies/AERA/blob/d4eb1809a99bb99b79e540c65ccbddf50336c505/L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md#aera-s-0423) describes a flowing curtain of Genesis energy across a boundary (Resolution, Fluidic, rank 3). Optical Veiling is separate. The joint use in City 49 leaves the base Shaping unchanged.
+
+<a id="genesis-saturation"></a>
+
+## Genesis saturation and departure
+
+Ordinary Transductionists generally fatigue in the basin from which they draw before energy passing through their bodies can overwhelm them. Standard Genesis potions reinforce the brain’s Genesis channels. People who have taken the Awakening potion can reach saturation. Kaira’s unusual biology lets her draw extraordinary amounts before fatigue sets in.
+
+During the citywide Shaping too much energy passes through her at once. **Kaira collapses into a coma while she still has the capacity to draw.** The overload causes little structural damage, yet she could die. Restorative Shaping cannot hasten recovery. An attendant can give supportive care while her body stabilizes. This acute Genesis saturation is separate from inherited Affliction, contagious geometric distortion and suppression-potion injury. Coma duration remains OPEN.
+
+People fleeing City 49 spread the contagion elsewhere before the healing. City 69 still has an active, managed outbreak. The delegation leaves the City 49 quarantine zone with Kaira unconscious, seeking a contagion-free place for her recovery. Departure timing and terms remain OPEN.
+
+<a id="city-42"></a>
+
+## City 42 · Transit outside the hubs
+
+City 42 is a large Blue Genesis mining city with noble territories from Red through Violet. Scattered cases have appeared, short of a full outbreak. Princess illi briefs the White-ranked noble on City 69’s response and the successful healing in City 49.
+
+While Kaira remains unconscious, illi learns that the Yellow-ranked noblewoman repeatedly smelled commercial **abecca roasting** during captivity. The Green-ranked house grows trees producing a distinctive regional bean. Its extensive plantation includes processing and roasting facilities and several residential estates. The smell points to those holdings. Keep this clue separate from City 39’s vintage and flowering trees.
+
+**Author knowledge only.** The young woman was held in one of those residences. The particular estate and individual responsibility remain OPEN.
+
+With the inquiry complete, the delegation presses on to outpace the contagion. City 42 has no hub assignment.
+
+<a id="city-67"></a>
+
+## City 67 · Hub II and the Orange family
+
+The small city has Red, Orange and Yellow districts with corresponding landed houses. It is free of contagion on arrival. The delegation stays outside the city proper at a residential estate of the abducted young man’s Orange-ranked family. illi has come to interview the family. The host estate also gives Kaira a place to recover.
+
+The son is dead. There is no survivor interview and no actionable lead. The family’s precise knowledge, testimony, ransom outcome, killer’s identity and available evidence remain OPEN.
+
+**Author knowledge only.** The son was killed during an escape attempt. A Red-ranked noble collaborated with the cartel in the abduction. City 67 is the cartel’s base. Keep the escape circumstances, Red involvement and base outside the investigators’ established knowledge. The precise headquarters, captivity site and any wider Red involvement remain OPEN. Exposure and consequences belong to Violet or White.
+
+**Kaira wakes before departure.** An attendant has been tending to her. She regains consciousness in a bedroom on the Orange family’s estate, feeling physically battered and suffering a massive migraine. After she wakes, illi chooses City 37. The next leg is **directly from City 67 to City 37**. Cities 66 and 35 remain pending.
+
+<a id="city-37"></a>
+
+## City 37 · The three-day audit and first estate visit
+
+The cool climate and welcoming adventuring culture of this Blue dungeon city lift the party’s spirits. The delegation takes a residence in town. Princess illi and her aides conduct a **three-day public Crown audit** with the White noble to maintain cover for the investigation.
+
+Kaira feels about **80% recovered** from Genesis saturation. Even ordinary outings exhaust her. She rests and visits the affluent Green District, with its abecca shops, Genesis Card merchants, Raeon shops and professional suppliers. Throughout the journey she has filled her notebook with work on the four-Card Amplification System.
+
+Her first errand is to buy a **second native-blackwood workstation** in the style of the [City 40 desk](../../L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) ordered and installed on [Book Red Days 899–900](../../../CONTINUITY/RED_RUNNING_DAY_LEDGER.md). The original stays home in City 21. She stores the new workstation in her White Dimensional Ring and acquires Genesis Chalk, a precision engraving stylus and the remaining Cardsmithing tools. She has yet to engrave the ru’ne channels, fabricate the Cards or test them. Plate selection and price remain OPEN. The earlier transaction and its price apply only to the original purchase.
+
+After the audit the women travel out to the Blue family’s estate and back. Travel duration remains OPEN. The family is away, expected home **17 days after this first visit**. To avoid doubling back and give Kaira longer to recover, illi stays in City 37 and gives the envoy leave.
+
+### Recruitment at the staging area
+
+Kaira, illi and the bonded companions go to the staging area for illi’s second dungeon expedition. Kaira is eager to return to her routine and insists she is fine. Concerned about overexertion, illi agrees to Orange or Yellow only. They apply at the Accord Registry for a lower-ranking vaelum going to Yellow, leaving their local staging-area lodging details.
+
+The following day a message invites them to interview. They meet at the Registry and go to an abecca shop to get acquainted. The existing trio comprises a Guardian, an Offensive Specialist and a Support Specialist. They need healing and extra members. Kaira and illi are among the first applicants.
+
+- illi adds offense. Kaira provides environmental protection and Genesis Shields.
+- Nyx and the Black Sprite offer offense. The Vaelith provides healing through Topological Coherence, with the Sprite able to assist. Kaira’s [Registry recognition](KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) covers her bonds without conferring personal healer training.
+
+With **five adventurers and three bonded companions**, the leader closes recruitment early. After preparation they enter the next day.
+
+<a id="d14"></a>
+
+## City 37 · D14 / B02 expedition
+
+The expedition lasts **17 days underground**. Recruitment and preparation precede entry. The day blocks below are working allocations. [Book Red Days 913–919](../../../CONTINUITY/RED_RUNNING_DAY_LEDGER.md) give the precedent for a seven-day descent to Yellow.
+
+| Expedition days | Working itinerary |
+| --- | --- |
+| 1–7 | Descend through Red and Orange to Yellow via R001 → R030 → R040 → O030 → Y014. |
+| 8–10 | Explore the Genesis forest via Y014 → Y015 → Y025, then visit Y007. Collect vaen for a local alchemist. |
+| 11–17 | Ascend to the surface. The precise return path and camps remain OPEN. |
+
+The [seven outbound passages](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_13/ORIGINAL/review/D14_ROUTE.csv) from the B02 atlas and Green Domain companion cover **9.336167 miles** (about 9.34) through Y007, including 6.405297 miles to Y014. Those centerline measurements already include horizontal and vertical movement. Local exploration adds distance. Allow time for horizontal cavern travel, scouting, ELDRIS encounters, fatigue, environmental protection, resource gathering, camps and rest.
+
+R040 offers a Red crystal field and O030 has natural velis potential. Y014 overlaps a proposed ELDRIS formation area. Y014, Y015 and Y025 are vaen candidates with Y025 the primary target. Y007 is the nearby Yellow crystal field. Genesis Dust comes from destroyed ELDRIS. Species, quantities, individual encounters, proceeds and exact yields remain OPEN.
+
+<a id="city-37-return"></a>
+
+## City 37 · Second arrival at the Blue family’s estate
+
+**The family returns 17 days after the first estate visit, during the expedition.** The group’s own 17 days begin later, on dungeon entry. The expedition succeeds. When the group emerges, the family is already home. Kaira and illi regroup with the royal envoy and travel to the Blue-ranked family’s estate. **Stop at arrival, before the interview.**
+
+**Author knowledge only.** The returned abductee is a Blue-ranked noblewoman. A separate Yellow-ranked noble participated with the cartel. The Crown has no selected clue identifying this collaborator. The holding site, particular estate, testimony and clue remain OPEN. A house can own several residences. No access to the principal household follows. No proposed clue is adopted. Keep this collaborator separate from Violet’s informant unless the author decides otherwise.

@@ -2,7 +2,7 @@
 
 ## Arc identity
 
-Stable ID: MK163-ORANGE-ARC-005. Book: Orange. Working title: Blue. Live 008 places the next episode in City 50 and extends the outline through City 49 entry.
+Stable ID: MK163-ORANGE-ARC-005. Book: Orange. Working title: Blue. Live 009 reaches the second City 37 estate visit before the interview.
 
 ## Narrative objective
 
@@ -34,19 +34,29 @@ The [complete recovered outing table](../../BOOK_MACRO_OUTLINE.md#blue-live-004-
 
 The [certification owner](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_ORANGE_GREEN_CERTIFICATIONS.md) retrospectively corrects Kaira's Helkir result to **Blue 76/91**, through Sprite and Vaelith rather than personal healing. Only stations 06 and 07 change 7 → 5; this is not a new exam or demotion. Kaira's Support 77/91, illi's Offensive 54/91, D06's 80 hours and chronology remain unchanged.
 
-The [full city record](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) follows the **52 → 70 → 50 → 69 → 49** investigation separately from the opening caravan. In City 52 the successful return prompts paper designs, the abecca shop work and later social conversation with a mathematician. The White District garden walk yields affluent accommodation, good food and distant fireworks. Only the author knows the adjacent Red and Violet land assignments. Kaira buys six ordinary study Cards. The future four-Card system and traveling workstation remain unbuilt.
+The [full city record](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) follows the **52 → 70 → 50 → 69 → 49** investigation separately from the opening caravan. In City 52 the successful return prompts paper designs, the abecca shop work and later social conversation with a mathematician. The White District garden walk yields affluent accommodation, good food and distant fireworks. Only the author knows the adjacent Red and Violet land assignments. Kaira buys six ordinary study Cards. At this stop the four-Card system and traveling workstation remain unbuilt.
 
 After one travel day the pair spend a day at the beach. City 70 gives Kaira a Blue Raeon finish and an insight from a private exceptional restoration through Link, Coherence and Resolution. Ocean scent is the only location clue. Red versus Yellow remains OPEN. After another couple of days they leave for City 50.
 
-City 50 was founded for the Orange Genesis mine marked by the orange circle on the Kingdom 1 map. The large city has six chromatic districts and corresponding landed noble houses spanning Red, Orange, Yellow, Green, Blue and Violet. Mine ownership remains OPEN. No link to the kidnapping is established. The male case and all scene details remain OPEN.
+City 50 was founded for the Orange Genesis mine marked by the orange circle on the Kingdom 1 map. Only Orange Genesis Crystals are harvested there. The large city has six chromatic districts and corresponding landed noble houses spanning Red, Orange, Yellow, Green, Blue and Violet. Mine ownership remains OPEN. No link to the kidnapping is established. A 31-year-old noble early in his household education overheard only his guards discussing frightening mounts. Green breeds [Vaerath](../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/PRESTIGE_MOUNTS/README.md#vaerath). That association gives illi a lead without establishing guilt or place. The witness neither saw nor smelled the animals. His rank and exact account remain OPEN.
 
-On the approach to City 69 after City 50 they hear rumors. In City 69 they learn that the contagion has spread from City 49 to City 69. Local triage and construction along eight spokes from the White District proceed concurrently. There is no formal audit. Neither child of the Yellow family outside City 69 received a suppression potion. The interview yields no actionable evidence. Frustrated, illi still wants to answer her father and pursue the remaining female case in City 49. The companions help protect the traveling party.
+On the approach to City 69 after City 50 they hear rumors. In City 69 they learn that the contagion has spread from City 49 to City 69. Local triage and construction along eight spokes from the White District proceed concurrently. During illi’s audit Kaira assists the Black Sprite and Black Vaelith at Green District triage for two days. Her companions perform the healing. All three finish exhausted. A direct inquiry to the White noble leads to the Yellow family outside City 69. Neither child received a suppression potion. The interview yields no actionable evidence. Exact timing remains OPEN. Frustrated, illi still wants to answer her father and pursue the remaining female case in City 49.
+
+After triage the companions protect the traveling party. Kaira and illi conceive mass healing together on the road before the gates. Only the two enter quarantined City 49 on foot by royal exception. The delegation camps outside. They obtain directions from the White noble at the civic center, exit and rejoin the party. At the estate the maintenance crew remains while the family temporarily lives elsewhere. No interview or lead follows.
+
+The existing velis network supports [one combined Shaping](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-49-healing). The Black Sprite’s Genesis Veil and the Vaelith’s Topological Coherence, powered by Kaira as Link, heal City 49. The effect excludes those who fled. City 69 still manages its outbreak. Genesis saturation leaves Kaira comatose. Quarantine orders and the circumstances of departure remain OPEN.
+
+**49 → 42 → 67 → 37.** Kaira is unconscious in City 42, outside the hubs. Scattered cases prompt onward travel. illi briefs the White noble and learns the Yellow woman repeatedly smelled commercial abecca roasting, pointing toward Green’s plantation holdings. In City 67, free of contagion on arrival, the Orange family has lost its son. Only the author knows he died during an escape attempt. No survivor interview or actionable lead follows. The escape circumstances, Red collaboration and cartel base remain author knowledge. Kaira wakes at the Orange estate before illi selects the direct leg to City 37.
+
+During the three-day City 37 audit Kaira feels about 80% recovered. She buys a second native-blackwood workstation, stores it in her Ring and acquires Genesis Chalk, a precision engraving stylus and tools. Plates and price remain OPEN. She has yet to engrave channels, fabricate or test the four Cards. The first estate visit finds the family away. illi gives the envoy leave and stays to allow Kaira recovery time.
+
+For illi’s second dungeon expedition the women apply to a Yellow-bound vaelum, interview the following day at the Registry and get acquainted in an abecca shop. The trio accepts them and closes recruitment with five adventurers and three companions. Entry follows the next day. The [D14 / B02 expedition](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#d14) succeeds in 17 days underground. The family’s separate 17-day clock starts at the first estate visit.
 
 ## Exit state and current writing position
 
-**Next episode to develop — City 50.** The male case and all scenes there remain OPEN. **Furthest outlined event — City 49 entry.** Under quarantine, only Princess illi and Kaira enter on foot by royal exception. The delegation camps outside. The first encounter, response and exit remain OPEN.
+**Resume at the second City 37 estate visit, before the interview.** The family returned 17 days after the first visit, while the party was underground. Kaira and Princess illi have rejoined the envoy and reached the Blue family’s estate. The testimony, holding site and clue remain OPEN.
 
-Strong suspicion of noble-house involvement remains a goal. Its [timing is OPEN for author review](../../../../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion). No discovery at City 50 or breakthrough at City 49 is assigned. City 42 is the onward direction beyond Hub I. No further stop, duration or arrival is outlined. Blue remains in progress. The Violet informant and White cartel dismantling stand.
+The Blue-ranked woman is the returned victim. The Yellow collaborator remains author knowledge and separate from Violet’s informant. No access to the principal household or proposed clue is selected. Cities 66 and 35 remain pending without an order. Strong suspicion of noble-house involvement remains a goal. Its [timing is OPEN for author review](../../../../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion). Blue remains in progress. The Violet informant and White cartel dismantling stand.
 
 ## Dependencies
 

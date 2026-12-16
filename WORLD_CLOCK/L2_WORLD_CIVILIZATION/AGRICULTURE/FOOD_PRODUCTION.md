@@ -1,3 +1,11 @@
+# Feed for prestige mounts
+
+Protected herds and caravan beasts remain part of the agricultural economy. Scarce protected land and expensive meat make even one carnivorous [prestige mount](../ENVIRONMENT/PRESTIGE_MOUNTS/README.md) costly to keep. City 50’s Green house sustains a whole [Vaerath](../ENVIRONMENT/PRESTIGE_MOUNTS/README.md#vaerath) breeding line. The [Genesis-enhanced collection](../ENVIRONMENT/PRESTIGE_MOUNTS/GENESIS_ENHANCED/README.md#nocthyr) also includes a meat-eater, the Nocthyr. Neither lineage has a fixed ration or feed price.
+
+See [road transport and animal livery](../INFRASTRUCTURE/ROADS_WILDS_AND_SECURITY.md) for the continued use of working animals alongside floating vehicles.
+
+---
+
 # Scoped Green 004 addition
 
 Commercial forestry on City65 Orange territory uses established growth-field anchors and enriched soil; vineyards and aromatic-leaf cultivation are possible landed enterprises. No change to food crop catalogue, nutrient requirements, acreage, yields or paper/reed process.

@@ -1,6 +1,6 @@
-# Book Orange Blue · Live 008 cumulative 03
+# Book Orange Blue · Live 009 cumulative 13
 
-**Next episode to develop — City 50.** The male case and all scenes there remain OPEN. **Furthest outlined event — City 49 entry.** Under quarantine, only Princess illi and Kaira enter on foot by royal exception. The delegation camps outside. The first encounter, response and exit remain OPEN.
+**Resume at the second City 37 estate visit, before the interview.** The family returned 17 days after the first visit, while the party was underground. Kaira and Princess illi have rejoined the envoy and reached the Blue family’s estate. The testimony, holding site and clue remain OPEN. [Estate arrival](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-37-return)
 
 [Full city sequence](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) · [Orange macro](../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Relative continuity](../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Crown case register](../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md)
 
@@ -8,11 +8,19 @@ Green remains closed at the palace shrug. The caravan travels 21 → 46 → 49 �
 
 [White benchmark](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md) · [Cardsmithing](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) · [Affliction and acquired disease](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) · [Live 008 integration](../CHECKPOINTS/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/INTEGRATION_REPORT.md) · [Master 43 audit](../CHECKPOINTS/ORANGE_BLUE_LIVE_007_MASTER_43/INTEGRATION_REPORT.md)
 
+At the third stop, the City 50 survivor recounts a conversation between guards about fearsome mounts. The account points toward Green’s Vaerath breeding line. Neither captivity site nor guilt follows. During illi’s City 69 audit Kaira spends two days assisting her companions at triage. On the way from 69 to 49 the women conceive mass healing. Only illi and Kaira enter quarantined City 49 on foot by royal exception. The envoy camps outside. The White noble gives directions, but the family is away and there is no interview.
+
+**49 → 42 → 67 → 37.** In City 49 one combined Shaping joins the Black Sprite’s Genesis Veil and the Vaelith’s Topological Coherence through Kaira as Link, aided by the existing velis network. It heals the city. People who fled earlier are beyond its reach. Kaira falls into a coma from Genesis saturation. In transit outside the hubs, City 42 gives illi the roasting abecca lead. The Orange family’s son in City 67 died. There is no survivor interview or actionable lead. Kaira wakes at the Orange estate before illi chooses the direct leg to City 37. Cities 66 and 35 remain pending.
+
+During the three-day City 37 audit Kaira buys the second blackwood workstation and tools. The table goes into her Ring. Engraving, fabrication and testing remain ahead. The successful D14 / B02 expedition lasts 17 days from entry, after recruitment. The family’s 17 days start at the first visit, before recruitment. Only the author knows of the City 67 Red collaborator and City 37 Yellow collaborator. Keep the latter separate from Violet’s informant.
+
+[Prestige mounts](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/PRESTIGE_MOUNTS/README.md) · [Genesis-enhanced mounts](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/PRESTIGE_MOUNTS/GENESIS_ENHANCED/README.md) · [Live 009 integration](../CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_13/INTEGRATION_REPORT.md) · [Current questions](../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion)
+
 ---
 
 ## Earlier records and their scope
 
-Live 008 governs the personal route, case locations, containment example and writing position. The remaining Master 43 decisions stand. The earlier discussion milestone, residence wording, demand uncertainty, White valuation, survival estimate and engraving tools below retain historical scope wherever the linked updates supersede them. Earlier sources and unrelated selections remain in force.
+Live 009 extends Live 008’s Hub I route and case locations. It updates the City 69 audit, healing, equipment and writing position. The other Live 008 and Master 43 decisions stand. The earlier discussion milestone, residence wording, demand uncertainty, White valuation, survival estimate and engraving tools below retain historical scope wherever the linked updates supersede them. Earlier sources and unrelated selections remain in force.
 
 # Current certification correction — Orange Blue Live 004
 

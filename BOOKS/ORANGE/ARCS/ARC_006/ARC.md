@@ -20,7 +20,7 @@ A Yellow-ranked landed upper noble provides access and target information to the
 
 [Complete author-selected Violet Arc record](../../BOOK_MACRO_OUTLINE.md#violet-arc) owns all supplied details, qualifications and exclusions. This contract is navigation in addition to that full record; no omitted scene is implied.
 
-Later independent intelligence places the City 70 survivor on a beachfront noble holding. Red versus Yellow remains OPEN, as do the source, estate and owner’s knowledge. Questioning a network member is only a possibility. Preserve the separate informant discovery. [Blue evidence boundaries](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md).
+Later independent intelligence places the City 70 survivor on a beachfront noble holding. Red versus Yellow remains OPEN, as do the source, estate and owner’s knowledge. Questioning a network member is only a possibility. Preserve the separate informant discovery. The [City 37 Yellow collaborator](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-37-return) remains distinct from this informant. Exposure of the City 67 events and consequences is deferred to Violet or White, with the placement OPEN. [Blue evidence boundaries](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md).
 
 ## Exit state
 

@@ -1,3 +1,9 @@
+# Book Orange Blue · Limits on identification
+
+Only the author knows that a Red noble helped abduct the Orange son in [City 67](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-67), where the cartel is based. His death during an escape attempt yields no survivor interview or actionable lead. The precise headquarters, holding site, family knowledge, ransom outcome, killer and wider Red involvement remain OPEN. Defer exposure and consequences to Violet or White.
+
+At the [second City 37 estate arrival](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-37-return), the returned woman is Blue-ranked. A different person, a Yellow-ranked noble, collaborated in her abduction. This is author knowledge. Keep that collaborator separate from Violet’s later informant. No clue, testimony, site of confinement or principal household access is selected. The [case register](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md) distinguishes these decisions from the Crown’s evidence.
+
 # Scoped Green 004 addition
 
 Green now closes with accumulated evidence supporting cooperation by certain noble houses, not guilt of all landowners. City44 Red-territory captivity and City39 Green-territory captivity are author locations; testimony and illi’s inference are separately recorded. City65 Orange-territory estate has limited testimony. City39 second-evening voice recognition identifies younger Green noble son, replacing retainer proposal, not the unrelated admirer. City67 origin and no Violet operations remain author knowledge; later Yellow-ranked landed informant and specific-cartel dismantling remain Violet/White outcomes.

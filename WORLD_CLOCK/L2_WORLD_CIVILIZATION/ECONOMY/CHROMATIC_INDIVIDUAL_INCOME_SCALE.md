@@ -1,3 +1,9 @@
+# Household costs of prestige riding
+
+Keeping [prestige mounts](../ENVIRONMENT/PRESTIGE_MOUNTS/README.md) requires space, shelter, handling and feed. A carnivore’s [meat supply](../AGRICULTURE/FOOD_PRODUCTION.md) is a continuing expense even for a wealthy household. Acquisition prices, [livery](../INFRASTRUCTURE/ROADS_WILDS_AND_SECURITY.md) fees and monthly upkeep remain OPEN. The income benchmarks below establish no ownership threshold.
+
+---
+
 # Equipment affordability calibration · Yellow reference, unchanged incomes
 
 **APPROVED / PRESERVED — 2026-12-06.** The workshop uses **Yellow district individual income, 890 ELN/month**, as its primary economic calibration. Red and Orange reference earners face more constrained entry-level purchasing, while wealthy buyers may purchase sooner. This does not change the current **310 / 580 / 890 / 1290 / 3000 / 5100 ELN** Red–Violet monthly schedule or its eleven-accounting-month annualization below.

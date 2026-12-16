@@ -1,3 +1,19 @@
+# Road vehicles and riding animals · Live 009
+
+Most carriages, wagons and caravan wagons are drivable floating vehicles. Hand carts remain in use. Propulsion, autonomous operation and the proportions on any particular route remain OPEN. Regional travel still follows the road network. The [city design key](../GEOGRAPHY/CITY_DESIGN_KEY.md) retains both Caravan Stables and Freight and Warehousing.
+
+Animal ownership is uncommon. Nobles with land and resources can maintain [prestige mounts](../ENVIRONMENT/PRESTIGE_MOUNTS/README.md) over generations. Meat for a carnivorous bloodline represents a substantial recurring expense. Wealthy merchants can also keep animals. Professional livery accommodates private mounts and carriage beasts. The old transport plates below retain their original scope and species questions.
+
+## Established uses
+
+- The capital's ordinary public passenger service still uses human-pulled rickshaws. On [Day 217](../../../BOOKS/RED/ARCS/ARC_004/ARC.md), illi arrives in a private carriage drawn by a noble-bred beast. Its species remains OPEN.
+- [Kaira's delivery cart](../GEOGRAPHY/KAIRA_STARTING_REGION.md) has two wheels, metal construction, mass-reduction sigils and a small working animal. [Agricultural and caravan animals](../AGRICULTURE/FOOD_PRODUCTION.md) remain in service.
+- The [independent freight provider](../../../BOOKS/RED/ARCS/ARC_002/ARC.md) handles Kaira’s armor shipments. Its vehicle type remains OPEN. The general pattern does not assign a vehicle to any previously unspecified journey.
+
+[Author's transport review](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_13/ORIGINAL/review/TRANSPORT_REVIEW.md)
+
+---
+
 # Current stabilized territory standards — cumulative 004
 
 [The territorial owner](../GEOGRAPHY/STABILIZED_GENESIS_TERRITORIES.md) selects small/large/capital radii of 80/130/200 miles and net surrounding-land shares. The older roughly 200-mile large-city radius below is explicitly an inherited MK147 example, not the current MK163 standard. Existing road, security and transport mechanisms remain unchanged; no universal travel speed or redrawn borders.

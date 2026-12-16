@@ -1,3 +1,11 @@
+# Riding animals and Genesis expression
+
+The [prestige mount catalogue](PRESTIGE_MOUNTS/README.md) describes six quadrupeds, including the hornless [Vaerath](PRESTIGE_MOUNTS/README.md#vaerath) bred by the Green house of City 50. Nyx remains a male [Vaeryn](../BIOLOGY/VAERYN.md) from the Green Realm.
+
+The [four Genesis-enhanced mounts](PRESTIGE_MOUNTS/GENESIS_ENHANCED/README.md) express the Genesis Field through living tissues. Their written profiles govern the biology. An apparent glow in a portrait establishes neither a separate vaen identity nor a capacity for conscious Shaping. The habitat descriptions provide ecological context without fixing mapped ranges.
+
+---
+
 # Two distinct Orange returns · moss, mineral vaen and Vaeryn
 
 On Day 12 she hears about Vaeryn but meets none. Warning-display frog: expressive fauna, not vaen. The moss is expressive flora; she harvests it and **three mineral vaen**. Day 13: Yellow apothecary buys the moss, Green specialist buys the two larger stones; Kaira keeps the smallest. Moss properties, intrinsic mineral identities and prices remain OPEN. No change to the two-stage vaen definition or the three black mushroom vaen she retains separately. The extensive flower territory, den and cub appear on Day 39. [Vaeryn flower ecology](../BIOLOGY/VAERYN.md) · [Dated custody](../../../CONTINUITY/ORANGE_RUNNING_DAY_LEDGER.md).

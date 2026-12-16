@@ -1,6 +1,6 @@
-# Book Orange Blue · City 50 development and City 49 entry
+# Book Orange Blue · The second City 37 estate visit
 
-Kaira accompanies Princess illi as a friend. illi conducts the investigation. City 50 is the next episode to develop. The furthest outlined event is the return to City 49 under quarantine, separate from the earlier caravan transit. Only illi and Kaira enter on foot by royal exception. The delegation camps outside. The first encounter, any aid and departure arrangements remain OPEN. [Current itinerary](../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Entry under quarantine](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-49-entry)
+Kaira accompanies Princess illi as a friend. illi conducts the investigation. **Resume at the second City 37 estate visit, before the interview.** The family returned 17 days after the first visit, while the party was underground. Kaira and Princess illi have rejoined the envoy and reached the Blue family’s estate. The testimony, holding site and clue remain OPEN. [Current itinerary](../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Second visit](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-37-return)
 
 ## The new vaelum and Kaira’s research
 
@@ -12,7 +12,7 @@ During the City 52 visit, Kaira and illi have temporary luxury lodging in the Vi
 
 Kaira’s earlier White Awakening still shapes how strangers read her appearance. The references below to circulation of White material through exchanges are limited by the [current market rules](../../L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md). Private specialty brokering can provide access outside the Crown. Ordinary exchange stock and routine buyback exclude White.
 
-The outing prompts her to ask how she could amplify what these adventurers can already do. She works through designs on paper at the abecca shop, drawing on substantial but still limited Blackstone training. Six purchased basin-access Cards give her examples to compare. The [traveling table](../../L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) remains on paper. Kaira has yet to build or test an Amplification system. [Notebook](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/BLUE_NOTEBOOK.md) · [Study Cards](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/SIX_CARDS.md)
+The outing prompts her to ask how she could amplify what these adventurers can already do. She works through designs on paper at the abecca shop, drawing on substantial but still limited Blackstone training. Six purchased basin-access Cards give her examples to compare. The [traveling table](../../L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) remains on paper at City 52. Kaira has yet to build or test an Amplification system. [Notebook](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/BLUE_NOTEBOOK.md) · [Study Cards](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/SIX_CARDS.md)
 
 ## Credit and personal capability
 
@@ -24,7 +24,17 @@ In City 70 Kaira visits the ocean for the first time with illi and places Blue o
 
 [AERA source verification](../../../CHECKPOINTS/ORANGE_BLUE_LIVE_007_MASTER_43/UPSTREAM_REFERENCE.json) distinguishes Genesis Link (AERA-S-0011, rank 4, Genesis Expression, Individual, Link) from the two companions’ disciplines. Red, Green, Blue and Violet are a proposed set for Link. Supplying both companions together in this case is an MK163 author decision. The potion’s name alone does not identify it with AERA-S-0347.
 
-The companions help stabilize the traveling party against the [acquired disease](../../L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) in City 69 and on the way to City 49. No specific Shaping, immunity or patient assignment is established. Kaira’s exceptional survival to 23 with the inherited Affliction is a separate matter. Its revised typical fatal age is approximately 13–17 local years, superseding the earlier estimate below. [Yellow family and party protection](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-69-family) · [Decision to continue](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/LEDGER.md) · [Cases and knowledge boundaries](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md)
+The companions help stabilize the traveling party against the [acquired disease](../../L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) in City 69 and on the way to City 49. Their travel protection establishes neither immunity nor a specific Shaping. Kaira’s exceptional survival to 23 with the inherited Affliction is a separate matter. Its revised typical fatal age is approximately 13–17 local years, superseding the earlier estimate below.
+
+## From triage to D14
+
+During illi’s audit in City 69 Kaira assists the Black Vaelith and Black Sprite at Green District triage for two days. Both companions heal and all three end exhausted. Together the women conceive mass healing on the road to City 49. Only they enter on foot by royal exception. The delegation camps outside. They get directions at the civic center and return to the delegation before the fruitless visit to the absent family’s estate.
+
+Kaira supplies energy as Link in the [single joint Shaping](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-49-healing) that heals City 49. The Black Sprite contributes Genesis Veil and the Vaelith Topological Coherence. The city’s velis network supports stabilization. [Genesis saturation](../../L2_WORLD_CIVILIZATION/BIOLOGY/NEUROGENESIS_AND_CHROMATIC_POTIONS.md#genesis-saturation) overwhelms her while she still has drawing capacity. She is unconscious on departure and throughout City 42. After supportive care she wakes feeling battered, with a massive migraine, on the Orange family’s City 67 estate. Duration remains OPEN. illi chooses City 37 after she wakes.
+
+During the three-day public audit in City 37 Kaira feels about 80% recovered. Even ordinary outings exhaust her. She buys her second native-blackwood workstation and stores it in the White Dimensional Ring. She also obtains Genesis Chalk, a precision engraving stylus and the rest of her tools. Engraving, fabrication and testing remain ahead. After the first estate visit Kaira insists she can resume her routine. illi limits them to Orange or Yellow. In the [successful 17-day D14 expedition](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#d14), Kaira provides environmental protection and Genesis Shields. Nyx and the Sprite offer offense. The Vaelith heals through Topological Coherence with possible Sprite assistance. This is a separate group from the City 52 friends.
+
+[Yellow family and party protection](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-69-family) · [Decision to continue](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/ORIGINAL/LEDGER.md) · [Cases and knowledge boundaries](../EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md)
 
 ## Earlier evidence limits
 

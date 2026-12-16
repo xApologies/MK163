@@ -22,7 +22,7 @@ Support 77/91, floor(77/13)=5 Blue; one point below Violet. All protected allies
 
 ## Scope of credit · Master 43 with Live 008 placement
 
-The Binding allows the Vaelith to count as a summoned entity. The assessment principle extends across Kaira’s summons. The Vaelith carried most of the joint healing with the Sprite. Kaira performed none and has no healer education. Her later energy contribution in City 70 gives her no personal diagnostic authority during [City 69 triage](ORANGE_BLUE_CITY_INVESTIGATION.md#city-69-containment). The original scores and test rules stand.
+The Binding allows the Vaelith to count as a summoned entity. The assessment principle extends across Kaira’s summons. The Vaelith carried most of the joint healing with the Sprite. Kaira performed none and has no healer education. Her later energy contribution in City 70 gives her no personal diagnostic authority during [City 69 triage](ORANGE_BLUE_CITY_INVESTIGATION.md#city-69-containment). She assists her companions through two days of triage and supplies energy for the [City 49 healing](ORANGE_BLUE_CITY_INVESTIGATION.md#city-49-healing). At [D14](ORANGE_BLUE_CITY_INVESTIGATION.md#d14) her Registry recognition covers the bonds. The Vaelith provides healing through Topological Coherence with possible Sprite assistance. The original scores and test rules stand.
 
 [Author clarification](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_007_MASTER_43/ORIGINAL/MK163/ACCORD_HELKIR.md) · [Registry rules](../../L2_WORLD_CIVILIZATION/INSTITUTIONS/ACCORD_REGISTRY_EXAMINATIONS.md)
 
