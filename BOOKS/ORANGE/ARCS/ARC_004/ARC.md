@@ -6,7 +6,7 @@ Stable ID: MK163-ORANGE-ARC-004. Book: Orange. Working title: Green.
 
 ## Narrative objective
 
-Accompany illi’s Crown investigation of repeated noble kidnappings and paid ransoms, beginning with City 44. Preserve the later unnamed Green Domain informant reveal in Violet.
+Accompany illi’s Crown investigation of repeated noble kidnappings and paid ransoms, beginning with City 44. The Crown independently continues investigation in Violet; the former informant reveal and dependent destination are retired.
 
 ## Entry state
 

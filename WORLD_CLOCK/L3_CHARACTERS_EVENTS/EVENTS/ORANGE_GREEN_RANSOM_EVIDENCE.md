@@ -14,7 +14,7 @@ Mother present at pre-gala private interview. E39-01 nonlocal accents; E39-02 af
 ## City65 — son
 17-year-old Yellow noble's son; private home interview. Nonlocal Green accents, affluent estate, distant commercial forestry operation on Orange territory. A few estates overlook it; exact estate/tenancy open. Fear limited recollections; illi frustrated. No additional alias (Fox only City44), heraldry, recognizable visitor, political conversation or Masquerade reference. No direct Orange noble guilt established.
 ## Conclusion
-Three territories in three cities, recurring nonlocal accents and affluent accommodations, City44 alias/Masquerade and City39 identifiable son support reasonable hypothesis of cartel cooperation with certain noble houses, not proof all landowners guilty. illi reports to King; Blue expands kingdom-wide investigation and questions identified son early. Violet Yellow-ranked landed informant and White specific cartel dismantling remain later outcomes. No new dates or fixed testimony dialogue.
+Three territories in three cities, recurring nonlocal accents and affluent accommodations, City44 alias/Masquerade and City39 identifiable son support reasonable hypothesis of cartel cooperation with certain noble houses, not proof all landowners guilty. illi reports to King; Blue expands kingdom-wide investigation and questions identified son early. The Crown independently investigates in Violet and dismantles this specific cartel in White; both girls receive recognition at the end for their prior information contributions. The former informant reveal is retired. No new dates or fixed testimony dialogue.
 
 ## Inference and identity limits
 

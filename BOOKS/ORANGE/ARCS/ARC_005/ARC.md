@@ -56,7 +56,7 @@ Kaira and illi regroup with the envoy and return to the Blue family’s estate a
 
 In small City 66 the returned Red nobleman remembers the garden scent of a rare imported ornamental flower. The association suggests Orange estates, with species and residence OPEN. City 39’s flowering trees were visible. Bandits intercept the delegation on the way from 66 to 35. It arrives with depleted resources and approximately one third of its operational strength unavailable. The figure establishes no fatalities. Leave individual fates, precise losses, method, cause and any cartel link OPEN.
 
-City 35, a large Orange Genesis mining city, is the last inquiry. The returned Violet woman paid too little attention to her surroundings to provide a lead. No flower or estate clue follows. Only the author knows about the Yellow participant in City 37, the Orange collaborator in City 66 and the participant from Yellow territory in City 35. No shared identity follows. Violet’s informant remains separate.
+City 35, a large Orange Genesis mining city, is the last inquiry. The returned Violet woman paid too little attention to her surroundings to provide a lead. No flower or estate clue follows. Only the author knows about the Yellow participant in City 37, the Orange collaborator in City 66 and the participant from Yellow territory in City 35. No shared identity follows.
 
 ## Exit state and current writing position
 
@@ -64,7 +64,7 @@ The personal order is **52 → 70 → 50 → 69 → 49 → 42 → 67 → 37 → 
 
 **Book Orange Blue is complete at macro level.** Princess illi delivers her report to the King in City 21. **Resume with Violet** and the consequences of the report. The [report](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#blue-report) covers 10 cities, 11 victims, six circumstantial leads and four dead ends. The pattern supports coordinated access to noble properties. Evidence varies by household. The [first point of strong suspicion](../../../../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion) stays OPEN. The report establishes no individual conviction, royal reaction or exact dialogue.
 
-Kaira has the workstation and tools. The four-Card Amplification System remains unfinished, with no engraving, fabrication or testing milestone. The [Violet entry](../ARC_006/ARC.md#entry-state) keeps the five remaining locations in the register without scheduling further personal visits. City 70’s coastal evidence, the separate Violet informant and White dismantling stand.
+Kaira has the workstation and tools. The four-Card Amplification System remains unfinished, with no engraving, fabrication or testing milestone. The [Violet entry](../ARC_006/ARC.md#entry-state) keeps the five remaining locations in the register without scheduling further personal visits. Violet assigns independent Crown investigation and Kaira’s return to Blackstone; White assigns Crown dismantling and completed Amplification. Future coastal confirmation is OPEN.
 
 ## Dependencies
 

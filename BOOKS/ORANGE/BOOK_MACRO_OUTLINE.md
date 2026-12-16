@@ -1,3 +1,9 @@
+# Current Book Orange Violet and White · Macro 001
+
+The [Violet](ARCS/ARC_006/ARC.md) and [White](ARCS/ARC_007/ARC.md) objectives below are author-revised. Red through Blue remain complete at macro level and unchanged in event content. The former informant, dependent unnamed Green Domain intelligence location and fixed City 70 coastal discovery are not required future milestones. Earlier statements to the contrary retained in historical overlays are superseded only in this scope. The [author decisions](../../PROVENANCE/WORKSHOP/ORANGE_VIOLET_WHITE_MACRO_001/ORIGINAL/AUTHOR_DECISIONS.md) control.
+
+---
+
 <a id="blue-arc-current"></a>
 
 # Book Orange Blue · Live 009 cumulative 14 · Complete macro outline
@@ -87,7 +93,7 @@ The [existing certification](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA
 The [complete city record](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) separates testimony, inference and author knowledge. The three-day caravan above passes through City 49. The later personal investigation follows **52 → 70 → 50 → 69 → 49**. The pair plan to cover Hub I personally. No diversion to 42 or 59 occurs during these visits. The register does not require visits to all fifteen cities.
 
 1. **City 52.** The first delve with her new friends ends in a hugely successful return. Their enthusiasm prompts Kaira’s question about amplification. A red or orange fireball burning blue is a thought experiment. Notebook work and sketches at the abecca shop precede dinner with illi and more designs. The later White District estate dinner brings an older mathematician interested in her unprecedented system concept. Afterward illi and Kaira walk alone with the returned woman. Her only recollections are affluent accommodation, good food and distant fireworks. Author knowledge places her on Red land adjacent to the Violet B3 staging holding. The girls can infer only a wider vicinity. With about two audit days left Kaira buys six ordinary basin-access Cards to compare. These are study examples. The four-Card Amplification system is a plan and the blackwood traveling table remains unbuilt at this stop. Her original desk stays at her City 21 home.
-2. **City 70.** After one corridor travel day the two shop for bathing suits and spend the first full day at the beach. On the second, illi begins the audit and Kaira registers for Raeon. Kaira finishes Blue overall on the last of three tournament days, weekdays 4–6. Separately the Black Sprite volunteers a private restoration. Kaira supplies both companions through Genesis Link, the Black Vaelith stabilizes biology through Coherence and the Sprite reverses suppression through Resolution. The survivor regains her own access. Cooperation gives Kaira an insight without a working Card implementation. The ocean scent is the only location clue. Violet intelligence will identify coastal land, **Red versus Yellow OPEN**. Timing against Raeon stays OPEN. They stay another couple of days, then leave for City 50.
+2. **City 70.** After one corridor travel day the two shop for bathing suits and spend the first full day at the beach. On the second, illi begins the audit and Kaira registers for Raeon. Kaira finishes Blue overall on the last of three tournament days, weekdays 4–6. Separately the Black Sprite volunteers a private restoration. Kaira supplies both companions through Genesis Link, the Black Vaelith stabilizes biology through Coherence and the Sprite reverses suppression through Resolution. The survivor regains her own access. Cooperation gives Kaira an insight without a working Card implementation. The ocean scent is the only location clue. Future independent coastal confirmation is OPEN; Red versus Yellow remains unresolved. Timing against Raeon stays OPEN. They stay another couple of days, then leave for City 50.
 3. **City 50.** The large city was founded for the Orange Genesis mine marked by the orange circle on the Kingdom 1 map. The mine harvests Orange Genesis Crystals exclusively. That says nothing about trade in other materials. Six districts and landed houses span Red, Orange, Yellow, Green, Blue and Violet. Mine ownership remains OPEN. No link to the kidnapping is established. The sole abductee is 31, an adult young by noble standards. His father has begun his education in neighboring houses. He only hears his guards discussing how fearsome the mounts look and what kind of person would dare ride one. He neither sees nor smells an animal. His account suggests Green’s prestigious meat-fed [Vaerath line](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/PRESTIGE_MOUNTS/README.md#vaerath). It establishes neither the site nor guilt. Keep his rank, duties, succession, exact words and the mounts’ proximity OPEN.
 4. **City 69.** Regional rumors after City 50 precede confirmation that the contagion spread from City 49 to City 69. The inherited Affliction remains noncontagious. The small city manages a growing outbreak. Local triage and eight-spoke construction from the White District proceed concurrently. During illi’s audit Kaira assists the Black Vaelith and Black Sprite for two days at Green District triage. The companions heal. All three end the second day exhausted. The [district question](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/CIVILIZATION/CHROMATIC_DISTRICTS.md) remains OPEN. The White noble responds to their direct inquiry and directs them outside the city to the Yellow family. The siblings are about eleven and thirteen. Neither received the suppression potion. Their boredom and limited observations yield no actionable clue. illi’s frustration grows. Exact interview timing remains OPEN. No link between outbreak and abductions is established.
 5. **City 49.** illi wants to pursue the remaining female case out of duty and answer her father. The companions stabilize the party on the road. After triage and before reaching the gates, Kaira and illi discuss what they learned and together conceive of healing the whole city. Under quarantine only illi and Kaira enter on foot by royal exception. The delegation camps outside. They go straight to the civic center, get directions from the White noble, exit and rejoin the party. They proceed directly to the estate, where only a maintenance crew remains. The family retains the property but has taken the young woman to another residence in a different city temporarily. Their rank, location and departure timing stay OPEN. No interview or lead follows.
@@ -117,7 +123,7 @@ The next legs are **49 → 42 → 67 → 37**. City 42 remains between hubs. The
 3. **Between 66 and 35.** Bandits intercept the delegation. It reaches City 35 with depleted resources and approximately one third of its operational strength unavailable. No death toll, exact losses, individual fates, cause, method or cartel connection are selected. The [forward traveler and corridor construct](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/INFRASTRUCTURE/ROADS_WILDS_AND_SECURITY.md#corridor-travel) explain ordinary travel. Access to the anchor supplies no evidence of a breach of the paired military-grade Genesis Card.
 4. **City 35.** The final personal inquiry takes place in a large city founded around an Orange Genesis mine, with noble ranks from Red through Violet. The returned Violet-ranked woman paid too little attention to her surroundings to provide a lead. No estate, fragrance or substitute evidence is selected here.
 
-**Author knowledge only.** A Yellow noble participated with the cartel in City 37, an Orange noble collaborated in City 66 and a noble from Yellow territory participated in City 35. No shared identity follows. Keep these facts separate from the evidence available to the Crown, the City 67 base from the investigators’ knowledge, and the City 37 collaborator separate from Violet’s informant.
+**Author knowledge only.** A Yellow noble participated with the cartel in City 37, an Orange noble collaborated in City 66 and a noble from Yellow territory participated in City 35. No shared identity follows. Keep these facts separate from the evidence available to the Crown, the City 67 base from the investigators’ knowledge, without assigning shared collaborator identities.
 
 ### Return and report
 
@@ -131,7 +137,7 @@ Kaira retains the traveling workstation and tools. Her four-Card Amplification S
 
 ### Violet entry after the report
 
-[Continue with Violet](ARCS/ARC_006/ARC.md) at the consequences of the report. The Crown may make inquiries or question arrested associates. Leave the King’s decisions, particular arrests, interrogation results, methods, chronology and scenes OPEN. There is no scheduled continuation of the personal tour. Hub III’s 26, 64 and 27 and unassigned 54 and 55 stay in the shared register. Retain the separate [coastal evidence and informant discovery](#violet-arc) and the [White operation](#white-arc). [Author closeout](../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/ORIGINAL/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/BLUE_CLOSEOUT.md)
+[Continue with Violet](ARCS/ARC_006/ARC.md) at the consequences of the report. The Crown may make inquiries or question arrested associates. Leave the King’s decisions, particular arrests, interrogation results, methods, chronology and scenes OPEN. There is no scheduled continuation of the personal tour. Hub III’s 26, 64 and 27 and unassigned 54 and 55 stay in the shared register. The [new Violet objective](#violet-arc) is Intermediate Cardsmithing with an independent background Crown investigation; the [White objective](#white-arc) is completion of Amplification with Crown dismantling and recognition in parallel. [Author closeout](../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/ORIGINAL/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/BLUE_CLOSEOUT.md)
 
 ## Existing verified planning and possessions — no new engineering closure
 
@@ -284,11 +290,11 @@ The full supplied cumulative macro follows as the new scoped overlay. Its older 
 
 **Blue (#478AD7):** investigation expands through kingdom; Kaira takes independent local Support Specialist dungeon jobs, not necessarily related to case.
 
-**Violet (#9563D1):** investigation identifies Yellow-ranked landed upper-noble informant in unnamed Green Domain city; not necessarily cartel leader.
+**Violet (#9563D1):** Kaira returns to Blackstone for three semesters of Intermediate Cardsmithing; independent Crown investigation continues in the background.
 
-**White (neutral):** Crown dismantles this specific ransom cartel; competing cartels move into power vacuum. This cartel is not the separate Book Yellow trafficking/slavery network.
+**White (neutral):** Kaira completes the four-Card Amplification System; the Crown independently dismantles this cartel and both girls receive an award for their evidence contributions. Competing cartels move into the power vacuum; later trafficking/slavery remains distinct.
 
-**Open:** detailed Orange–White dates, chapters, scene prose, Vaelith travel mechanics, specific investigations and criminal identities. Book Orange's Amplification/Enhance Genesis System is selected at book level but introduction arc unassigned.
+**Open:** detailed Orange–White dates, chapters, scene prose, Vaelith travel mechanics, specific investigations and criminal identities. Book Orange's Amplification/Enhance Genesis System is selected at book level but completion selected for White; exact development remains OPEN.
 
 ## Geographic carryover (checkpoint 010)
 Kaira comes from village hub City 43, first lives in City 52 (Green Domain, B3 Blue dungeon), visiting Green capital City 46 later, then Blue capital City 40, and currently Violet/kingdom capital City 21. Production sites City 52 (4), City 40 (8), City 21 (8). City 46 has V2 Violet dungeon; the original staging market belongs to City 52/B3 Blue dungeon; do not confuse it with the Violet Domain capital.
@@ -316,7 +322,7 @@ The checkpoint 012 selections above govern their stated scope. Prior geography, 
 
 # Genesis System book placement · cumulative update 001
 
-Book Orange selects the **Amplification System (Enhance)** at author-planning level. Its introduction arc, dates, lessons, topology, manufacturing and mastery remain OPEN. [The single Genesis Systems owner](../../WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md) preserves the complete concept, component allocations, examples, exclusivity and engineering questions; no catalogue rows or IDs are added. The separate collapse sequence below does not schedule this system; a complete Genesis System cannot coexist with White Genesis Collapse. No new systems are introduced in Red, Violet or White; existing systems may be used in Violet and White. [Scope and supersessions](../../CHECKPOINTS/CUMULATIVE_UPDATE_001_2026_11_25/REVERSE_DIFF.md).
+Book Orange selects the **Amplification System (Enhance)** at author-planning level. Its completion is now selected for White; dates, lessons, topology, manufacturing details and mastery remain OPEN. [The single Genesis Systems owner](../../WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md) preserves the complete concept, component allocations, examples, exclusivity and engineering questions; no catalogue rows or IDs are added. The separate collapse sequence below does not schedule this system; a complete Genesis System cannot coexist with White Genesis Collapse. No new systems are introduced in Red, Violet or White; existing systems may be used in Violet and White. [Scope and supersessions](../../CHECKPOINTS/CUMULATIVE_UPDATE_001_2026_11_25/REVERSE_DIFF.md).
 
 ---
 
@@ -397,19 +403,16 @@ Exact bond mechanism, duration, travel mechanism and unselected companions remai
 
 ## Violet Arc
 
-Independent intelligence in Violet will place the City 70 survivor on a coastal noble holding. Red versus Yellow, intelligence source, estate and owner knowledge are OPEN. This narrows the location separately from the informant selection.
-- illi's investigation traces the flow of intelligence to a still-unnamed city in the Green Domain.
-- A Yellow-ranked member of the landed upper nobility is identified as an informant collaborating with the ransom cartel. Their access to noble circles allows them to gather information about nobles and identify suitable kidnapping/ransom targets for the cartel.
-- The noble's identity, city, evidence, and precise investigative methods OPEN. Do not assume the noble controls the cartel.
-- The discovery provides the lead for the subsequent operation against the cartel.
+Kaira returns to Blackstone for three semesters of Intermediate Cardsmithing education after her completed five-semester Beginner program. Actual curriculum, academic life and story content remain OPEN. Kaira and her bonds receive recognition for their City 49 outbreak contribution; specifics remain OPEN. The Crown independently investigates the cartel network as a background thread, using the evidence gathered through Blue. No combat involvement or further personal tour is selected.
 
 ## White Arc
-- An all-out operation against this specific ransom cartel is launched and the cartel is dismantled. Specific forces, tactics, leadership, timing and outcomes beyond dismantling OPEN.
-- Its removal creates a power vacuum that competing cartels begin filling. Kidnapping and ransom do not end. This does NOT mean the entire criminal underworld is defeated.
-- Book Yellow's separate broader trafficking/slavery/piracy developments remain distinct; do not retroactively make Book Orange's ransom cartel a slave-trafficking organization.
+
+Kaira spends time crafting, and her completion of the four-Card Genesis Amplification System culminates the book. She receives recognition for her original Cardsmithing contribution. In parallel, the Crown dismantles this specific ransom cartel without direct combat involvement by the girls. At the end of White, both Princess illi and Kaira receive an award for discerning the information that enabled the operation. No award name, ceremony, operational details, manufacturing sequence or absolute dates are selected.
+
+The removal of this cartel creates a power vacuum that competing cartels begin filling. Kidnapping and ransom do not end; Book Yellow's broader trafficking/slavery/piracy developments remain distinct.
 
 ## Open / do not invent
-- Calendar days, chapter counts, scene lists, named Green Realm leadership, geometry, travel mechanisms, Violet capital residence details, new workshop lease terms, detailed delves, Vaelith bonding mechanics, investigation evidence, informant identity, cartel name/leadership, operation specifics, and exact follow-on cartel identities.
+- Calendar days, chapter counts, scene lists, named Green Realm leadership, geometry, travel mechanisms, Violet capital residence details, new workshop lease terms, detailed delves, Vaelith bonding mechanics, investigation evidence, cartel name/leadership, operation specifics, and exact follow-on cartel identities.
 - The Orange Realm dignitaries' precise reasons for approving the bond remain unselected; do not invent consent or governance procedures.
 
 ## Explicit supersessions in this conversation
@@ -417,7 +420,7 @@ Independent intelligence in Violet will place the City 70 survivor on a coastal 
 2. Book Orange cartel: kidnaps nobles for ransom, NOT slave trafficking.
 3. illi's Green Domain investigation belongs to Green Arc, NOT Orange Arc.
 4. Blue Arc dungeon work occurs locally while traveling with illi's kingdom-wide investigation, not at one permanently selected dungeon.
-5. Violet Arc exposes Yellow noble informant; White Arc is the attack/dismantling.
+5. Violet and White follow the revised Macro 001 above; the former informant plot and required unnamed destination are retired.
 6. Seven arcs named by colors without numeric labels in story-facing summaries.
 
 ## Existing repository reference to reconcile, not overwrite wholesale

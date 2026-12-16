@@ -1,3 +1,9 @@
+# Formal program scope · Book Orange Macro 001
+
+[Blackstone's educational levels](BLACKSTONE.md) now specify five Beginner, three Intermediate and two Advanced semesters. Book Orange Violet selects a three-semester Intermediate Cardsmithing return. The institutional 96-day (16 six-day weeks) semester and every earlier dated academic record below remain unchanged. No new story dates, break schedule, calendar start or total arc duration is assigned.
+
+---
+
 # Second cycle · Semester V, Days 691–786
 
 Semester IV closes on Day 672. The new Semester V opening anchors Day 691, fixing Break IV at 18 days, Days 673–690 inclusive. The prior break handoff remains the authority for its narrative outline. The suggested return to campus on Days 689–690 is still provisional. Semester V spans 96 days through 786. Day 691 is civil Aiven and academic Day 1. Day 786 is civil Aithen and academic Day 6.

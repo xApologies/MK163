@@ -72,7 +72,7 @@ Before this case no known practice could restore access after permanent suppress
 
 Excess suppression left her dazed in captivity. She paid little attention to her surroundings. The food was good. Her **only location clue** is that she could still smell the ocean. She cannot identify a house or territory. No beach view is selected. The scent suggests the coast, plausibly around City 70. Red and Yellow are the leading candidates. Orange cannot be excluded by scent, and the food adds little geographical information. Neither noble ownership nor guilt can be established from these observations.
 
-**Author knowledge and Violet.** She was held on noble land. Independent intelligence as the network comes to light in Violet will narrow that to one coastal holding. **Red versus Yellow remains OPEN.** Questioning a network member is only one possible source. Specific source, estate and owner knowledge remain undecided. Keep this separate from City 52’s Red holding and preserve the Yellow-ranked informant. After the restoration and account they remain in City 70 another couple of days, then leave for City 50. Intervening activities, departure date and journey duration remain OPEN.
+**Author knowledge and limits.** She was held on noble land. Future independent confirmation of a coastal holding is OPEN (not a required Violet event); Red versus Yellow, source, estate and owner knowledge remain undecided. Keep this separate from City 52’s Red holding. After the restoration and account they remain in City 70 another couple of days, then leave for City 50. Intervening activities, departure date and journey duration remain OPEN.
 
 <a id="city-50"></a>
 
@@ -125,7 +125,7 @@ Because of the quarantine they go straight to the civic center. The White noble 
 
 Only a skeleton crew remains to maintain the property. The family retains the estate but has temporarily withdrawn with the young woman to another residence in a different city to escape the quarantine. The destination city, timing of their departure and family rank remain OPEN. The quarantine continues. The delegation obtains **no interview and no new lead**.
 
-By the [report](#blue-report) the accumulated evidence supports coordinated access to noble properties. The [first point of strong suspicion](../../../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion) remains OPEN. The Green lead in City 50 falls short of proof. The City 69 interview and City 49 estate visit are both dead ends. Violet’s informant and White’s dismantling of this specific cartel stand.
+By the [report](#blue-report) the accumulated evidence supports coordinated access to noble properties. The [first point of strong suspicion](../../../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion) remains OPEN. The Green lead in City 50 falls short of proof. The City 69 interview and City 49 estate visit are both dead ends. Independent Crown investigation in Violet and dismantling of this specific cartel in White stand.
 
 <a id="city-49-healing"></a>
 
@@ -224,7 +224,7 @@ At the second visit the returned Blue-ranked noblewoman describes the striking h
 
 The Crown could look for import records to corroborate the purchase. No completed check is established. A house may own numerous secondary estates. The clue identifies neither a particular residence nor an individual culprit. Leave the wood species, precise holding site and any access to the principal household OPEN.
 
-**Author knowledge only.** A Yellow-ranked noble participated with the cartel. Preserve the distinction between the Blue victim, that collaborator and the separate informant in Violet. The Crown has a reason to investigate the holdings without knowing the collaborator’s identity.
+**Author knowledge only.** A Yellow-ranked noble participated with the cartel. Preserve the distinction between the Blue victim and that collaborator; no shared collaborator identity is inferred. The Crown has a reason to investigate the holdings without knowing the collaborator’s identity.
 
 <a id="city-66"></a>
 
@@ -248,7 +248,7 @@ The [corridor travel record](../../L2_WORLD_CIVILIZATION/INFRASTRUCTURE/ROADS_WI
 
 This large city grew around an Orange Genesis mine. Its noble ranks span Red through Violet. The returned Violet-ranked woman paid too little attention to her surroundings to provide actionable evidence. Her account yields **no lead**. The garden fragrance belongs to City 66 alone. No named estate or substitute clue is selected.
 
-**Author knowledge only.** A noble from Yellow territory participated in this abduction. The Crown does not learn this from the survivor. Keep this person separate from other Yellow collaborators and from the later informant.
+**Author knowledge only.** A noble from Yellow territory participated in this abduction. The Crown does not learn this from the survivor. No shared identity with other Yellow collaborators follows.
 
 <a id="return-to-city-21"></a>
 
@@ -268,6 +268,6 @@ Kaira retains the traveling workstation and tools. The four-Card Amplification S
 
 Begin with the consequences of the report. The Crown can pursue inquiries and question arrested associates. No particular arrest, interrogation result, royal decision, method, date or scene is selected. Five locations remain in the shared register outside the tour. Hub III comprises Cities 26, 64 and 27. Cities 54 and 55 remain unassigned. No personal continuation of this tour is scheduled.
 
-Retain the later independent coastal evidence for City 70 and the distinct Yellow-ranked informant discovery in an unnamed Green Domain city. City 67 remains the cartel base at author level until discovered. Dismantling this cartel belongs to White.
+The Crown independently investigates during Violet while Kaira returns to Blackstone. The old informant and dependent destination are retired; future City 70 coastal confirmation remains OPEN. City 67 remains the cartel base at author level until discovered. Crown dismantling belongs to White, in parallel with Kaira’s Amplification culmination. At White’s end both girls receive an award for their prior intelligence contribution, not combat.
 
 [Closeout decisions](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/ORIGINAL/WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/BLUE_CLOSEOUT.md) · [Visit evidence](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/ORIGINAL/review/BLUE_VISITS.csv) · [Coverage and supersessions](../../../CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/INTEGRATION_REPORT.md)

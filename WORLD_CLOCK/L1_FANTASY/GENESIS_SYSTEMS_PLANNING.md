@@ -1,3 +1,9 @@
+# Book Orange · Amplification realization selected for White · Macro 001
+
+Book Orange Violet is Kaira's three-semester Intermediate Cardsmithing education. **Book Orange White culminates with completion of the existing four-Card Amplification System.** This is the previously allocated Book Orange system, not a newly allocated system in Book Violet or Book White. Its A–D basin allocations, exclusive occupation of all six basins, existing concurrency constraints and other books' system allocations remain unchanged. Exact topology, manufacturing methods, dates, test conditions, output limits and separate mastery remain OPEN. No new catalogue IDs or engineering derivation are selected. [White arc](../../BOOKS/ORANGE/ARCS/ARC_007/ARC.md).
+
+---
+
 # MK163 Genesis Systems · author-level planning
 
 Authority: cumulative update 001, 2026-11-25. This is the single active MK163 allocation owner; it is an author-selected roadmap, not an inherited AERA mechanism, catalogue entry, fabricated device or completed skill. Cards A–F are local component labels within each system, not catalogue IDs or a shared stock of components. The complete supplied planning record follows unchanged.

@@ -1,3 +1,13 @@
+# Formal educational levels · Book Orange Violet · Macro 001
+
+Blackstone's formal educational levels: **Beginner — five semesters; Intermediate — three semesters; Advanced — two semesters.** Following Intermediate, students may return for selected specialized Advanced education. Familiar undergraduate/master's/doctorate comparisons are analogies, not official in-world degree titles.
+
+Kaira has already completed the five-semester Beginner education in Book Red (graduation Day 786). She returns in [Book Orange Violet](../../../BOOKS/ORANGE/ARCS/ARC_006/ARC.md) for three semesters of Intermediate Cardsmithing. Prior skills, Card manufacture, existing departments, academic calendar and historical schedules stand. A lighter schedule (possibly three or four courses per semester, possibly alternate instructional weekdays) is a workshop direction only; no course names, curricular allocation, faculty, timetable, prerequisites, grades, or new ceremony are selected. No Beginner coursework is repeated by this decision. Completion of her Amplification Cards belongs to Book Orange White.
+
+Book Yellow's separately selected three-semester program remains intact; reconcile its placement/level with the new two-semester Advanced rule only on a future explicit author decision. No change to Book Yellow's training or recruitment sequence. [Author decisions](../../../PROVENANCE/WORKSHOP/ORANGE_VIOLET_WHITE_MACRO_001/ORIGINAL/AUTHOR_DECISIONS.md).
+
+---
+
 # Education in a long-lived society · L2 Live 005
 
 The kingdom’s [research and professional development examples](../PROFESSIONS/PROFESSIONAL_CLASSIFICATION.md) place Blackstone’s conceptual studies in a longer career. They prescribe no enrollment age, change to a semester, new course or revision to the existing recognition rules.

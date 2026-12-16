@@ -32,7 +32,7 @@ The same demand applies separately to the [paid Green returns in Cities 44, 39 a
 
 ## Reading order
 
-[Completed Blue macro](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Violet informant](../../../BOOKS/ORANGE/ARCS/ARC_006/ARC.md) · [White resolution](../../../BOOKS/ORANGE/ARCS/ARC_007/ARC.md). Discovery of the Yellow-ranked landed informant and dismantling of this cartel remain later developments. This registry establishes no wider trafficking connection.
+[Completed Blue macro](../../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Violet Crown investigation](../../../BOOKS/ORANGE/ARCS/ARC_006/ARC.md) · [White resolution](../../../BOOKS/ORANGE/ARCS/ARC_007/ARC.md). Independent Crown investigation in Violet and dismantling in White remain later developments. This registry establishes no wider trafficking connection.
 
 ## Blue personal visits
 
@@ -41,7 +41,7 @@ The [ten visits](../../../PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_14
 | City | Victims | Description | Victim house | Author context only | Result | Investigative basis |
 | --- | ---: | --- | --- | --- | --- | --- |
 | 52 | 1 | female | open | Red holding | lead | Distant fireworks, affluent rooms and good meals. |
-| 70 | 1 | female | open | Red or Yellow unresolved | lead | Ocean scent. Independent coastal evidence comes in Violet. |
+| 70 | 1 | female | open | Red or Yellow unresolved | lead | Ocean scent. Future coastal confirmation is OPEN. |
 | 50 | 1 | male age 31 | open | Green association | lead | Guards discussed fearsome mounts. The witness associates them with Green’s Vaerath line without seeing or smelling them. |
 | 69 | 2 | brother and sister | Yellow | open | none | No actionable testimony from either child. |
 | 49 | 1 | female | open | open | none | Family absent. No interview. |
@@ -77,11 +77,11 @@ The [relative sequence](../../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md)
 
 - At City 42 the Yellow noblewoman was held in one of the Green house’s residences. The specific estate and individual responsibility remain OPEN.
 - City 67 is the cartel’s base. A Red noble collaborated in the Orange son’s abduction. The son was killed during an escape attempt. Keep the escape circumstances and Red involvement out of the investigative findings. Precise headquarters, captivity site, extent of any wider Red involvement and evidence remain OPEN. Exposure and consequences await Violet or White.
-- The returned City 37 abductee is a Blue-ranked noblewoman. A separate Yellow-ranked noble participated with the cartel. The hardwood points to holdings without identifying that individual. Keep the collaborator distinct from Violet’s informant. A house may have multiple secondary residences. Do not infer access to the principal household or identify the visited estate as the place of captivity.
+- The returned City 37 abductee is a Blue-ranked noblewoman. A separate Yellow-ranked noble participated with the cartel. The hardwood points to holdings without identifying that individual. No shared collaborator identity is inferred. A house may have multiple secondary residences. Do not infer access to the principal household or identify the visited estate as the place of captivity.
 - An Orange noble collaborated in the City 66 abduction. A noble from Yellow territory participated in the City 35 abduction. Neither account identifies an individual. Do not assume the City 35 participant is the same person as any other Yellow collaborator.
 
 ## Report and Violet handoff
 
 By City 35 approximately one third of the delegation’s operational strength is unavailable and resources are depleted. Exact losses, individual fates, any death toll, the cause and method of interception and any cartel link remain OPEN. Continuing to Hub III is untenable. Princess illi takes the envoy back **35 → 67 → 46 → 21**, using the King’s Highway portals directly from the Green Domain capital to the kingdom capital. **Blue closes when [illi reports to the King in City 21](ORANGE_BLUE_CITY_INVESTIGATION.md#blue-report).** Evidence varies by household. The report establishes no individual convictions, dialogue or royal response.
 
-Violet opens with the consequences of the report. **Five locations covering six victims** remain outside the personal tour. Hub III comprises Cities 26, 64 and 27. Cities 54 and 55 remain unassigned. No further personal tour is scheduled. Inquiries and questioning arrested associates could develop intelligence. Royal decisions, particular arrests, methods, timing and results remain OPEN. Preserve the separate City 70 coastal evidence and discovery of the Yellow-ranked informant in an unnamed Green Domain city. City 67 remains the author-only base until discovered. The operation dismantling this cartel belongs in White.
+Violet opens with the consequences of the report. **Five locations covering six victims** remain outside the personal tour. Hub III comprises Cities 26, 64 and 27. Cities 54 and 55 remain unassigned. No further personal tour is scheduled. Inquiries and questioning arrested associates could develop intelligence. Royal decisions, particular arrests, methods, timing and results remain OPEN. Future City 70 coastal confirmation remains OPEN; the former separate informant and dependent destination are retired. City 67 remains the author-only base until discovered. The Crown investigates in Violet and independently dismantles the cartel in White. At White’s end illi and Kaira are recognized for their information contributions, not combat.

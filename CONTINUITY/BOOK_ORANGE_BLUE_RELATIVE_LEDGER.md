@@ -1,3 +1,9 @@
+# Future-transition scope note · Macro 001
+
+Every Blue relative record below is preserved unchanged. Earlier mentions of a later separate informant or required coastal discovery are historical future-facing references only, superseded by the [current Violet](../BOOKS/ORANGE/ARCS/ARC_006/ARC.md) and [White](../BOOKS/ORANGE/ARCS/ARC_007/ARC.md) objectives. The Crown investigates independently in Violet and dismantles the specific cartel during White. Kaira returns to Blackstone and completes Amplification in White. Both girls receive an award for their prior intelligence contribution at the end of White. No new daily/relative row, case, proof or travel obligation is added.
+
+---
+
 # Book Orange Blue · Relative continuity through the report in City 21
 
 **Blue is complete at macro level.** Princess illi delivers her report to the King in City 21. [Violet](../BOOKS/ORANGE/ARCS/ARC_006/ARC.md) begins with the consequences of that report.

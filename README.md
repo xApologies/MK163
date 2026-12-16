@@ -1,3 +1,13 @@
+# Book Orange · Violet and White revised · Macro 001
+
+Red through Blue remain complete at macro level. **Violet:** Kaira returns to Blackstone for three semesters of Intermediate Cardsmithing; the Crown independently investigates the cartel in the background. **White:** Kaira completes the four-Card Genesis Amplification System; the Crown dismantles the specific ransom cartel without either girl participating in combat. Both Princess illi and Kaira receive recognition at the end of White for the information that enabled the operation. Kaira's Cardsmithing achievement and City 49 recognition retain their separate purposes. Details and dates are OPEN.
+
+[Current Violet](BOOKS/ORANGE/ARCS/ARC_006/ARC.md) · [Current White](BOOKS/ORANGE/ARCS/ARC_007/ARC.md) · [Author decisions](PROVENANCE/WORKSHOP/ORANGE_VIOLET_WHITE_MACRO_001/ORIGINAL/AUTHOR_DECISIONS.md)
+
+The older future-facing informant, unnamed Green Domain intelligence destination and scheduled City 70 coastal breakthrough in the records below are superseded, not new investigation requirements. Blue evidence, chronology and all unrelated facts remain in force. No course or scene is invented.
+
+---
+
 # Book Orange · Blue complete · Live 009 cumulative 14
 
 **Book Orange Blue is complete at macro level.** Princess illi delivers her report to the King in City 21. **Resume with Violet** and the consequences of the report. [Report](WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#blue-report) · [Violet entry](BOOKS/ORANGE/ARCS/ARC_006/ARC.md#entry-state) · [Revision 14 audit](CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/INTEGRATION_REPORT.md)
@@ -6,7 +16,7 @@
 
 In City 37 the hardwood floor and the father’s memory of a costly import point to Yellow holdings. In City 66 the scent of a rare imported ornamental flower points to Orange estates. Bandits intercept the envoy before City 35. About one third of its operational strength is unavailable. No death toll, method or cartel connection is established. In City 35 the Violet survivor recalls too little to give a lead.
 
-**Return** · 35 → 67 → 46 → 21. Reduced personnel and resources rule out Hub III. The King’s Highway portals link 46 directly to 21. No personal continuation is scheduled. Keep Hub III’s 26, 64 and 27 and unassigned 54 and 55 in the register. The King’s response, particular arrests, methods and questioning results remain OPEN. Keep the City 67 base and the collaborators’ identities outside Crown knowledge until discovered. Preserve Violet’s separate coastal evidence and informant, and White’s dismantling of the cartel.
+**Return** · 35 → 67 → 46 → 21. Reduced personnel and resources rule out Hub III. The King’s Highway portals link 46 directly to 21. No personal continuation is scheduled. Keep Hub III’s 26, 64 and 27 and unassigned 54 and 55 in the register. The King’s response, particular arrests, methods and questioning results remain OPEN. Keep the City 67 base and the collaborators’ identities outside Crown knowledge until discovered. The Crown independently investigates in Violet and dismantles the cartel in White; future City 70 confirmation is OPEN.
 
 ## Earlier stages of the journey
 
@@ -16,7 +26,7 @@ The audit covers 15 cities and 17 victims, separate from the three paid Green re
 
 Distant fireworks in City 52 and ocean scent in City 70 give limited leads. Only the author knows the Red estate borders Violet staging land at B3. City 70’s Red versus Yellow choice stays OPEN. The private restoration combines Link, Coherence and Resolution. Kaira has no healer training. Her Blue Helkir 76/91, Support 77/91, illi’s Green Offensive 54/91 and D06’s 80 hours stand. The contagion spreads from City 49 to City 69. In City 69 the unsuppressed Yellow siblings yield no actionable clue. Local triage and eight-spoke construction proceed concurrently. During illi’s audit Kaira assists the Black Sprite and Vaelith at Green District triage for two days. City 69’s containment outcome remains OPEN.
 
-White material is 73,000 ELN/kg, with 584,000 ELN of raw White inputs for standard Awakening. Book Red’s original engraving uses Genesis Chalk and an enchanted stylus. The inherited Affliction is distinct from the acquired disease. All calendar coordinates, the palace shrug, robe enterprise, Violet informant and White resolution stand.
+White material is 73,000 ELN/kg, with 584,000 ELN of raw White inputs for standard Awakening. Book Red’s original engraving uses Genesis Chalk and an enchanted stylus. The inherited Affliction is distinct from the acquired disease. All calendar coordinates, the palace shrug, robe enterprise and Crown dismantling in White stand.
 
 [White benchmark](WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md) · [Cardsmithing](WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) · [Affliction and acquired disease](WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) · [Live 008 integration](CHECKPOINTS/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/INTEGRATION_REPORT.md) · [Master 43 audit](CHECKPOINTS/ORANGE_BLUE_LIVE_007_MASTER_43/INTEGRATION_REPORT.md)
 
@@ -24,7 +34,7 @@ At the third stop, the City 50 survivor recounts a conversation between guards a
 
 **49 → 42 → 67 → 37.** In City 49 one combined Shaping joins the Black Sprite’s Genesis Veil and the Vaelith’s Topological Coherence through Kaira as Link, aided by the existing velis network. It heals the city. People who fled earlier are beyond its reach. Kaira falls into a coma from Genesis saturation. In transit outside the hubs, City 42 gives illi the roasting abecca lead. The Orange family’s son in City 67 died. There is no survivor interview or actionable lead. Kaira wakes at the Orange estate before illi chooses the direct leg to City 37. The next personal stops are 66 and 35.
 
-During the three-day City 37 audit Kaira buys the second blackwood workstation and tools. The table goes into her Ring. She still has the workstation and tools at the report. Engraving, fabrication and testing of the four-Card Amplification System remain ahead. The successful D14 / B02 expedition lasts 17 days from entry, after recruitment. The family’s 17 days start at the first visit, before recruitment. Only the author knows of the City 67 Red collaborator and City 37 Yellow collaborator. Keep the latter separate from Violet’s informant.
+During the three-day City 37 audit Kaira buys the second blackwood workstation and tools. The table goes into her Ring. She still has the workstation and tools at the report. Engraving, fabrication and testing of the four-Card Amplification System remain ahead. The successful D14 / B02 expedition lasts 17 days from entry, after recruitment. The family’s 17 days start at the first visit, before recruitment. Only the author knows of the City 67 Red collaborator and City 37 Yellow collaborator. No shared collaborator identity is inferred.
 
 [Prestige mounts](WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/PRESTIGE_MOUNTS/README.md) · [Genesis-enhanced mounts](WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/PRESTIGE_MOUNTS/GENESIS_ENHANCED/README.md) · [Revision 13 integration](CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_13/INTEGRATION_REPORT.md) · [Current questions](PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion)
 

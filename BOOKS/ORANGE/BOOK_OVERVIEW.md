@@ -1,3 +1,13 @@
+# Book Orange · Violet and White revised · Macro 001
+
+Red through Blue remain complete at macro level. **Violet:** Kaira returns to Blackstone for three semesters of Intermediate Cardsmithing; the Crown independently investigates the cartel in the background. **White:** Kaira completes the four-Card Genesis Amplification System; the Crown dismantles the specific ransom cartel without either girl participating in combat. Both Princess illi and Kaira receive recognition at the end of White for the information that enabled the operation. Kaira's Cardsmithing achievement and City 49 recognition retain their separate purposes. Details and dates are OPEN.
+
+[Current Violet](ARCS/ARC_006/ARC.md) · [Current White](ARCS/ARC_007/ARC.md) · [Author decisions](../../PROVENANCE/WORKSHOP/ORANGE_VIOLET_WHITE_MACRO_001/ORIGINAL/AUTHOR_DECISIONS.md)
+
+The older future-facing informant, unnamed Green Domain intelligence destination and scheduled City 70 coastal breakthrough in the records below are superseded, not new investigation requirements. Blue evidence, chronology and all unrelated facts remain in force. No course or scene is invented.
+
+---
+
 # Book Orange · Blue complete · Live 009 cumulative 14
 
 **Book Orange Blue is complete at macro level.** Princess illi delivers her report to the King in City 21. **Resume with Violet** and the consequences of the report. [Report](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#blue-report) · [Violet entry](../../BOOKS/ORANGE/ARCS/ARC_006/ARC.md#entry-state) · [Revision 14 audit](../../CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/INTEGRATION_REPORT.md)
@@ -6,13 +16,13 @@
 
 In City 37 the hardwood floor and the father’s memory of a costly import point to Yellow holdings. In City 66 the scent of a rare imported ornamental flower points to Orange estates. Bandits intercept the envoy before City 35. About one third of its operational strength is unavailable. No death toll, method or cartel connection is established. In City 35 the Violet survivor recalls too little to give a lead.
 
-**Return** · 35 → 67 → 46 → 21. Reduced personnel and resources rule out Hub III. The King’s Highway portals link 46 directly to 21. No personal continuation is scheduled. Keep Hub III’s 26, 64 and 27 and unassigned 54 and 55 in the register. The King’s response, particular arrests, methods and questioning results remain OPEN. Keep the City 67 base and the collaborators’ identities outside Crown knowledge until discovered. Preserve Violet’s separate coastal evidence and informant, and White’s dismantling of the cartel.
+**Return** · 35 → 67 → 46 → 21. Reduced personnel and resources rule out Hub III. The King’s Highway portals link 46 directly to 21. No personal continuation is scheduled. Keep Hub III’s 26, 64 and 27 and unassigned 54 and 55 in the register. The King’s response, particular arrests, methods and questioning results remain OPEN. Keep the City 67 base and the collaborators’ identities outside Crown knowledge until discovered. The Crown independently investigates in Violet and dismantles the cartel in White; future City 70 confirmation is OPEN.
 
 ## Earlier stages of the journey
 
 [Full city sequence](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md) · [Orange macro](../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md#blue-arc-current) · [Relative continuity](../../CONTINUITY/BOOK_ORANGE_BLUE_RELATIVE_LEDGER.md) · [Crown case register](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md)
 
-Green remains closed at the palace shrug. The caravan travels 21 → 46 → 49 → 52. The Hub I investigation follows 52 → 70 → 50 → 69 → 49. The first City 49 transit is separate from the later quarantine. The Orange Genesis mine is the reason City 50 was founded. Ownership remains OPEN. The returned City 52 witness saw distant fireworks. The City 70 survivor recalls the ocean scent and regains conscious access privately. The contagion spreads from City 49 to City 69, where the Yellow siblings yield no actionable clue. No absolute days were added. The Violet informant and White dismantling remain ahead.
+Green remains closed at the palace shrug. The caravan travels 21 → 46 → 49 → 52. The Hub I investigation follows 52 → 70 → 50 → 69 → 49. The first City 49 transit is separate from the later quarantine. The Orange Genesis mine is the reason City 50 was founded. Ownership remains OPEN. The returned City 52 witness saw distant fireworks. The City 70 survivor recalls the ocean scent and regains conscious access privately. The contagion spreads from City 49 to City 69, where the Yellow siblings yield no actionable clue. No absolute days were added. Violet’s independent Crown investigation and White dismantling remain ahead.
 
 [White benchmark](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/GENESIS_CRYSTAL_MARKET_PRICES.md) · [Cardsmithing](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/CARDSMITHING_AND_FABRICATION.md) · [Affliction and acquired disease](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/BIOLOGY/AFFLICTED.md) · [Live 008 integration](../../CHECKPOINTS/ORANGE_BLUE_LIVE_008_CUMULATIVE_03/INTEGRATION_REPORT.md) · [Master 43 audit](../../CHECKPOINTS/ORANGE_BLUE_LIVE_007_MASTER_43/INTEGRATION_REPORT.md)
 
@@ -20,7 +30,7 @@ At the third stop, the City 50 survivor recounts a conversation between guards a
 
 **49 → 42 → 67 → 37.** In City 49 one combined Shaping joins the Black Sprite’s Genesis Veil and the Vaelith’s Topological Coherence through Kaira as Link, aided by the existing velis network. It heals the city. People who fled earlier are beyond its reach. Kaira falls into a coma from Genesis saturation. In transit outside the hubs, City 42 gives illi the roasting abecca lead. The Orange family’s son in City 67 died. There is no survivor interview or actionable lead. Kaira wakes at the Orange estate before illi chooses the direct leg to City 37. The next personal stops are 66 and 35.
 
-During the three-day City 37 audit Kaira buys the second blackwood workstation and tools. The table goes into her Ring. She still has the workstation and tools at the report. Engraving, fabrication and testing of the four-Card Amplification System remain ahead. The successful D14 / B02 expedition lasts 17 days from entry, after recruitment. The family’s 17 days start at the first visit, before recruitment. Only the author knows of the City 67 Red collaborator and City 37 Yellow collaborator. Keep the latter separate from Violet’s informant.
+During the three-day City 37 audit Kaira buys the second blackwood workstation and tools. The table goes into her Ring. She still has the workstation and tools at the report. Engraving, fabrication and testing of the four-Card Amplification System remain ahead. The successful D14 / B02 expedition lasts 17 days from entry, after recruitment. The family’s 17 days start at the first visit, before recruitment. Only the author knows of the City 67 Red collaborator and City 37 Yellow collaborator. No shared collaborator identity is inferred.
 
 [Prestige mounts](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/PRESTIGE_MOUNTS/README.md) · [Genesis-enhanced mounts](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/PRESTIGE_MOUNTS/GENESIS_ENHANCED/README.md) · [Revision 13 integration](../../CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_13/INTEGRATION_REPORT.md) · [Current questions](../../PROVENANCE/OPEN_QUESTIONS_CURRENT.md#hub-i-suspicion)
 
@@ -127,8 +137,8 @@ Author-selected planning checkpoint BOOK_ORANGE_MACRO_001, integrated 2026-11-21
 - [Yellow](ARCS/ARC_003/ARC.md): Establish the second Black bond in the Orange Realm.
 - [Green](ARCS/ARC_004/ARC.md): Accompany illi’s Crown investigation in the Green Domain.
 - [Blue](ARCS/ARC_005/ARC.md): Continue the kingdom-wide investigation alongside local Support contracts.
-- [Violet](ARCS/ARC_006/ARC.md): Identify the Yellow-ranked noble informant.
-- [White](ARCS/ARC_007/ARC.md): Dismantle the specific noble-ransom cartel.
+- [Violet](ARCS/ARC_006/ARC.md): Intermediate Cardsmithing at Blackstone; Crown investigation in parallel.
+- [White](ARCS/ARC_007/ARC.md): Complete Amplification; Crown dismantles the cartel; illi and Kaira receive awards for their evidence contributions.
 
 [Integration audit](../../CHECKPOINTS/BOOK_MACROS_2026_11_20/INTEGRATION_REPORT.md)
 
