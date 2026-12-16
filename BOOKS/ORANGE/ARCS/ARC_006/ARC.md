@@ -18,7 +18,7 @@ The academic and personal narrative is OPEN. The Crown independently investigate
 
 ## Major events
 
-- Kaira returns to Blackstone for the three-semester Intermediate Cardsmithing program. [Existing institution and levels](../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE.md) and [academic calendar](../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE_ACADEMIC_CALENDAR.md) govern. The actual courses, departments within the existing structure, faculty, timetable, assessments, internal narrative and dates are OPEN.
+- Kaira returns to Blackstone for the three-semester Intermediate Cardsmithing program. [Existing institution and levels](../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE.md) and [academic calendar](../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE_ACADEMIC_CALENDAR.md) govern. The [approved course map](../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE_EDUCATION/INTERMEDIATE_CARDSMITHING_COURSE_MAP.md) assigns three courses to each 96-day semester. Departmental assignments are prospective. Syllabi, faculty, timetable, assessments, attendance, internal narrative and dates remain OPEN.
 - Kaira and her bonds receive recognition for their contributions to ending the City 49 outbreak. The award form, recipients among bonds, ceremony and timing within Violet remain OPEN; preserve the previously established complementary healing roles.
 - The Crown's background investigation proceeds. Specific intelligence, arrests, methods and timing remain OPEN; do not turn author-only evidence into character knowledge. The former Yellow noble informant and dependent unnamed Green Domain destination are retired as required plot elements. City 70's possible coastal confirmation is not a required Violet event.
 
@@ -32,4 +32,4 @@ Kaira's Intermediate Cardsmithing education leads into [White](../ARC_007/ARC.md
 
 ## Status
 
-Macroscopic objective selected; interior narrative OPEN. Avoid repetitive dungeon expeditions as filler. No chapter, scene, course or calendar assignment is made.
+The macro objective and course allocation are fixed. The interior narrative remains OPEN. Avoid repetitive dungeon expeditions as filler. No chapter, scene or calendar assignment is made.

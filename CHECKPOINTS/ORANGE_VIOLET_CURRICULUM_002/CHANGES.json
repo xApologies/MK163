@@ -1,0 +1,54 @@
+{
+  "archive": "MK163_Orange_Violet_Curriculum_002.zip",
+  "archive_sha256": "d697b7d62ccc8db53c96b75f3c385263602b4f91ef621d562cd7011d91bd94ee",
+  "baseline": "a8bfbf59d264e2aa21ecb15e88bfad401027c48a",
+  "files": [
+    {
+      "path": "BOOKS/ORANGE/ARCS/ARC_006/ARC.md",
+      "operation": "M",
+      "result_sha256": "6da7e5e0b773820767eef3c128c24be7e5710745d7eeb60d4a644a0077cffbe8",
+      "baseline_sha256": "937075483ae84aea1c6b018aed184d2a50ffd1147fc1b4b401a55df78f428ae2"
+    },
+    {
+      "path": "BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md",
+      "operation": "M",
+      "result_sha256": "5b19997bdba90dbae2e0e76dd526147562ba997b63da13abdb9ef20335b8058b",
+      "baseline_sha256": "087a551ac76c8e60c9942395dbeafd6c65fe225f99fe70e2e1b5f113864f5683"
+    },
+    {
+      "path": "CHECKPOINTS/ORANGE_VIOLET_CURRICULUM_002/INTEGRATION_REPORT.md",
+      "operation": "A",
+      "result_sha256": "bbf035cef2d361b6702879d65d228cb59aeb377327f2f10247868b9925d5bf44"
+    },
+    {
+      "path": "PROVENANCE/WORKSHOP/ORANGE_VIOLET_CURRICULUM_002/ORIGINAL/AUTHOR_DECISIONS.md",
+      "operation": "A",
+      "result_sha256": "aa4832f3ad901a3735539e2f789e771c35ad8ca1e5c651b881dd725968162e1c",
+      "archive_member": "AUTHOR_DECISIONS.md"
+    },
+    {
+      "path": "PROVENANCE/WORKSHOP/ORANGE_VIOLET_CURRICULUM_002/ORIGINAL/START_HERE.md",
+      "operation": "A",
+      "result_sha256": "00e2a1443ed60818b97d966cfb32020b37c2630129b5ec291373f74104466746",
+      "archive_member": "START_HERE.md"
+    },
+    {
+      "path": "PROVENANCE/WORKSHOP/ORANGE_VIOLET_CURRICULUM_002/ORIGINAL/executable.md",
+      "operation": "A",
+      "result_sha256": "a6e3e1342a5c695ea49a4ad188ce3bb46cb75922c600751b7ee74d088ec2eaac",
+      "archive_member": "executable.md"
+    },
+    {
+      "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE.md",
+      "operation": "M",
+      "result_sha256": "6311e2a70226cf5ce01253d2df8efb2a0edd77336f00da1112799e5787bf6fd6",
+      "baseline_sha256": "114240d7f9c9e47d57ea19be1326060d8d1ebb9d1cbd5e7e4b075eac689869d4"
+    },
+    {
+      "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE_EDUCATION/INTERMEDIATE_CARDSMITHING_COURSE_MAP.md",
+      "operation": "A",
+      "result_sha256": "7f6967d3700a346f1c5efe23c37e9962468e29f4ded755e6b69f72506e452cb9",
+      "archive_member": "INTERMEDIATE_CARDSMITHING_COURSE_MAP.md"
+    }
+  ]
+}

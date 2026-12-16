@@ -403,7 +403,7 @@ Exact bond mechanism, duration, travel mechanism and unselected companions remai
 
 ## Violet Arc
 
-Kaira returns to Blackstone for three semesters of Intermediate Cardsmithing education after her completed five-semester Beginner program. Actual curriculum, academic life and story content remain OPEN. Kaira and her bonds receive recognition for their City 49 outbreak contribution; specifics remain OPEN. The Crown independently investigates the cartel network as a background thread, using the evidence gathered through Blue. No combat involvement or further personal tour is selected.
+Kaira returns to Blackstone for three semesters of Intermediate Cardsmithing education after her completed five-semester Beginner program. The [Curriculum 002 course map](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE_EDUCATION/INTERMEDIATE_CARDSMITHING_COURSE_MAP.md) fixes three courses per semester. Syllabi, timetables, academic life and story content remain OPEN. Kaira and her bonds receive recognition for their City 49 outbreak contribution; specifics remain OPEN. The Crown independently investigates the cartel network as a background thread, using the evidence gathered through Blue. No combat involvement or further personal tour is selected.
 
 ## White Arc
 
