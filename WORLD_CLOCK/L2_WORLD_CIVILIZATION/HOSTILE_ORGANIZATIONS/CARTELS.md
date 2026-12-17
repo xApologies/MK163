@@ -1,3 +1,9 @@
+# Book Orange · current cartel outcome
+
+The Crown independently investigates the specific ransom cartel during [Violet](../../../BOOKS/ORANGE/ARCS/ARC_006/ARC.md), and independently dismantles it during [White](../../../BOOKS/ORANGE/ARCS/ARC_007/ARC.md). Both girls receive an award at White's end for the information that enabled the operation, not combat. The older Yellow-ranked informant and the dependent unnamed destination are retired as required plot points, including the forward-facing references below. Preserve the City 37 collaborator as separate author-only evidence; no identity is transferred. Later trafficking and competing cartels stay distinct.
+
+---
+
 # Book Orange Blue · Limits on identification
 
 Only the author knows that a Red noble helped abduct the Orange son in [City 67](../../L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_CITY_INVESTIGATION.md#city-67), where the cartel is based. His death during an escape attempt yields no survivor interview or actionable lead. The precise headquarters, holding site, family knowledge, ransom outcome, killer and wider Red involvement remain OPEN. Defer exposure and consequences to Violet or White.

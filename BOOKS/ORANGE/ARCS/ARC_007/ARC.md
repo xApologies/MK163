@@ -19,13 +19,13 @@ Kaira's creative work culminates in an original Cardsmithing achievement. The Cr
 ## Major events
 
 - Kaira spends time crafting her Genesis Cards. The four-Card Amplification System is completed at the arc's culmination. Retain the [existing component allocations and constraints](../../../../WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md#book-orange--amplification-system-enhance). No specific fabrication method, trial, numerical output, mastery, or interim milestone is selected.
-- Kaira receives academic recognition for discovering an original system within Cardsmithing. Award title, authority, ceremony and details are OPEN.
+- Kaira owns a set of patents on the original mathematics of her Amplification system under the established [mathematical intellectual-property framework](../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/MATHEMATICS_AND_INTELLECTUAL_PROPERTY.md). Manufacturers using her patented mathematics to create these Genesis Cards pay her royalties. Patent count, equations, administration, scope details, rates, dates and earnings remain OPEN. A separate academic recognition or award for the discovery is optional and remains OPEN.
 - The Crown dismantles the specific ransom cartel in parallel; no combat involvement by Kaira or illi. Its removal leaves a power vacuum; other cartels and the distinct later trafficking networks remain.
 - At the end of White, Princess illi and Kaira receive an award recognizing their contribution in discerning the information that enabled the cartel's dismantling. This is not an award for combat. Award name, form, presentation and precise order relative to the Amplification culmination remain OPEN.
 
 ## Exit state
 
-Book Orange closes with completion of Amplification, the dismantling of this particular cartel by the Crown, and recognition of the girls' evidence contributions. Crime is not eradicated. Formal military development remains in Book Yellow.
+Book Orange closes at macro level with completion of Kaira's original four-Card Amplification System and ownership of its mathematical patents, the dismantling of this particular cartel by the Crown, and recognition of the girls' evidence contributions. Crime is not eradicated. Formal military development remains in Book Yellow.
 
 ## Dependencies
 

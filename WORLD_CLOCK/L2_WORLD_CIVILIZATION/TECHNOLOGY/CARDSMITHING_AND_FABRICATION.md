@@ -1,3 +1,9 @@
+# Book Orange · White realization and intellectual property
+
+Blue's notebook, two workstations and study examples remain historical inputs. Kaira completes the four-Card Genesis Amplification System in [Book Orange White](../../../BOOKS/ORANGE/ARCS/ARC_007/ARC.md) after her Intermediate education. She holds mathematical patents and royalties apply to manufacturers using her original mathematics. [Mathematical IP](../ECONOMY/MATHEMATICS_AND_INTELLECTUAL_PROPERTY.md). Exact fabrication, test sequence, equations, rates and revenue stay OPEN. Violet's palace honor grants a City 21 Violet District residence; no move-in or relocation of the original Green District desk is selected. Earlier statements that the Cards are unfinished describe Blue, not the end of White.
+
+---
+
 # Kaira’s two Cardsmithing workspaces
 
 ## Original desk

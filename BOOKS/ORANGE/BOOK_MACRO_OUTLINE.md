@@ -1,6 +1,6 @@
-# Current Book Orange Violet and White · Macro 001
+# Book Orange · all seven arcs complete at macro level · Closeout 003
 
-The [Violet](ARCS/ARC_006/ARC.md) and [White](ARCS/ARC_007/ARC.md) objectives below are author-revised. Red through Blue remain complete at macro level and unchanged in event content. The former informant, dependent unnamed Green Domain intelligence location and fixed City 70 coastal discovery are not required future milestones. Earlier statements to the contrary retained in historical overlays are superseded only in this scope. The [author decisions](../../PROVENANCE/WORKSHOP/ORANGE_VIOLET_WHITE_MACRO_001/ORIGINAL/AUTHOR_DECISIONS.md) control.
+The [Violet](ARCS/ARC_006/ARC.md) and [White](ARCS/ARC_007/ARC.md) objectives are author-finalized at macroscopic level. Red through Blue retain their prior detailed continuity; Blue receives only the author-selected conversation bridge. The former informant, dependent unnamed Green Domain intelligence location and fixed City 70 coastal discovery remain retired as required milestones. [Closeout decisions](../../PROVENANCE/WORKSHOP/ORANGE_MACRO_CLOSEOUT_003/AUTHOR_DECISIONS.md) supersede only the stated open or conflicting selections. No daily schedules, chapters, manuscript prose or new dates are assigned. Book Yellow is next for macroscopic workshop.
 
 ---
 
@@ -131,7 +131,7 @@ The ten personal stops follow **52 → 70 → 50 → 69 → 49 → 42 → 67 →
 
 **Blue ends when Princess illi delivers her report to the King in City 21.** The [ten personal investigations](../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/ORANGE_BLUE_VIOLET_INVESTIGATIVE_AUDIT.md#blue-personal-visits) cover 11 victims. Six circumstantial leads and four dead ends support a pattern of coordinated access to noble properties, with evidence varying by household. Preserve the common demand of 1 kg White Genesis Crystal plus money. Actual payment, sibling demand counts and the material’s purpose remain OPEN. No report dialogue, individual conviction or royal response is selected.
 
-Kaira retains the traveling workstation and tools. Her four-Card Amplification System remains unfinished. No engraving, fabrication or testing milestone follows.
+Kaira retains the traveling workstation and tools. Her four-Card Amplification System remains unfinished. No engraving, fabrication or testing milestone follows. Throughout Blue's journey Kaira fills her notebook with Amplification designs and discusses returning to Blackstone with Princess illi: her completed Beginner education is substantial, but she recognizes the knowledge gap in Cardsmithing. No exact conversation, date, completed design or fabricated Card is selected in Blue.
 
 <a id="violet-entry"></a>
 
@@ -290,9 +290,9 @@ The full supplied cumulative macro follows as the new scoped overlay. Its older 
 
 **Blue (#478AD7):** investigation expands through kingdom; Kaira takes independent local Support Specialist dungeon jobs, not necessarily related to case.
 
-**Violet (#9563D1):** Kaira returns to Blackstone for three semesters of Intermediate Cardsmithing; independent Crown investigation continues in the background.
+**Violet (#9563D1):** City 49 palace honors for Kaira and both bonds; Violet District residence for Kaira, Crown-funded three Intermediate Cardsmithing semesters, new academic peers; independent Crown investigation in the background.
 
-**White (neutral):** Kaira completes the four-Card Amplification System; the Crown independently dismantles this cartel and both girls receive an award for their evidence contributions. Competing cartels move into the power vacuum; later trafficking/slavery remains distinct.
+**White (neutral):** Kaira completes the original four-Card Amplification System and owns its mathematical patents (manufacturing royalties); academic award OPEN. The Crown independently dismantles this cartel and both girls receive an award for their evidence contributions. Competing cartels move into the power vacuum; later trafficking/slavery remains distinct.
 
 **Open:** detailed Orange–White dates, chapters, scene prose, Vaelith travel mechanics, specific investigations and criminal identities. Book Orange's Amplification/Enhance Genesis System is selected at book level but completion selected for White; exact development remains OPEN.
 
@@ -403,11 +403,11 @@ Exact bond mechanism, duration, travel mechanism and unselected companions remai
 
 ## Violet Arc
 
-Kaira returns to Blackstone for three semesters of Intermediate Cardsmithing education after her completed five-semester Beginner program. The [Curriculum 002 course map](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE_EDUCATION/INTERMEDIATE_CARDSMITHING_COURSE_MAP.md) fixes three courses per semester. Syllabi, timetables, academic life and story content remain OPEN. Kaira and her bonds receive recognition for their City 49 outbreak contribution; specifics remain OPEN. The Crown independently investigates the cartel network as a background thread, using the evidence gathered through Blue. No combat involvement or further personal tour is selected.
+Early in Violet, a few days after the return to City 21, a palace awards ceremony honors Kaira, her Black Sprite and her Black Vaelith for the exceptional joint healing that saved City 49. Kaira is rewarded with a residence in City 21's Violet District. Princess illi speaks favorably of Kaira to the King, and the Crown sponsors all three Intermediate Cardsmithing semesters at Blackstone. Kaira enrolls without illi or Elaira and develops new friendships with peers who have already completed foundational education at Blackstone or elsewhere. Classes follow the inherited academic-week cadence of Days 1, 3 and 5; precise class-to-day assignments, hours and daily plans are deferred. The Crown independently investigates the specific ransom cartel in the background. See [Violet arc](ARCS/ARC_006/ARC.md) and the [locked course map](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE_EDUCATION/INTERMEDIATE_CARDSMITHING_COURSE_MAP.md).
 
 ## White Arc
 
-Kaira spends time crafting, and her completion of the four-Card Genesis Amplification System culminates the book. She receives recognition for her original Cardsmithing contribution. In parallel, the Crown dismantles this specific ransom cartel without direct combat involvement by the girls. At the end of White, both Princess illi and Kaira receive an award for discerning the information that enabled the operation. No award name, ceremony, operational details, manufacturing sequence or absolute dates are selected.
+White culminates with Kaira crafting and completing her original four-Card Genesis Amplification System. She owns a set of patents on the mathematics underlying her system; manufacturers using her patented mathematics to make its Genesis Cards pay royalties. A separate academic award is OPEN, not mandated. Independently, the Crown dismantles this specific ransom cartel without combat participation by either girl. At White's end, Princess illi and Kaira receive an award for discerning information that enabled the dismantling. Other cartels remain and later trafficking is distinct. See [White arc](ARCS/ARC_007/ARC.md) and [mathematical intellectual property](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ECONOMY/MATHEMATICS_AND_INTELLECTUAL_PROPERTY.md).
 
 The removal of this cartel creates a power vacuum that competing cartels begin filling. Kidnapping and ransom do not end; Book Yellow's broader trafficking/slavery/piracy developments remain distinct.
 

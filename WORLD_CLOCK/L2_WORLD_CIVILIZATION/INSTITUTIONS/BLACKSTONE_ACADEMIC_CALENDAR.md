@@ -1,6 +1,6 @@
 # Formal program scope · Book Orange Macro 001
 
-[Blackstone's educational levels](BLACKSTONE.md) now specify five Beginner, three Intermediate and two Advanced semesters. Book Orange Violet selects a three-semester Intermediate Cardsmithing return. The institutional 96-day (16 six-day weeks) semester and every earlier dated academic record below remain unchanged. No new story dates, break schedule, calendar start or total arc duration is assigned.
+[Blackstone's educational levels](BLACKSTONE.md) now specify five Beginner, three Intermediate and two Advanced semesters. Book Orange Violet selects a three-semester Intermediate Cardsmithing return. The institutional 96-day (16 six-day weeks) semester and every earlier dated academic record below remain unchanged. Within these Intermediate semesters, Kaira's classes follow academic-week Days 1, 3 and 5, one course per selected day. Exact course-to-day allocation, times, civil offset, individual routine and semester start/break dates remain OPEN. No new story dates, break schedule, calendar start or total arc duration is assigned.
 
 ---
 

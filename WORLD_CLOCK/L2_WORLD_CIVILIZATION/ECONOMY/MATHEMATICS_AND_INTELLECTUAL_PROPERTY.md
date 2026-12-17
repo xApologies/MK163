@@ -10,7 +10,7 @@ The author's example is the equation that produces an ER Foam projection for a l
 
 Precise patent duration, public-domain exceptions, enforcement, filing processes, infringement tests and royalty rates are unassigned. The current decision is ownership/licensing of useful mathematical constructions. Do not invent universal ownership of every abstract mathematical truth. Nor reduce this to an irrelevant optional aside: the author explicitly adopted it for MK163.
 
-Kaira's garment business, devices and learned engineering can later use this economic structure, but no patent has yet been assigned to her or awarded revenue. Source definitions and provenance remain separate from in-world legal ownership.
+Kaira's garment business and learned engineering may use this structure. In Book Orange White, Kaira completes her original four-Card Genesis Amplification System and owns a set of patents on its underlying useful mathematics. Anyone manufacturing these Genesis Cards using her patented mathematics pays royalties. The count, equations, ownership instruments, timing, scope details, rates, enforcement, terms and actual revenue are OPEN. This does not grant a patent on all Genesis Cards or on every abstract mathematical truth. See [White arc](../../../BOOKS/ORANGE/ARCS/ARC_007/ARC.md). Source definitions and provenance remain separate from in-world legal ownership.
 
 ## Author-source evidence
 

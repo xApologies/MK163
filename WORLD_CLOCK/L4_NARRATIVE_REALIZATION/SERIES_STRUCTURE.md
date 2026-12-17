@@ -1,3 +1,9 @@
+# Book Orange · seven-arc macro completed
+
+[Orange's seven arcs](../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md) are complete at macro level. **Book Orange is complete at the macroscopic outline level (Red through White).** Violet opens with the City 49 palace honors for Kaira and both bonds, a Violet District residence for Kaira and Crown sponsorship of three Intermediate Cardsmithing semesters. Kaira returns to Blackstone without illi and Elaira, makes new peer friendships and follows the locked course map and Days 1/3/5 class cadence; the Crown investigates independently. White culminates with Kaira's original four-Card Genesis Amplification System and ownership of patents on its mathematics (manufacturing royalties). A separate academic award is OPEN. The Crown dismantles the specific noble-ransom cartel without either girl participating in combat. At White's end, both receive an award for their evidence contributions. Book Yellow is next for macro workshop. Detailed scheduling, engineering, patent terms, operation details and scenes remain OPEN. No Book Yellow revision is inferred.
+
+---
+
 # Current chromatic realm arcs · 2026-11-23
 
 Seven actual realm-entry touchpoints now carry the author-selected homecoming, city restoration, Dragon-war, Sanctuary-trial, later Violet-return, Yellow-velis and Paragon-restoration events. Book Green Green’s first Unicorn bond is in the Violet Realm after a Genesis Field trial, superseding the White-palace location; Book Blue Red is the later return. No six-stage trial, new dates or trial identity test is selected. Bond order/agency, travel eligibility and subsequent Green training remain.
