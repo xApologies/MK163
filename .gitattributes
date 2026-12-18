@@ -256,3 +256,8 @@ CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_13/CHANGES.json text eol=lf
 # Preserve the new Live 009 revision 14 source records byte for byte.
 PROVENANCE/WORKSHOP/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/ORIGINAL/** -text -whitespace
 CHECKPOINTS/ORANGE_BLUE_LIVE_009_CUMULATIVE_14/CHANGES.json text eol=lf
+
+# Preserve Book Yellow maps, campus art and original workshop material.
+PROVENANCE/WORKSHOP/YELLOW_RED_GREEN_001/ORIGINAL/** -text -whitespace
+PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/ORIGINAL/** -text -whitespace
+PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/PARENT_004/** -text -whitespace

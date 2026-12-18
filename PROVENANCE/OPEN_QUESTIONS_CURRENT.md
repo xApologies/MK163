@@ -1,3 +1,15 @@
+# Book Yellow · Workshop 005 · 18 December 2026
+
+**Open for Blue.** Account for the Dragon’s development before service. Select training details, equipment functions and posting. Keep first operational domai entry at Blue’s close pending review of the proposed break after training. The placement of assignment relative to first entry remains open. Network System (Distribute) remains assigned to this book without an introduction arc.
+
+The command number, crossed markers, theater boundaries and “battalion” terminology remain undecided. [Blue](../BOOKS/YELLOW/ARCS/ARC_005/ARC.md)
+
+---
+
+## Earlier checkpoints
+
+The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+
 # Book Orange · macro closeout 003 · retained OPEN items
 
 The former informant and dependent unnamed destination are retired; coastal confirmation remains optional/OPEN. The three Intermediate semesters, nine courses, Days 1/3/5 cadence, Crown sponsorship, City 49 palace honors, residence and new-peer direction are selected. White Amplification completion, mathematical patents and manufacturing royalties, separate Crown dismantling and joint evidence award are selected. OPEN: Exact ceremony day, name/form of City 49 honor aside from residence grant, address/building/tenure/move-in and original Green District home disposition; the sponsorship payment mechanics; precise course timetable, syllabi, exams, grades, semester breaks, civil offsets, campus routines, peer identities and events. Do not assign a new noble title, relocate her desk, or confuse the City 21 grant with temporary City 52 lodging. Audit the Book Red daily/sleep schedule later without editing it here. Manufacturing/prototyping sequence, validated engineering, output multipliers, patent count, specific equations, filing/term/enforcement/royalty rate, license terms, earnings, academic award occurrence, Crown operational methods, exact investigations, arrests, timing, and award presentation/order remain OPEN. Book Yellow is next for author workshop; preserve its existing material (including the three-semester education discrepancy), not resolve it here. Earlier unresolved Book Orange Yellow-arc restoration dependency remains OPEN. No dates, calendar rows, new upstream mathematics or Book Yellow changes. [Closeout decisions](WORKSHOP/ORANGE_MACRO_CLOSEOUT_003/AUTHOR_DECISIONS.md).

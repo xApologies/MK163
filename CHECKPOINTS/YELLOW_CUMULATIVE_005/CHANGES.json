@@ -1,0 +1,488 @@
+[
+  {
+    "path": ".gitattributes",
+    "operation": "modify",
+    "before": "f987cc0299bdf2c079242bd5f17e1e6f3d480226f75ad7bb1092138a4d13e256",
+    "sha256": "54c89dafcbdcd1d6154cbd6af35679f7d133c2b9ecd8dddc9012774ccc6b6b9f"
+  },
+  {
+    "path": "AGENTS.md",
+    "operation": "modify",
+    "before": "96282426c0368244b7818548c935d11d1b7dcce9f7e2c53c0b9792013abb70e5",
+    "sha256": "f9c473a7c3eb63ff0b91e3b19659a390f04f8df10b7ed5a5b096431730f36c34"
+  },
+  {
+    "path": "BOOKS/YELLOW/ARCS/ARC_001/ARC.md",
+    "operation": "modify",
+    "before": "ca463be58782ae69069257e091f3ddb6a1f43101512d52d6318468da592fd9bd",
+    "sha256": "12d82c2154c4c497b27e43dd28b2cca69b67e5f6eb5022a095696f45cdf87467"
+  },
+  {
+    "path": "BOOKS/YELLOW/ARCS/ARC_002/ARC.md",
+    "operation": "modify",
+    "before": "29659a11fa0ff1f21e3b923e6d10d817c7e621fbecdf6ebd86c0d3903582a37d",
+    "sha256": "b1e028908da7f8112d29a724088158154609e2459dff158ae683cd33fd1f693a"
+  },
+  {
+    "path": "BOOKS/YELLOW/ARCS/ARC_003/ARC.md",
+    "operation": "modify",
+    "before": "764d101cb7ad17594160aa1721c1e6d58e6c61b5fb8b4ed2ea3709ee3c7b2314",
+    "sha256": "4573c5132ea2a14dae1e8f18bbd8fc51301bab314b987a4218677bf6a5a5d1e3"
+  },
+  {
+    "path": "BOOKS/YELLOW/ARCS/ARC_004/ARC.md",
+    "operation": "modify",
+    "before": "484f822b4e0ca0bc1db77e2eb4b92a991c9a6af8bc0f4d1ec6ea63b63aa45cbe",
+    "sha256": "30aa00fac8c6c77436c5276a4591133ac5294b066b055ff96f19648df72eceb7"
+  },
+  {
+    "path": "BOOKS/YELLOW/ARCS/ARC_005/ARC.md",
+    "operation": "modify",
+    "before": "83f86b531d9aeae34eee779437c23d9c4a77d4b4c0607cdb72eb82090bd6b6dc",
+    "sha256": "ab1c801a9786f3bfe18f547460b47d98d4e4bebaf9f0898e16e38884f0c1cad0"
+  },
+  {
+    "path": "BOOKS/YELLOW/ARCS/ARC_006/ARC.md",
+    "operation": "modify",
+    "before": "83d84b88c32f2a9b624d27262d0ac76fe0a90e50f2fc16a3968d3d5c9fd99f32",
+    "sha256": "5549a515dec535c0cfcc9ed816c33989d66d2de11c5ceedcb2b334720c63c52a"
+  },
+  {
+    "path": "BOOKS/YELLOW/BOOK_MACRO_OUTLINE.md",
+    "operation": "modify",
+    "before": "64d0b1c7aea42dd008d06d6dbce6aebb30a917846344adf39281f2b2c1b37bae",
+    "sha256": "063b82c92a727e97e619fca694da445909c6b762ac5ed55ba995b5139fe85a09"
+  },
+  {
+    "path": "BOOKS/YELLOW/BOOK_OVERVIEW.md",
+    "operation": "modify",
+    "before": "a606501e7e65a544d6a7cecbc5ac7f301ce1a5f9bc7f43bad44ffd35b8acb356",
+    "sha256": "c8e9f7011682b81913ee6ba9477439ef2969c554ebe935760c9c1bae5d9ad10f"
+  },
+  {
+    "path": "CHECKPOINTS/YELLOW_CUMULATIVE_005/INTEGRATION_REPORT.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "bb6ecc3c58bb6684bf69d053c561fe2ec252327ade830ede6d7578c002250278"
+  },
+  {
+    "path": "CHECKPOINTS/YELLOW_CUMULATIVE_005/REVERSE_DIFF.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "68bc6aa1abd733e0bec4104b720d1b138a42e0e3d1766916b4f72207c91638a4"
+  },
+  {
+    "path": "CONTINUITY/OPEN_ITEMS_003.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "822f93bcb7ef3019f670238eb72cd006c68cceb1181afde6e79f544dbbd735ef"
+  },
+  {
+    "path": "CONTINUITY/SERIES_STATE_AND_EVENT_LEDGER.md",
+    "operation": "modify",
+    "before": "01c066f5bdacf0c1b7f46a0529a704d886f8b82fbea8741ed7bd781af1129737",
+    "sha256": "1078686f52de50d10f0e8cacbe626a521dd67eb372d745f963f1591211630f7a"
+  },
+  {
+    "path": "CONTINUITY/YELLOW_RED_BLUE_003.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "650507d39b5c78354a9fae427cabb9721e4a2504e0a98d976f3436973fcd558c"
+  },
+  {
+    "path": "PROVENANCE/OPEN_QUESTIONS_CURRENT.md",
+    "operation": "modify",
+    "before": "146421673c8de1f4b6cf35a7b41c5e05fce184786b1547de220a0e3aeeb739bd",
+    "sha256": "68a66d7778d0b182ad8eab9d6a14e05952114e36692adf8369f93696c266f87b"
+  },
+  {
+    "path": "PROVENANCE/SOURCES.md",
+    "operation": "modify",
+    "before": "27b76b465eadd335b6a76c67b126a9136c29fbc594dbbbe81e77928dd007ee2c",
+    "sha256": "54f50f614249ceed75cd3e10d2c1c68b7f8d15e4f3414d87301b12fc432a0263"
+  },
+  {
+    "path": "PROVENANCE/SOURCE_REGISTRY.json",
+    "operation": "modify",
+    "before": "628619cd5738f915423e25bde3f0d6f1c4512e84a22f0125917873fb2f1d7ee0",
+    "sha256": "02fe2839b8eeb650b976e20b2e24979e26ca57cae0fa5922a0f5c8abe0dc03f1"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_002/AUTHOR_EVIDENCE.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "79e1251b2403e378c2479c03c964f708e2324a274af6b873e353f79f50eed37b"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_002/SOURCES.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "a953f008184ea5184641d536970a6e77d541eaa4efdabc6778c1929d26855190"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_003/AUTHOR_EVIDENCE.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "b2a92f890d3c16b6a62212968edf2bd397a736c88a7a6bffc4510a349a2a4151"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_003/CARRY_FORWARD.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "968c9fe91156d2822baa4b1062fc9d6acba01812d1212fdd56fb8d0c2f604b9f"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_003/SOURCES.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "03b1383dc739bd3fecfa98a32ae72f619506b85ec6568dae5c291591988163d5"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_004/SOURCES.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "38e48945e4e46dcea53d5602ec8e7b6d8c3fa86195272763c805c25a3d540723"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/ATTACHMENTS.json",
+    "operation": "add",
+    "before": null,
+    "sha256": "ca378497470695c56c8fb82098a817fb98b41dd239710e7159949739d721f4bb"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/AUTHOR_EVIDENCE.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "8d96c8345743888e8c6e4f5ae9ba2f51bbd3e9505710865cd30a73df128b4093"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/ORIGINAL/9E9F587A-6A16-4640-B86F-570B817C1216.webp",
+    "operation": "add",
+    "before": null,
+    "sha256": "0978c274da5a9fccbfd197c2772449f30a6bbe5d2ef721b4fcacc6c4c8cc525a"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/ORIGINAL/AERA_Domai_Overlay_v4.png",
+    "operation": "add",
+    "before": null,
+    "sha256": "87a267e144fb9a0ee87a7a6cb141921d05fddeef9cf64c1b5bcd43189f6002d9"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/ORIGINAL/AERA_Domai_Theaters_v4.png",
+    "operation": "add",
+    "before": null,
+    "sha256": "cae5175fc304299562aa42683c0e6395e09d60a53eb9540c5a817dbba4514a9a"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/ORIGINAL/City Locations - Kingdom 1.jpg",
+    "operation": "add",
+    "before": null,
+    "sha256": "91391ef4d2ae941288fb1292e1d52566bb5fdb10763da49a0e49dab0b6d43b88"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/ORIGINAL/Domai Theater Example(3).PNG",
+    "operation": "add",
+    "before": null,
+    "sha256": "710b94de92b52f191f0d71f3900409a792115e9466ec77505b49797138cac1c2"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/PARENT_004.json",
+    "operation": "add",
+    "before": null,
+    "sha256": "56c054302b29683b24bc6ebdcfd56ce4136a956ff4bf2922914d37b800dae5e7"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/PARENT_004/BOOKS/YELLOW/ARCS/ARC_001/WORKSHOP_001.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "21b3fd7fa59974781fb98e406a147452cf3710af24459be38baebba1246f7790"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/PARENT_004/BOOKS/YELLOW/ARCS/ARC_002/WORKSHOP_001.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "30a8780813fa04a05f78cf201225039b55784bbe61743a51a88cf223ef76afd1"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/PARENT_004/BOOKS/YELLOW/ARCS/ARC_003/WORKSHOP_001.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "90ec8805db31851a83a8d685c662114ce6e9d71102bd2ca266df59e78bec001f"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/PARENT_004/BOOKS/YELLOW/ARCS/ARC_004/WORKSHOP_002.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "28aa09345c451e8e7e1e82aa2fed9a934aaca7e93af018a791e16c223b1213b9"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/PARENT_004/BOOKS/YELLOW/ARCS/ARC_005/WORKSHOP_003.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "877a2c72b755893e305499c7704ba2d3cf53789586406cada973007b3bf803a1"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/PARENT_004/CHECKPOINT_MANIFEST.sha256",
+    "operation": "add",
+    "before": null,
+    "sha256": "dd47ef3e3a8f182d665bcd1134b66826cf9b9322639cbb4ec1319f29251dc04f"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/PARENT_004/START_HERE.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "bd0d04789a42bfe6fdca4e6a5bd82545090c8dca4ae3e152ac3192c04ead2481"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/PARENT_004/WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/EQUIPMENT_002.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "52d7d9a40546343422c5f6b7cd37ac156ebba02a381db7cb9d26f99a39c25ed3"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/PARENT_004/WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/RANKS_002.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "9d0d58f783759f47445682cf6972d895e6cb5e8b73e5a543912b548988e5e3cd"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/PARENT_004/WORLD_CLOCK/L2_WORLD_CIVILIZATION/WORLD_SUMMIT_001.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "acf0743bf59787893738908c42fa9a3dd793bcf77344c119baa29cba51fcf466"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/PARENT_004/execution.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "088ca60625b0b7cc2a3b71e857cb3492062bb8136a9636dee11621ae61183ee3"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/SOURCES.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "5234c66d27b6e47cace735f7751d8489fc286412039c67b3c69b690e00604209"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_RED_GREEN_001/ATTACHMENTS.json",
+    "operation": "add",
+    "before": null,
+    "sha256": "4d9f95df82a0e94bdbd493a04e2bf97fa68468f3fb75f236c5c1a539c5c4b640"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_RED_GREEN_001/AUTHOR_DECISIONS.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "cf315cb7c0d78f931715e18366847c2c703a0319c3aa5048219e1a009e3762f4"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_RED_GREEN_001/ORIGINAL/Aera_World_Map_4K(5).png",
+    "operation": "add",
+    "before": null,
+    "sha256": "eb95bcf05460ba0e3f2f51b1698fef2078e8d5092a6a058190a9842fba153311"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_RED_GREEN_001/ORIGINAL/Domains(1).jpg",
+    "operation": "add",
+    "before": null,
+    "sha256": "80c9345e1ad3d88c7e698d80d649b4b5c3709b40a4579e51a29b51e1cc14a2b6"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_RED_GREEN_001/ORIGINAL/Domains.jpg",
+    "operation": "add",
+    "before": null,
+    "sha256": "7ddf4a3880f10f4dfae3e695c9c22e7e77ceaf2a123ca44e4e66f526a2b4cba6"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_RED_GREEN_001/ORIGINAL/Untitled_Artwork(5).jpg",
+    "operation": "add",
+    "before": null,
+    "sha256": "4c5e75f70c40eb1f936d1da212c3716c2ecdd0bdb4041ba9b52d03945f9588b8"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_RED_GREEN_001/SOURCES.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "925d88b4a396ea85db4bbcf89fdfa411d89c8ff1dde48cf2273636b9e4c11da6"
+  },
+  {
+    "path": "README.md",
+    "operation": "modify",
+    "before": "93c34da8066de042833108bebe3fce3aa1a88ded01bcd0a75dbadb26bad11c7e",
+    "sha256": "ec59a991fc9e233c13fb85d49e4a318710c7cece1b56e5d3efaa4ba8237c4b2a"
+  },
+  {
+    "path": "WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+    "operation": "modify",
+    "before": "679243274bac297066c710990552f00586356d7f9f955a95f3b7e54c33cbdfec",
+    "sha256": "1281c461d5f9bdbe7aa61fcbd60e146da6e47ec03e5647aa7fe39252552fff2f"
+  },
+  {
+    "path": "WORLD_CLOCK/L1_FANTASY/MILITARY_INTERFACES_002.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "c6007c9677d24f1cb844183ed6eab9ce1469de034f4d5c09507779793166eb66"
+  },
+  {
+    "path": "WORLD_CLOCK/L1_FANTASY/RESOLUTION_AND_DECOHERENCE_003.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "fb81a33493b04004ba1085840ef9a849b00997404dec3b94ed361b559bea92df"
+  },
+  {
+    "path": "WORLD_CLOCK/L1_FANTASY/YELLOW_REALMS_001.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "9f69a2cb2466ca018f0cbe25db9327cdd7107c67c5d48e7e57645f60fba03065"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/CULTURE/SERVICE_CITIZENSHIP_003.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "308bc5aca11b0b7c76f7234a37e4b6c6eb2f84ee33e5ce9754450f74950807ba"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/DOMAI.md",
+    "operation": "modify",
+    "before": "670141d132ecf1a716a22dbf1ca22f794edd6e5c0de8259dad2eaf584014a399",
+    "sha256": "22a140bea94542b673c9bd9e0d194ab645ac1b7ee8b34c54aa67eb9dc5d4597e"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/DOMAI_THEATERS_005.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "09747cdfd2ce76960ba42ea46447f4cf8bb793ba38321337d4af09be5c13c676"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/WORLD_MAP_REFERENCE.md",
+    "operation": "modify",
+    "before": "207e9d9af614dc26ede59e6a9b23a6197d2b0a5e2c22664ec64b54a07f5ec733",
+    "sha256": "c4b63a05cc64a0195b8d9a2e2fb7b52e6894d9875894bd24efef856e44888b8b"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE.md",
+    "operation": "modify",
+    "before": "90d0e7a2bd71ba779f19594e44701183e983c5b0052150ee56623426c5cf99a4",
+    "sha256": "db87a98cf711d4b4c43c615e4ece1e6a4521b542649744cbe029635470cee770"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/BLACKSTONE_EDUCATION/YELLOW_INTERMEDIATE_001.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "380d8b342110cd4f076714fa92b2531ac1a0d494b4541e365ca46e450aac6a82"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/CROWN_MILITARY_AND_SPECIAL_PROJECTS.md",
+    "operation": "modify",
+    "before": "9573296db7eb4e177d1de32221f6e11c2eb3a8d3c6773f9d7525fead23742eb2",
+    "sha256": "a9654591f9d32edec730e76c6caefd52ff115d3b5948914ba93c7610fbaa4e97"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/ACCESSION_003.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "8429200f7445e1f4a2a1cab69df4adc209fb3e4839b751513db9b1a3ff8830b8"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/CHIRALITY_WAIVER_003.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "463de71540d5652e7d771a82381b2c7ed0e5c4668be48f9492b81bff355df88d"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/EQUIPMENT_002.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "0a4e9cc7c913f4b82d454325f53b6cb85822f3531d957511c7caa6bb836f27b0"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/RANKS_002.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "1033a406cea920e24e805b93f8152af912e5799df802992600ed094294e4b8cc"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/TRAINING_AND_POSTING_005.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "bcbc1da43532b09f7ff9588e55580f5ce4c1dfc3818dd515a25b886ae8a4fece"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/WORLD_SUMMIT.md",
+    "operation": "modify",
+    "before": "a74b4641314f68c8405d6aa2f2b740c1bf7f52a387fbe82ef975935e7c0ceeb3",
+    "sha256": "8d472f5468aa9c7c7ef2c577b819d4d6d1c6000dedcbc307d00bf3a95f876ffb"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/MASSIVE_WEAPON_STORAGE_002.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "0cc6e87f6df3f016915f5b26ad5a4194e331623564939c52db2b331c09d783be"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/REALMS/RED_DRAGONS.md",
+    "operation": "modify",
+    "before": "7499661d15e698ae0e54cbfc3641072df482c094e588a3a84b9553f4b2121285",
+    "sha256": "d903bcbb06bfc22cb8f1d6f28837a61bcd09ea4805a2ec06b503140de9249e81"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/REALMS/SEVEN_REALMS.md",
+    "operation": "modify",
+    "before": "2e14eb2b2ec0366bee2c52690b1da98f479a23b546d9d7950ea7c1a5ba153c58",
+    "sha256": "c45c7da97099315df0144b2b6cdb2f43480871dc489a3528a74637c79e8d44f1"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/DIMENSIONAL_STORAGE.md",
+    "operation": "modify",
+    "before": "d0ec7519151427a54e875d4d96936471faf18fbd737816bee72898a4c9c59bd1",
+    "sha256": "d23c21b44a3d6a5c15e094ecf2199964434a37d6979e0a18a5a8fe2238e676ed"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/MK163_Phase_Printing_and_Training_Fields_004.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "92466752a601bce573b8e09185fab6a1f6dbd2337e8ca269d39738247add3df2"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md",
+    "operation": "modify",
+    "before": "53643d3322e0930e499f72f883c92ae97f2ab71c7da8c8a54d0f1cd34a9b7c95",
+    "sha256": "0c09130972dd1d6a4425fba5187d77182c93f6ccd08d1fc10cc0eaa6edd03125"
+  },
+  {
+    "path": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_RECRUITMENT_002.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "86aec3da65c95c6b5eb668bd0b56cfcf2c67a32ee8e0db51969afd6510142ce9"
+  },
+  {
+    "path": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_TRAINING_003.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "c6cb3f8f0a6479ed74a4858b9ffa3013ca86ca9d2e97c75fec2bbd1d7e8f81ec"
+  },
+  {
+    "path": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/SIX_BLACK_BONDS.md",
+    "operation": "modify",
+    "before": "842d3047750713248fce017efe5a0346350918212eac20a4a46f3338988ff975",
+    "sha256": "5160da6909ce24095c148381722f8ba427b670d08d0d2dad84cae633de6929b3"
+  },
+  {
+    "path": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/YELLOW_BONDS_001.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "fcc7b31ad91bf6d91396ed40c4ba443a368e75721a470e6b1b001ea7b81a5066"
+  },
+  {
+    "path": "WORLD_CLOCK/L4_NARRATIVE_REALIZATION/ANTAGONIST_VISIBILITY.md",
+    "operation": "modify",
+    "before": "294bc43cca229db58e6a3aff2ee9c34a8a851a1b893b413f7bfb2fb3c6ce5179",
+    "sha256": "b833b4f2fa0659a36538d98b5c27c4aa5e707ddb9a0c2335cf0500bb8bed63d3"
+  },
+  {
+    "path": "WORLD_CLOCK/L4_NARRATIVE_REALIZATION/SERIES_STRUCTURE.md",
+    "operation": "modify",
+    "before": "efe38eca1e1c2b5a991a58038602f409237be5edc22c39ee75901110dfb7e7b6",
+    "sha256": "6c0f3926e0c931d7fb9b809d138a9991f0c76516d515ea92a43be511c79fbf2b"
+  }
+]

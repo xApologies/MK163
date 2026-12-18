@@ -1,3 +1,13 @@
+# Two applications of phase printing
+
+For the construction of permanent stone sigils, see [the reusable construct and interchangeable plates](MK163_Phase_Printing_and_Training_Fields_004.md). Repeated impressions connect sections, then selected positions receive additional detail. The process also supports military training fields. Retain the separate movable-type method below for printing on paper.
+
+---
+
+## Earlier checkpoints
+
+The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+
 # Phase Printing — shared-base thermal movable type
 **Canonical path:** `WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/PHASE_PRINTING.md`  
 **Status:** author-selected final printing mechanism. “Phase Printing” is a descriptive working name following the author's phase-printing wording; no inventor, date or formal trademark selected.  

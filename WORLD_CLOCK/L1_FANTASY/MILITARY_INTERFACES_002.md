@@ -1,0 +1,8 @@
+# Inherited AERA mechanics applied to military equipment
+Every Shaping follows Conceive → Shape → Hold → Resolve → Manifest → Release. The Card handles the encoded execution for the user. It still requires conscious Genesis coupling. Activation adds no seventh stage. Native operation requires personal construction and control. A Binding installs reusable topology with persistent bandwidth requirements.
+
+An active Genesis Card exclusively occupies its required basins across every interface for that practitioner. For dynamic Cards check the selected active basins. No wand exemption. Distinguish the author’s description of temporary loss of access through exhaustion from the active Card lock. Fatigue can continue after release. No fixed post-release cooldown, guaranteed wand availability or independent supply has been assigned.
+
+Genesis Saturation is already in AERA. Repeated Transduction disturbs the equipment’s Genesis structure. Disturbance dissipates naturally. If buildup outpaces dissipation, stable sigil expression may become unavailable even with sufficient energy. The identity is retained. Biological fatigue, equipment saturation, operational throughput, installed bandwidth and available energy remain distinct.
+
+Ordinal threshold from greatest to least is massive weapon, stave, other standard weapon, wand. Shield position, exact cast counts, recovery durations, thresholds and failure behavior remain open. Ordinary physical strikes need not engage Transduction. Active handling enchantments remain subject to dependencies. Keep the equipment phenomenon distinct from the Shaping catalogue’s Saturation entry.

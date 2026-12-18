@@ -1,3 +1,13 @@
+# Regional formation and stabilization
+
+Military commands help stabilize the nearby Genesis Field and reduce domai formation. Local events remain possible. The [regional overlay and Domain 1 command map](../GEOGRAPHY/DOMAI_THEATERS_005.md) identify which class usually forms in an area and where commands are located. Keep those questions separate from frequency, individual domai radii and encounter outcomes. Preserve the existing norm that the Crown generally leaves Red and Orange to adventurers and noble houses and intervenes at Yellow and above. No new threshold or exclusion radius is selected.
+
+---
+
+## Earlier checkpoints
+
+The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+
 # Recovery and disposition · L2 Live 005
 
 A mature core remains the principal source of White material. [Rare alternatives](../TECHNOLOGY/GENESIS_CRYSTALS_DUST_AND_VAEN.md) include both failed formations and Black Realm portal recoveries. The [Crown harvest estimate and distribution rules](../ECONOMY/CURRENCY_AND_COMMODITY_EXCHANGE.md) distinguish harvest activity from ownership. References to exchanges in the older records do not imply ordinary White stock. The existing response threshold, competition, geometry and unraveling remain unchanged.

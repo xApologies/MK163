@@ -1,37 +1,43 @@
-# Yellow · Red Realm and Dragon egg
+# Yellow · Envoy to the Red Realm
 
 ## Arc identity
 
-Stable ID: MK163-YELLOW-ARC-003. Book: Yellow. Working title: Red Realm and Dragon egg.
+MK163-YELLOW-ARC-003 · Book Yellow · 17 December 2026
 
 ## Narrative objective
 
-Establish the third Black bond with the Red Black Dragon egg.
+Retrieve the Black Dragon egg and close with Kaira bonding to the Dragon within it.
 
 ## Entry state
 
-Kaira journeys to the Red Realm with the Dragon dignitaries. Unspecified dates, locations and incidental circumstances remain OPEN.
+Following the return home, Princess illi and Kaira travel with the envoy and inherited Dragon dignitaries. The Black Sprite and Black Vaelith accompany Kaira through their bonds.
 
 ## Principal conflict
 
-Kaira confronts an age-old war involving a hostile Chirality-specialist Dragon faction. War origins, battle details, faction name, bond mechanism, egg development and journey details remain OPEN.
+Preserve the inherited age-old war involving a hostile Dragon faction led by a Chirality specialist. The author deferred interior development this session.
 
 ## Major events
 
-<!-- MK163_CHROMATIC_REALM_DELTA_2026_11_23 -->
-**Author-selected chromatic realm event · 2026-11-23:** Red Realm: Kaira intervenes in an age-old Dragon war and defeats/kills the leader of a hostile Chirality-specialist faction. Every Dragon can use Elemental Transduction, CSR Dimensional Transduction and Chirality, with individual specializations. The Red Black Dragon egg bond remains; the egg is not a mature combatant.
-
-
-[Complete author-selected Yellow Arc record](../../BOOK_MACRO_OUTLINE.md#yellow-arc--red-realm-and-dragon-egg) owns all supplied details, qualifications and exclusions. This contract is navigation in addition to that full record; no omitted scene is implied.
+Nyx stays at the palace with the King’s welcome. Travel to the Red Realm of Dragons. Preserve the existing outline in which Kaira defeats and kills the faction leader, ending this particular war. The girls retrieve the egg. No causal link between retrieval and the war is inferred.
 
 ## Exit state
 
-Kaira defeats and kills the faction leader, ending this specific war. The Dragon egg bond remains selected; no grown or battle-ready Dragon is inferred.
+The closing event is the bond with the unhatched Black Dragon. Green inherits the return to White without assigning the return scene.
+
+## Continuity
+
+Yellow names the arc. Red names the destination. See WORLD_CLOCK/L1_FANTASY/YELLOW_REALMS_001.md. No combat-ready Dragon or automatic mastery follows from the bond.
+
+## Open decisions
+
+Envoy leadership, other members, duration, faction name, war origins, action sequence, egg location, bond mechanics, hatching, maturation and timing of return are open.
 
 ## Dependencies
 
 [Series structure](../../../../WORLD_CLOCK/L4_NARRATIVE_REALIZATION/SERIES_STRUCTURE.md) · [Bond order and agency](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/SIX_BLACK_BONDS.md) · [Current scoped supersessions](../../../../CHECKPOINTS/CHROMATIC_REALM_ARCS_2026_11_23/REVERSE_DIFF.md) · [Preceding arc](../ARC_002/ARC.md)
 
+[Realm access and capabilities](../../../../WORLD_CLOCK/L1_FANTASY/YELLOW_REALMS_001.md) · [Bond continuity](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/YELLOW_BONDS_001.md)
+
 ## Status
 
-Outlined at macro level. Chapters, dialogue, calendar dates and unselected scene realization remain OPEN.
+Journey and exit selected. Interior development deferred. [Current decision register](../../../../CHECKPOINTS/YELLOW_CUMULATIVE_005/REVERSE_DIFF.md)

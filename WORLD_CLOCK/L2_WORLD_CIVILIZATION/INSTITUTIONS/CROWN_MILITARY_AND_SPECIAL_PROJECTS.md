@@ -1,3 +1,22 @@
+# Domain 1 · Regular service in Book Yellow
+
+The kingdom maintains conventional forces, protective guards and regular ELDRIS/domai forces. Kaira joins the third. At the mid-Semester III fair she only hears the pitch. After graduation she raises it at the King’s raeon game. A senior military figure endorses her and formal recruitment opens Blue. A general is possible. The individual and exact rank are open.
+
+| Question | Current record |
+| --- | --- |
+| Who joins and at what grade? | [Accession and roles](MILITARY/ACCESSION_003.md) · [Insignia](MILITARY/RANKS_002.md) |
+| What did the King authorize? | [Chirality waiver](MILITARY/CHIRALITY_WAIVER_003.md) · [Citizenship](../CULTURE/SERVICE_CITIZENSHIP_003.md) |
+| What does a recruit carry? | [Standard equipment](MILITARY/EQUIPMENT_002.md) · [Massive weapons](../MASSIVE_WEAPON_STORAGE_002.md) · [Interface limits](../../L1_FANTASY/MILITARY_INTERFACES_002.md) |
+| Where does training lead? | [Issue, training and posting](MILITARY/TRAINING_AND_POSTING_005.md) · [Regional maps](../GEOGRAPHY/DOMAI_THEATERS_005.md) |
+
+Earlier Green recruitment and an identified general are superseded. Crown Special Projects recruitment remains in White. Preserve the following book’s independent Crown Intelligence role.
+
+---
+
+## Earlier checkpoints
+
+The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+
 # Crown military, Special Projects and Crown Intelligence
 
 **Status:** author-selected MK163 institutions; exact ranks, names and command limits OPEN.

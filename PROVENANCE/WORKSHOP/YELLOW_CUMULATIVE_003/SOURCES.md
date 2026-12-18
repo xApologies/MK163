@@ -1,0 +1,8 @@
+# Cumulative 003 · 17 December 2026
+Inputs: current author workshop after 002 and verified MK163_BOOK_YELLOW_CUMULATIVE_002.zip, SHA-256 97a377128cf8f50dd0ce32942e00873e1cb6dd61bc12e06962e8c3c875c63295. Original 001 media and both prior evidence sets remain inside. The revised 003 Blue and sequence records supersede 002 in those roles. Root navigation, integration instructions and transport manifest are refreshed. Other earlier payloads carry forward unchanged.
+
+Both main revisions checked at packaging:
+- xApologies/MK163 43166c6625b22873f7f8309d22c53d26a68893e4. Relevant paths include WORLD_CLOCK/CURRENT_MODEL_INDEX.md, CONTINUITY/SERIES_STATE_AND_EVENT_LEDGER.md, PROVENANCE/WORKSHOP/LIVE_MODEL_009B/WORKSHOP/04_BLACK_BONDS_PERCEPTION_MENTORSHIP.md and WORLD_CLOCK/L2_WORLD_CIVILIZATION/CULTURE/AITHREN_VAELUM_ACCORD.md.
+- xApologies/AERA d4eb1809a99bb99b79e540c65ccbddf50336c505. L1/RESOLUTION.md, L1/SHAPINGS/README.md, L1/SHAPINGS/SHAPINGS_MASTER.csv and L1/SHAPINGS/RESOLUTION/RANKED_SHAPINGS.md. Retain 001 and 002 source boundaries. No upstream changes.
+
+The Blue healer standing, military recognition policy, citizenship, royal decisions, individual ratings, Orange accession and persistent ELDRIS example are author statements here. Do not represent every new selection as already verified in Git. Reconcile historical Registry assessments by date and scope. Preserve earlier Support assessment evidence. Distinguish Registry credit from personal performance. The 002 note treating support roles as suggestions is superseded for Kaira’s selected rating and the three other named assignments only. General occupation lists remain open.

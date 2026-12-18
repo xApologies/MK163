@@ -1,3 +1,13 @@
+# Dimensional carriage · Book Yellow
+
+[Massive weapon storage](../MASSIVE_WEAPON_STORAGE_002.md) documents ordinary civilian and military carriage, a low-capacity Red example and possible mission supplies. Kaira’s existing ring is distinct from the proposed issue examples. The reach question remains open.
+
+---
+
+## Earlier checkpoints
+
+The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+
 # Finite resource storage bandwidth — equipment checkpoint 2026-12-06
 
 The projected radius is the external distance at which an object can be selected for storage. It is not the ring's internal storage capacity. The existing recursive topology, selection, conservation and retrieval model is preserved.

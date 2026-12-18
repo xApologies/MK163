@@ -1,3 +1,15 @@
+# Book Yellow · Second Intermediate program
+
+Kaira chooses to return. Princess illi’s earlier sponsorship remains a separate arrangement. Kaira completes **three Intermediate semesters** in independent Transduction with a Dimensional Geometry focus. The eleven courses are arranged 4 / 4 / 3. She practices initiating fields, forming manifolds and moving energy. Blackstone offers her no practical Chirality instruction. The existing calendar and both prior programs stand.
+
+Read the [semester table and comparison with illi](BLACKSTONE_EDUCATION/YELLOW_INTERMEDIATE_001.md) and [campus orientation image](../../../PROVENANCE/WORKSHOP/YELLOW_RED_GREEN_001/ORIGINAL/Untitled_Artwork%285%29.jpg). The campus job fair midway through Semester III introduces regular service. Graduation closes Green. Formal recruitment moves to Blue. This replaces older references to Advanced study, an undetermined syllabus, Dragon Elemental instruction and recruitment in Green.
+
+---
+
+## Earlier checkpoints
+
+The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+
 # Formal educational levels · Book Orange Violet · Macro 001
 
 Blackstone's formal educational levels: **Beginner — five semesters; Intermediate — three semesters; Advanced — two semesters.** Following Intermediate, students may return for selected specialized Advanced education. Familiar undergraduate/master's/doctorate comparisons are analogies, not official in-world degree titles.

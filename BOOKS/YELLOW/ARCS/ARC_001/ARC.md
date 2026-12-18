@@ -2,32 +2,42 @@
 
 ## Arc identity
 
-Stable ID: MK163-YELLOW-ARC-001. Book: Yellow. Working title: Return and preparations.
+MK163-YELLOW-ARC-001 · Book Yellow · 17 December 2026
 
 ## Narrative objective
 
-Return to the Violet capital and prepare for the World Summit.
+Preserve the inherited outline. The author deferred further development.
 
 ## Entry state
 
-Book Orange’s specific ransom cartel has been dismantled. Unspecified dates, locations and incidental circumstances remain OPEN.
+Book Orange closes after the Crown dismantles the specific noble-ransom cartel. Kaira retains her Dimensional Ring, Chainmail Robe enterprise, Violet District residence, Intermediate Cardsmithing education and Amplification mathematics patents. Other criminal networks remain.
 
 ## Principal conflict
 
-No particular conflict is selected for these preparations and local delves.
+No central conflict selected.
 
 ## Major events
 
-[Complete author-selected Red Arc record](../../BOOK_MACRO_OUTLINE.md#red-arc--return-and-preparations) owns all supplied details, qualifications and exclusions. This contract is navigation in addition to that full record; no omitted scene is implied.
+Return to the Violet Domain capital, check the Chainmail Robe enterprise, undertake local delving at the capital-associated dungeon and prepare for the five-year World Summit. Fully grown Nyx remains her mount. The Black Sprite and Black Vaelith remain her bonds.
 
 ## Exit state
 
-Summit preparations are underway; exact scene chronology remains OPEN.
+Preparations are underway. Orange covers the summit journey.
+
+## Continuity
+
+Keep domestic Violet Domain, international Domain 1 and the Violet Realm distinct. Reconcile the opening location with Orange’s closing state before dating a second arrival.
+
+## Open decisions
+
+Sequence, travel arrangements, scenes, dates and duration deferred. The summit agenda exclusion of dungeon management does not cancel local delving.
 
 ## Dependencies
 
 [Series structure](../../../../WORLD_CLOCK/L4_NARRATIVE_REALIZATION/SERIES_STRUCTURE.md) · [Bond order and agency](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/SIX_BLACK_BONDS.md) · [Scoped supersessions](../../../../CHECKPOINTS/BOOK_MACROS_2026_11_20/REVERSE_DIFF.md) · [Preceding book](../../../ORANGE/BOOK_OVERVIEW.md)
 
+[Preceding book](../../../ORANGE/ARCS/ARC_007/ARC.md)
+
 ## Status
 
-Outlined at macro level. Chapters, dialogue, calendar dates and unselected scene realization remain OPEN.
+Further work deferred. Retain the inherited preparations. [Current decision register](../../../../CHECKPOINTS/YELLOW_CUMULATIVE_005/REVERSE_DIFF.md)

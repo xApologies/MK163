@@ -1,3 +1,13 @@
+# Book Yellow · The envoy’s passage
+
+Kaira and Princess illi travel from White to Red with the envoy. The Black Sprite and Black Vaelith can accompany Kaira by virtue of their bonds. Nyx stays with the King at the palace. Preserve the ordinary home-realm and White travel rules and the distinction between passage and humanoid form. The [specific travel and capability record](../../L1_FANTASY/YELLOW_REALMS_001.md) applies the current Red and Yellow allocation to this story. [Service and citizenship](../CULTURE/SERVICE_CITIZENSHIP_003.md) concerns the subsequent return to White.
+
+---
+
+## Earlier checkpoints
+
+The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+
 # Current generic native-allocation reference · 2026-12-06
 
 Use the [current generic operational inheritance table](../../L1_FANTASY/OPERATIONAL_DOMAINS.md), pinned to [AERA `870f792d5d90004947acb315db26c091b14ff890`](https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md): Red Dragon Dimensional Geometry/Chirality with third specialization OPEN; Orange Vaelith Coherence/Decoherence only; Yellow Primordial Resonance/Elemental Transduction; Green Sprite Resolution unchanged; Blue Leviathan Genesis Expression; Violet Unicorn direct Genesis Field Topology weaving. This is a generic capability allocation, distinct from the unchanged primary structural-emphasis table and interpretive vaen pathways below. No color-to-basin exclusivity is selected.

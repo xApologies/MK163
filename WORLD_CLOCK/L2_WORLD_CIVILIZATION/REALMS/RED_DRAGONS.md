@@ -1,3 +1,13 @@
+# Book Yellow · Story application
+
+The Red Realm envoy retrieves the Black Dragon egg. The inherited faction war ends with Kaira defeating and killing the leader. The arc closes with an unhatched bond. Preserve Dimensional Geometry including CSR flight and Chirality. Elemental Transduction belongs to Yellow Primordials. The third Dragon specialization remains open. See [the royal waiver](../INSTITUTIONS/MILITARY/CHIRALITY_WAIVER_003.md) for the Dragon’s service and Kaira’s conditional access. No general permission or manufacturing change follows.
+
+---
+
+## Earlier checkpoints
+
+The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+
 # Current generic Red-native inheritance · 2026-12-06
 
 The inherited [AERA native assignment at `870f792d5d90004947acb315db26c091b14ff890`](https://github.com/xApologies/AERA/blob/870f792d5d90004947acb315db26c091b14ff890/L2/BIOLOGY/08_NATIVE_TRANSDUCTION_ASSIGNMENTS.md) gives Dragons **Dimensional Geometry (including CSR flight) and Chirality**, with a **third specialization OPEN**. Elemental Transduction belongs to Yellow Primordials in the current generic allocation. Earlier three-selected/six-capability wording below is historical for this generic framework summary; it does not supply an answer for the third slot.

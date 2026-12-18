@@ -1,3 +1,15 @@
+# Third bond · Book Yellow
+
+[Dragon bond and independent agency](YELLOW_BONDS_001.md) · [Recruiters’ knowledge](KAIRA_RECRUITMENT_002.md) · [Training and instruction](KAIRA_TRAINING_003.md) · [Shaping examples and limits](../../L1_FANTASY/RESOLUTION_AND_DECOHERENCE_003.md)
+
+Kaira bonds with the unhatched Black Dragon at the end of Yellow Arc. Service and instruction in Blue require intervening development. Hatching and maturation remain open. The existing six-bond order stands. Nyx remains her mount. For the prior [Accord examination](KAIRA_ORANGE_GREEN_CERTIFICATIONS.md), Kaira’s Blue Support 77/91 and Blue Helkir 76/91 include the bonds’ contributions. The Black Sprite and Black Vaelith performed the healing. The military recognizes four separate service members and assigns the Black Vaelith the Healer role.
+
+---
+
+## Earlier checkpoints
+
+The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+
 # Second Black Binding at Yellow closure · checkpoint 013
 
 Book Orange Yellow spans **Day 1775–1800**. Late on **1798**, the party exits P15 with the Black Vaelith still unbonded and travels overnight by CSR to City 40. On **1799**, they arrive very early, continue by King’s Highway to City 21, return to the palace, sleep during the morning, wake midday and rest. On **1800**, Kaira, illi and the group accompany the Black Vaelith to a Binding-capable facility; the formal second Black Binding closes Yellow. **1801** anchors Green’s opening without selecting a scene. The 23 elapsed White Realm days from entry to exit are not Orange Realm local duration. Internal Y-TAC events remain undated and unallocated.

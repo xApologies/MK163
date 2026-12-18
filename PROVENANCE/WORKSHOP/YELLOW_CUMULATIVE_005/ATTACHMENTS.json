@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Aera_World_Map_4K(5).png",
+    "bytes": 10377806,
+    "sha256": "eb95bcf05460ba0e3f2f51b1698fef2078e8d5092a6a058190a9842fba153311",
+    "role": "Geography and World Tree",
+    "path": "PROVENANCE/WORKSHOP/YELLOW_RED_GREEN_001/ORIGINAL/Aera_World_Map_4K(5).png",
+    "aliases": [
+      "Aera_World_Map_4K(7).png"
+    ]
+  },
+  {
+    "name": "Domains(1).jpg",
+    "bytes": 2801688,
+    "sha256": "80c9345e1ad3d88c7e698d80d649b4b5c3709b40a4579e51a29b51e1cc14a2b6",
+    "role": "Summit participation in aqua",
+    "path": "PROVENANCE/WORKSHOP/YELLOW_RED_GREEN_001/ORIGINAL/Domains(1).jpg"
+  },
+  {
+    "name": "Domains.jpg",
+    "bytes": 2801057,
+    "sha256": "7ddf4a3880f10f4dfae3e695c9c22e7e77ceaf2a123ca44e4e66f526a2b4cba6",
+    "role": "Political boundaries",
+    "path": "PROVENANCE/WORKSHOP/YELLOW_RED_GREEN_001/ORIGINAL/Domains.jpg"
+  },
+  {
+    "name": "Untitled_Artwork(5).jpg",
+    "bytes": 4335392,
+    "sha256": "4c5e75f70c40eb1f936d1da212c3716c2ecdd0bdb4041ba9b52d03945f9588b8",
+    "role": "Blackstone campus reference",
+    "path": "PROVENANCE/WORKSHOP/YELLOW_RED_GREEN_001/ORIGINAL/Untitled_Artwork(5).jpg"
+  },
+  {
+    "name": "City Locations - Kingdom 1.jpg",
+    "bytes": 1416699,
+    "sha256": "91391ef4d2ae941288fb1292e1d52566bb5fdb10763da49a0e49dab0b6d43b88",
+    "role": "Domain 1 command locations. Keep city and P numbering separate.",
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/ORIGINAL/City Locations - Kingdom 1.jpg"
+  },
+  {
+    "name": "Domai Theater Example(3).PNG",
+    "bytes": 3107381,
+    "sha256": "710b94de92b52f191f0d71f3900409a792115e9466ec77505b49797138cac1c2",
+    "role": "Visual example only. No operational or geographic authority.",
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/ORIGINAL/Domai Theater Example(3).PNG"
+  },
+  {
+    "name": "9E9F587A-6A16-4640-B86F-570B817C1216.webp",
+    "bytes": 257428,
+    "sha256": "0978c274da5a9fccbfd197c2772449f30a6bbe5d2ef721b4fcacc6c4c8cc525a",
+    "role": "Author-selected visual reference, supplied WebP.",
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/ORIGINAL/9E9F587A-6A16-4640-B86F-570B817C1216.webp"
+  },
+  {
+    "name": "AERA_Domai_Theaters_v4.png",
+    "bytes": 15944376,
+    "sha256": "cae5175fc304299562aa42683c0e6395e09d60a53eb9540c5a817dbba4514a9a",
+    "role": "4K theater composite, v4.",
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/ORIGINAL/AERA_Domai_Theaters_v4.png"
+  },
+  {
+    "name": "AERA_Domai_Overlay_v4.png",
+    "bytes": 5679311,
+    "sha256": "87a267e144fb9a0ee87a7a6cb141921d05fddeef9cf64c1b5bcd43189f6002d9",
+    "role": "Transparent v4 regional layer on the original 4K geography.",
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/ORIGINAL/AERA_Domai_Overlay_v4.png"
+  }
+]

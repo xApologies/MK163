@@ -1,3 +1,13 @@
+# Book Yellow 001–005
+
+[Evidence and originals](WORKSHOP/YELLOW_CUMULATIVE_005/SOURCES.md)
+
+---
+
+## Earlier checkpoints
+
+The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+
 # Blackstone Semester II · cumulative handoff through Day 451
 
 The delivery contains 203 members, including the SHA-256 manifest. The source map locates one preserved copy of each member and lists the hash and byte count. The Week Two correction and final break record govern the first-cycle dates.

@@ -1,3 +1,15 @@
+# Book Yellow · Current sequence
+
+[Current outline](../../BOOKS/YELLOW/BOOK_MACRO_OUTLINE.md) · [Blue workshop](../../BOOKS/YELLOW/ARCS/ARC_005/ARC.md)
+
+The Dragon egg bond leads into a second Intermediate education. Kaira graduates in Green. The King’s game and regular recruitment open Blue. Sustained theater operations belong to Violet. Commendations and Crown Special Projects recruitment remain in White. The earlier Advanced designation and recruitment during study are superseded.
+
+---
+
+## Earlier checkpoints
+
+The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+
 # Book Orange · seven-arc macro completed
 
 [Orange's seven arcs](../../BOOKS/ORANGE/BOOK_MACRO_OUTLINE.md) are complete at macro level. **Book Orange is complete at the macroscopic outline level (Red through White).** Violet opens with the City 49 palace honors for Kaira and both bonds, a Violet District residence for Kaira and Crown sponsorship of three Intermediate Cardsmithing semesters. Kaira returns to Blackstone without illi and Elaira, makes new peer friendships and follows the locked course map and Days 1/3/5 class cadence; the Crown investigates independently. White culminates with Kaira's original four-Card Genesis Amplification System and ownership of patents on its mathematics (manufacturing royalties). A separate academic award is OPEN. The Crown dismantles the specific noble-ransom cartel without either girl participating in combat. At White's end, both receive an award for their evidence contributions. Book Yellow is next for macro workshop. Detailed scheduling, engineering, patent terms, operation details and scenes remain OPEN. No Book Yellow revision is inferred.

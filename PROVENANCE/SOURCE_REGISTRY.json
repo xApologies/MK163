@@ -761,7 +761,8 @@
       "archive_sha256": "ef4ae51581be402ee5874cb25f433367647767d75b397875a7a3b1fa304fe2b8",
       "source_map": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/SOURCE_MAP.json",
       "integration_report": "CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md"
-    }
+    },
+    {"id": "YELLOW_CUMULATIVE_005", "baseline": "43166c6625b22873f7f8309d22c53d26a68893e4", "source_map": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/SOURCES.md", "integration_report": "CHECKPOINTS/YELLOW_CUMULATIVE_005/INTEGRATION_REPORT.md"}
   ],
   "scoped_upstream_reviews": [
     {

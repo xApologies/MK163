@@ -1,3 +1,15 @@
+# Book Yellow · Domain 1 and the theater maps
+
+Kaira and Princess illi live in **Domain 1**. The previous uncertainty about the kingdom’s placement is resolved. **Domain 27** on the northwestern World Tree continent hosts this cycle’s World Summit. The venue remains open. See [political boundaries](../../../PROVENANCE/WORKSHOP/YELLOW_RED_GREEN_001/ORIGINAL/Domains.jpg), [summit attendance](../INSTITUTIONS/WORLD_SUMMIT.md) and [domai theaters and commands](DOMAI_THEATERS_005.md).
+
+The [city crosswalk](KINGDOM_CITY_CROSSWALK.md) still controls existing local identities. The later books’ routes, wartime coalition theaters, pirate numbering and travel arrangements have their own scope. The planetary diameter and Earth comparison caution below remains in force.
+
+---
+
+## Earlier checkpoints
+
+The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+
 # Corrected Book Red city identities · checkpoint 012
 
 City **43** is the original village hub (no new political assignment). **City 52**, in the Green political domain, is Kaira’s first independent city and the **B3 Blue-ranked dungeon** market; its original chainmail operation has **4 smiths**. **City 46** is the Green Domain capital, **V2 Violet-ranked dungeon**, and the Day **209** arrival/Day **210** stay at Aiselle’s residence. Departure from City 52 remains Day **202**, caravan travel Days **202–208**, and **City 40**, Blue capital/Blue dungeon/Blackstone, is reached Day **211**. City 40’s exact B-number is unassigned here; it is not assigned B3. **City 21** is the Violet/kingdom capital. City 46 is not a fourth production site. The earlier 010 City46-first-residence claim and its route contradiction are superseded/resolved; no date or unrelated dungeon is changed.

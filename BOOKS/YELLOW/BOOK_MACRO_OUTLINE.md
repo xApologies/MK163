@@ -1,3 +1,29 @@
+# Book Yellow · Workshop 005 · 18 December 2026
+
+**Resume Blue Arc.** Kaira has graduated. She raises the military booth encounter at the King’s raeon game and receives a senior endorsement. She joins the regular ELDRIS/domai forces as an Orange enlisted Support Specialist. Her three bonded companions enlist individually at Orange. Nyx accompanies her as her mount.
+
+| Arc | Current decision |
+| --- | --- |
+| Red | Retain the return, business, local delving and summit preparations. Development deferred. |
+| Orange | Domain 1 to 27. Fourteen political participants plus six chromatic delegations. Eight formal days, recreational weeks, World Tree Dragons disclose the egg, pirate engagement and homecoming. |
+| Yellow | The envoy travels to Red. Nyx stays at the palace. Preserve the faction war outcome and closing bond with the unhatched Black Dragon. |
+| Green | Second Intermediate program at Blackstone in Transduction with Dimensional Geometry. Three semesters of 4, 4 and 3 courses. Interest at the mid-III fair. Graduation closes Green. |
+| Blue | Formal recruitment, citizenship, royal unity order, conditional Chirality training and common basic training. Kaira receives Genesis Cards, wands, sword and shield. |
+| Violet | Command assignment follows training. Multiple domai in the theater culminate in a merged engagement. |
+| White | Commendations and recruitment into Crown Special Projects. |
+
+**Open for Blue.** Account for the Dragon’s development before service. Select training details, equipment functions and posting. Keep first operational domai entry at Blue’s close pending review of the proposed break after training. The placement of assignment relative to first entry remains open. Network System (Distribute) remains assigned to this book without an introduction arc.
+
+[Red](ARCS/ARC_001/ARC.md) · [Orange](ARCS/ARC_002/ARC.md) · [Yellow](ARCS/ARC_003/ARC.md) · [Green](ARCS/ARC_004/ARC.md) · [Blue](ARCS/ARC_005/ARC.md) · [Violet](ARCS/ARC_006/ARC.md) · [White](ARCS/ARC_007/ARC.md)
+
+[Training and assignment](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/TRAINING_AND_POSTING_005.md) · [Maps](../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/DOMAI_THEATERS_005.md) · [Evidence](../../PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/SOURCES.md) · [Audit](../../CHECKPOINTS/YELLOW_CUMULATIVE_005/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier checkpoints
+
+The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+
 # Genesis System book placement · cumulative update 001
 
 Book Yellow selects the **Network System (Distribute)** at author-planning level. Its introduction arc, dates, lessons, topology, manufacturing and mastery remain OPEN. [The single Genesis Systems owner](../../WORLD_CLOCK/L1_FANTASY/GENESIS_SYSTEMS_PLANNING.md) preserves the complete concept, component allocations, examples, exclusivity and engineering questions; no catalogue rows or IDs are added. The advanced Blackstone study in Green Arc is only a candidate development context; intended military application does not fix an introduction arc. No new systems are introduced in Red, Violet or White; existing systems may be used in Violet and White. [Scope and supersessions](../../CHECKPOINTS/CUMULATIVE_UPDATE_001_2026_11_25/REVERSE_DIFF.md).

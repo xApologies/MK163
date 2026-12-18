@@ -1,0 +1,4 @@
+# Kaira and her companions
+The King loves Nyx and welcomes him at the palace while the girls are away. Nyx remains Kaira’s beloved mount, distinct from her magical bonds. The Black Sprite (they/them) and Black Vaelith accompany her. The Black Dragon joins her bonds while still within the egg.
+
+As the Black Singularity, Kaira is especially attuned to the formation of the Genesis Field and movement of energy. Through her bonds she experiences Shapings as her companions perform them. This is experiential access, with no assumption that the egg performs a Shaping. She chooses formal practice to initiate her own fields and move energy independently. Native Transduction here is distinct from the specific discipline Genesis Expression. Preserve companion agency and her existing Cardsmithing abilities.

@@ -1,0 +1,28 @@
+# Shaping references and limits
+Green Resolution realizes admissible possibilities. It is distinct from generic energy projection and from Resolve in the six-stage lifecycle. The Sprite’s unusual repertoire gives the story room for high-fantasy effects alongside dimensional and elemental disciplines. Elemental Transduction remains Yellow/Primordial. The AERA r10 register has 94 named Resolution entries and 93 functions because Motes and Swarm share a function.
+
+## Catalogue examples, not a proficiency checklist
+| Shaping | Rank | Function |
+|---|---|---|
+| Genesis Motes / Genesis Swarm | 2 | Directed collective of small Genesis motes |
+| Healing Bloom | 2 | Individual flowers give localized restoration |
+| Black Flame | 2 | Unnatural black flame, precise mechanism open |
+| Genesis Veil | 3 | Flowing curtain across a boundary, distinct from optical Veiling |
+| Frostfire | 3 | Flame-like thermal extraction |
+| Genesis Butterflies | 4 | Semi-autonomous manifestations absorb energy associated with attempted Shapings, without biological summoning |
+| Dreamfire | 4 | Interaction with compatible active manifolds |
+| Ravenous Flame | 4 | Growth through absorbing energy from compatible Shapings |
+| Healing Rain | 4 | Falling restorative projectiles transfer expression on contact |
+| Genesis Garden | 5 | Flowers produce a local contact-triggered detonation cascade |
+| Aegis Garden | 5 | Flowers collectively emit a protective dome |
+| Restoration Garden | 5 | Flowers sustain a unified healing field |
+| Genesis Fall | 5 | Organized precipitation of Genesis orbs over an area |
+
+Genesis Fall (AERA-S-0329, Precipitation) is the author’s favorite. Genesis Veil (AERA-S-0423, Fluidic) is already relevant through City 49. Both use a dynamic choice of one through six basins, with colors matching active selections. Neither requires all six simultaneously. Their catalogue ranks are unrelated to military insignia. No new mastery, use date, damage or mandatory training exercise is implied.
+
+## Persistent Topological Decoherence
+The Black Vaelith can place persistent Decoherence Shapings on multiple ELDRIS, then return to healing and sustaining the group while the destabilization continues. The effect compromises structure and makes subsequent strikes more effective. Given sufficient time and effect it can destroy an ELDRIS without a finishing strike.
+
+Author illustration: a particular monster might ordinarily require five to seven fireballs. After destabilization one fireball might greatly worsen the instability and a second could break it apart and kill it. A one-to-two-hit illustration is not a universal damage multiplier. Keep the present example focused on monsters. Number of concurrent effects, persistence cost, active maintenance, duration, resistance, stacking and recovery remain open.
+
+Chirality is described narratively as unmaking, as though telling something it no longer exists. Preserve AERA admissibility constraints. Do not infer guaranteed instant erasure, universal reach or an approved specific technique. This distinction explains why the waiver matters and why the Healer can also make the group more effective offensively.

@@ -1,3 +1,13 @@
+# Book Yellow · Pirate encounter
+
+Kaira witnesses a pirate engagement on the return journey from the summit. Preserve the narrow scope of this [Orange Arc decision](../../BOOKS/YELLOW/ARCS/ARC_002/ARC.md). Personal combat, affiliation, targets and outcome remain open. The other books retain their larger pirate campaigns. No kidnapping of illi is selected for Book Yellow.
+
+---
+
+## Earlier checkpoints
+
+The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+
 # Current Cabal horizon · Book Blue reveal to Book White defeat
 
 Blue White’s selected manipulation reveal remains. Violet and White form a two-book international war: Violet disrupts northern and overseas footholds, includes a separately successful allied pink-X operation, and ends with Kaira home. **White Yellow** selects Cabal defeat at Kingdom 29; later White arcs investigate natural velis and culminate in planetary stabilization. Earlier unspecified-confrontation language is superseded only in this scope.

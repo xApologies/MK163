@@ -1,33 +1,43 @@
-# Orange · World Summit
+# Orange · World Summit and return
 
 ## Arc identity
 
-Stable ID: MK163-YELLOW-ARC-002. Book: Yellow. Working title: World Summit.
+MK163-YELLOW-ARC-002 · Book Yellow · 17 December 2026
 
 ## Narrative objective
 
-Expose Kaira to international cooperation and trafficking at the World Summit.
+Bring Kaira into international affairs and establish how she hears of the Black Dragon egg. Macro complete.
 
 ## Entry state
 
-Kaira accompanies illi, the King, Queen and royal entourage. Unspecified dates, locations and incidental circumstances remain OPEN.
+Kaira accompanies Princess illi, the King, Queen and royal entourage from Domain 1 to Domain 27 on the northwestern World Tree continent.
 
 ## Principal conflict
 
-International trade and distributed trafficking networks are discussed, without direct pirate confrontation.
+International commerce is central. Piracy, trafficking and distributed cartels cross borders. No single world cartel is established.
 
 ## Major events
 
-[Complete author-selected Orange Arc record](../../BOOK_MACRO_OUTLINE.md#orange-arc--world-summit) owns all supplied details, qualifications and exclusions. This contract is navigation in addition to that full record; no omitted scene is implied.
+Journey and arrival, eight formal summit days, then a recreational stay of a few weeks in Domain 27. Preserve the Dragon dignitary interaction. Dragons favor high roosts in the World Tree because of its exceptional height. Kaira learns of the Black Dragon egg from these resident Dragons. On the return journey the group encounters pirates in an engagement, then returns home.
 
 ## Exit state
 
-Kaira’s interaction with Dragon dignitaries leads toward the Red Realm journey.
+Back in Domain 1 with knowledge of the egg before the envoy departs.
+
+## Continuity
+
+See WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/WORLD_SUMMIT.md for all eleven topics and delegations. Resident Dragons may overlap with dignitaries but no identity is assumed. The return engagement revises the prior exclusion narrowly. Preserve later pirate leadership and rescue storylines.
+
+## Open decisions
+
+Travel times, precise weeks, host city, daily program, speakers, resolutions, individual Dragons, disclosure circumstances, pirate affiliation, targeting, forces, participation and tactical outcome remain open. No kidnapping of illi.
 
 ## Dependencies
 
 [Series structure](../../../../WORLD_CLOCK/L4_NARRATIVE_REALIZATION/SERIES_STRUCTURE.md) · [Bond order and agency](../../../../WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/SIX_BLACK_BONDS.md) · [Scoped supersessions](../../../../CHECKPOINTS/BOOK_MACROS_2026_11_20/REVERSE_DIFF.md) · [Preceding arc](../ARC_001/ARC.md)
 
+[World Summit participants and agenda](../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/WORLD_SUMMIT.md)
+
 ## Status
 
-Outlined at macro level. Chapters, dialogue, calendar dates and unselected scene realization remain OPEN.
+Macro complete through homecoming. [Current decision register](../../../../CHECKPOINTS/YELLOW_CUMULATIVE_005/REVERSE_DIFF.md)

@@ -1,3 +1,29 @@
+# Book Yellow · Workshop 005 · 18 December 2026
+
+**Resume Blue Arc.** Kaira has graduated. She raises the military booth encounter at the King’s raeon game and receives a senior endorsement. She joins the regular ELDRIS/domai forces as an Orange enlisted Support Specialist. Her three bonded companions enlist individually at Orange. Nyx accompanies her as her mount.
+
+| Arc | Current decision |
+| --- | --- |
+| Red | Retain the return, business, local delving and summit preparations. Development deferred. |
+| Orange | Domain 1 to 27. Fourteen political participants plus six chromatic delegations. Eight formal days, recreational weeks, World Tree Dragons disclose the egg, pirate engagement and homecoming. |
+| Yellow | The envoy travels to Red. Nyx stays at the palace. Preserve the faction war outcome and closing bond with the unhatched Black Dragon. |
+| Green | Second Intermediate program at Blackstone in Transduction with Dimensional Geometry. Three semesters of 4, 4 and 3 courses. Interest at the mid-III fair. Graduation closes Green. |
+| Blue | Formal recruitment, citizenship, royal unity order, conditional Chirality training and common basic training. Kaira receives Genesis Cards, wands, sword and shield. |
+| Violet | Command assignment follows training. Multiple domai in the theater culminate in a merged engagement. |
+| White | Commendations and recruitment into Crown Special Projects. |
+
+**Open for Blue.** Account for the Dragon’s development before service. Select training details, equipment functions and posting. Keep first operational domai entry at Blue’s close pending review of the proposed break after training. The placement of assignment relative to first entry remains open. Network System (Distribute) remains assigned to this book without an introduction arc.
+
+[Red](../BOOKS/YELLOW/ARCS/ARC_001/ARC.md) · [Orange](../BOOKS/YELLOW/ARCS/ARC_002/ARC.md) · [Yellow](../BOOKS/YELLOW/ARCS/ARC_003/ARC.md) · [Green](../BOOKS/YELLOW/ARCS/ARC_004/ARC.md) · [Blue](../BOOKS/YELLOW/ARCS/ARC_005/ARC.md) · [Violet](../BOOKS/YELLOW/ARCS/ARC_006/ARC.md) · [White](../BOOKS/YELLOW/ARCS/ARC_007/ARC.md)
+
+[Training and assignment](L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/TRAINING_AND_POSTING_005.md) · [Maps](L2_WORLD_CIVILIZATION/GEOGRAPHY/DOMAI_THEATERS_005.md) · [Evidence](../PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/SOURCES.md) · [Audit](../CHECKPOINTS/YELLOW_CUMULATIVE_005/INTEGRATION_REPORT.md)
+
+---
+
+## Earlier checkpoints
+
+The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+
 # Book Orange · macroscopic outline complete · Closeout 003
 
 **Book Orange is complete at the macroscopic outline level (Red through White).** Violet opens with the City 49 palace honors for Kaira and both bonds, a Violet District residence for Kaira and Crown sponsorship of three Intermediate Cardsmithing semesters. Kaira returns to Blackstone without illi and Elaira, makes new peer friendships and follows the locked course map and Days 1/3/5 class cadence; the Crown investigates independently. White culminates with Kaira's original four-Card Genesis Amplification System and ownership of patents on its mathematics (manufacturing royalties). A separate academic award is OPEN. The Crown dismantles the specific noble-ransom cartel without either girl participating in combat. At White's end, both receive an award for their evidence contributions. Book Yellow is next for macro workshop. Detailed scheduling, engineering, patent terms, operation details and scenes remain OPEN. [Violet](../BOOKS/ORANGE/ARCS/ARC_006/ARC.md) · [White](../BOOKS/ORANGE/ARCS/ARC_007/ARC.md) · [Closeout decisions](../PROVENANCE/WORKSHOP/ORANGE_MACRO_CLOSEOUT_003/AUTHOR_DECISIONS.md). Earlier frontier statements below describe historical checkpoints, not unfinished macro objectives.
