@@ -18,6 +18,8 @@ The [full construction record](../../TECHNOLOGY/MK163_Phase_Printing_and_Trainin
 
 Kaira is assigned to a military command responsible for a theater of operations. “Battalion” remains a working comparison. No formal formation title, strength, numbered posting or preferred station is selected. Commands contribute to local Genesis Field stabilization. Even in their vicinity domai can form. Use the [command map and regional color key](../../GEOGRAPHY/DOMAI_THEATERS_005.md) when developing the posting.
 
+For operations inside a domai, see [ground stabilization](../../TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md#stabilization-pylons), [survey and declarations](../../TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md#military-declarations) and [courier dispatches](../../TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md#mounted-couriers). These rules assign no additional equipment or duties to Kaira.
+
 ## Blue review
 
 The inherited [Blue contract](../../../../BOOKS/YELLOW/ARCS/ARC_005/ARC.md) places first operational entry at its close. The workshop considered a break immediately after basic training, with assignment in the following arc. Decide the exact handoff when resuming Blue. Preserve [Violet’s sustained deployment](../../../../BOOKS/YELLOW/ARCS/ARC_006/ARC.md), multiple domai and closing merged engagement. No result of an engagement is supplied.

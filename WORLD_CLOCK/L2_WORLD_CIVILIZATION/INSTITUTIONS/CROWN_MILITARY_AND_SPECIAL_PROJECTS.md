@@ -8,6 +8,7 @@ The kingdom maintains conventional forces, protective guards and regular ELDRIS/
 | What did the King authorize? | [Chirality waiver](MILITARY/CHIRALITY_WAIVER_003.md) · [Citizenship](../CULTURE/SERVICE_CITIZENSHIP_003.md) |
 | What does a recruit carry? | [Standard equipment](MILITARY/EQUIPMENT_002.md) · [Massive weapons](../MASSIVE_WEAPON_STORAGE_002.md) · [Interface limits](../../L1_FANTASY/MILITARY_INTERFACES_002.md) |
 | Where does training lead? | [Issue, training and posting](MILITARY/TRAINING_AND_POSTING_005.md) · [Regional maps](../GEOGRAPHY/DOMAI_THEATERS_005.md) |
+| How do groups signal and receive orders? | [Six declarations](../TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md#military-declarations) · [Mounted courier service](../TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md#mounted-couriers) |
 
 Earlier Green recruitment and an identified general are superseded. Crown Special Projects recruitment remains in White. Preserve the following book’s independent Crown Intelligence role.
 

@@ -2,6 +2,22 @@
 
 Military commands help stabilize the nearby Genesis Field and reduce domai formation. Local events remain possible. The [regional overlay and Domain 1 command map](../GEOGRAPHY/DOMAI_THEATERS_005.md) identify which class usually forms in an area and where commands are located. Keep those questions separate from frequency, individual domai radii and encounter outcomes. Preserve the existing norm that the Crown generally leaves Red and Orange to adventurers and noble houses and intervenes at Yellow and above. No new threshold or exclusion radius is selected.
 
+## Perception and travel
+
+From outside a domai, the hemisphere shows a blurred projection of its interior with no apparent depth. A tree just inside the boundary and one deep in the forest can appear side by side on the same curved surface. The view resembles frosted glass. The comparison describes the appearance only.
+
+Inside, a traveler can judge depth nearby. Distant features blur into a nearly two-dimensional horizon. As the traveler advances, the landscape seems to unfurl and overlapping features resolve at different distances. The horizon has no fixed sight radius.
+
+Distance can also change underfoot. A forward step can carry a traveler farther than intended. A two-foot sidestep can leave someone four feet from a companion. Small deviations can split a party before the travelers notice. The [working factor of 1.7](#mk163-selected-working-sizes) relates interior and exterior radii. Neither the factor nor the examples supply a conversion for individual steps.
+
+## Reformation and field hazards
+
+The Genesis Field inside a domai can oscillate. As in [dungeon reformation](DUNGEONS.md), fresh ELDRIS, vaen and Genesis crystals can form in ground a party already traversed and cleared. A foothold depends on [active stabilization stakes](../TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md#stabilization-pylons) to suppress local collapse. [Personal stabilization](../TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md#personal-stabilization) governs movement. [Survey pylons](../TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md#survey-pylons) supply observations.
+
+Each class sets a ceiling on eligible [ELDRIS families](ELDRIS.md). Any lower family can occur, with no guaranteed mix. Green domai can still contain Yellow ranged threats. Flight is especially dangerous in Blue and Violet. These hazards inform [civilian deployment and military courier practice](../TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md#mounted-couriers).
+
+[Field systems workshop and inheritance](../../../PROVENANCE/WORKSHOP/DOMAI_FIELD_SYSTEMS_001/SOURCES.md)
+
 ---
 
 ## Earlier checkpoints

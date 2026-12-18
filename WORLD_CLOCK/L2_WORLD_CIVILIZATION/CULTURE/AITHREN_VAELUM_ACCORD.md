@@ -1,3 +1,9 @@
+# Domai expeditions
+
+For a vaelum equipping an expedition, see [shared civilian surveys and retail tablets](../TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md#civilian-access-and-ownership), [personal stabilization](../TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md#personal-stabilization) and [anchored footholds](../TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md#stabilization-pylons).
+
+---
+
 # Aithren livelihoods and Awakening · L2 Live 005
 
 Progress through Red and Orange often takes repeated, demanding work. Yellow marks a strategic threshold as ranged hazards enter the picture. Durable Bindings and suitable equipment help aithren reach higher strata and harvest there. Cards can be lost or damaged. The rupture mechanism and exact Binding capacity remain OPEN. Dimensional storage improves hauling without a fixed carrying allowance.

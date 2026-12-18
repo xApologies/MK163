@@ -1,3 +1,9 @@
+# Maege Glass relief surveying
+
+[Survey tablets and command tables](DOMAI_FIELD_SYSTEMS.md#maege-glass-relief-maps) use ER foam to display terrain and moving signatures. See [civilian access](DOMAI_FIELD_SYSTEMS.md#civilian-access-and-ownership) and [military declarations](DOMAI_FIELD_SYSTEMS.md#military-declarations) for the distinct functions of each viewer.
+
+---
+
 # Ordinary paper and stationery scope · 2026-11-29
 
 [Ordinary cellulose paper](PAPER_MANUFACTURING.md) and [Inkless Phase Printing](PHASE_PRINTING.md) do **not** depend on Maege Paper. Its global retirement is proposed, **pending explicit author confirmation**. The separate fate of Maege Glass styluses remains OPEN. Preserve the exact Day217 purchase and Day224 use below, including six Red-through-Violet ink selections, no black selector and no abacus; no chronology or retroactive replacement is authorized. Unrelated maege glass, banking, Cards and constructs remain unchanged. [Unresolved occurrence inventory](../../../CHECKPOINTS/PAPER_AND_PHASE_PRINTING_001/OPEN_ITEMS.md).

@@ -14,10 +14,12 @@ Its substance is energy-mass closure rather than ordinary flesh; it can hit, cla
 |---|---|
 | Red | Contact/physicality: claws, teeth, body force; still lethal. “Fuzzy ball” is a low-coherence example, not mandatory spherical anatomy. |
 | Orange | Contact plus energy intrusion: fatigue, destabilization, internal harm and additional healing burden. |
-| Yellow | Force-bearing ranged projection: orbs knock down, beams dent armor, rings push as expanding walls. |
-| Green | Major professional threshold: resonance-reinforced persistent juggernauts, harder to disperse. Nine feet and an hour-long team fight are examples. |
+| Yellow | First directed ranged force. Its reach is local, with no fixed distance. Orbs knock down, beams dent armor and rings push as expanding walls. |
+| Green | Major professional threshold. Resonance reinforces structural persistence, making these physically resilient juggernauts harder to disperse. Nine feet is an illustrative height. Powerful individuals can dismantle a Green quickly. |
 | Blue | Expressed projection with secondary effects: explosive orbs, burning-through beams, detonating/shearing/burning rings. Not every entity has every attack. |
-| Violet | High Genesis-expression, maege-like effects, rare knowledge and legendary threat; not just a stronger Blue. |
+| Violet | High Genesis expression and maege-like effects distinguish Violet from Blue. Knowledge is rare and the threat legendary. Specific abilities remain incompletely understood. |
+
+The [field systems workshop](../../../PROVENANCE/WORKSHOP/DOMAI_FIELD_SYSTEMS_001/ORIGINAL/02_SIGNALS_AND_COURIERS.md#why-practice-changes-by-domai-class) retires the historical hour-long Green team fight as a duration benchmark for MK163. Resilience defines the family. The [class ceiling](DOMAI.md#reformation-and-field-hazards) also permits lower families in the same domai.
 
 Broad categories are A=Red/Orange/Yellow, B=Green/Blue, C=Violet. Qualitative transition shorthand is 1,1,2,2,3 jumps across adjacent colors, not damage multipliers. There is no ordinary White eldris in the supplemental inherited palette. The White domai core is not one.
 

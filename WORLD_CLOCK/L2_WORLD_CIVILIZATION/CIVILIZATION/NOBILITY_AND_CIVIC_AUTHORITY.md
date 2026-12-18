@@ -1,3 +1,9 @@
+# White Civic Center and noble surveys
+
+The [civilian relief survey](../TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md#civilian-access-and-ownership) supplies the White Civic Center’s city view and governs access to surveys funded jointly by noble houses. See also [riders placing stakes in Red and Orange](../TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md#mounted-couriers).
+
+---
+
 # Generations and investment in Awakening · L2 Live 005
 
 [Long lives](../BIOLOGY/LONGEVITY.md) bring young adult nobles into the company of elders with centuries of experience. A relative lack of experience does not make these adults minors or inferior. Age, rank, authority and skill remain independent.

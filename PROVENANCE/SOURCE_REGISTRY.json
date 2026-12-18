@@ -762,7 +762,16 @@
       "source_map": "PROVENANCE/WORKSHOP/EQUIPMENT_ECONOMY_2026_12_06/SOURCE_MAP.json",
       "integration_report": "CHECKPOINTS/EQUIPMENT_ECONOMY_2026_12_06/INTEGRATION_REPORT.md"
     },
-    {"id": "YELLOW_CUMULATIVE_005", "baseline": "43166c6625b22873f7f8309d22c53d26a68893e4", "source_map": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/SOURCES.md", "integration_report": "CHECKPOINTS/YELLOW_CUMULATIVE_005/INTEGRATION_REPORT.md"}
+    {"id": "YELLOW_CUMULATIVE_005", "baseline": "43166c6625b22873f7f8309d22c53d26a68893e4", "source_map": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/SOURCES.md", "integration_report": "CHECKPOINTS/YELLOW_CUMULATIVE_005/INTEGRATION_REPORT.md"},
+    {
+      "id": "DOMAI_FIELD_SYSTEMS_001",
+      "scope": "Book Yellow workshop on domai field equipment, surveys and couriers",
+      "baseline": "09a3d18c820b528a25bb7935bb99568474e1475b",
+      "aera_reviewed_commit": "d4eb1809a99bb99b79e540c65ccbddf50336c505",
+      "archive_sha256": "52a80e19465845d45e5cb26cfb8395f7ba4f1fad643c2a525c6deab594cba4ad",
+      "source_map": "PROVENANCE/WORKSHOP/DOMAI_FIELD_SYSTEMS_001/SOURCES.md",
+      "integration_report": "CHECKPOINTS/DOMAI_FIELD_SYSTEMS_001/INTEGRATION_REPORT.md"
+    }
   ],
   "scoped_upstream_reviews": [
     {

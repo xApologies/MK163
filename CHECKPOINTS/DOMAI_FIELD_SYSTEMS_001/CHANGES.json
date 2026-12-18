@@ -1,0 +1,114 @@
+[
+  {
+    "path": ".gitattributes",
+    "operation": "modify",
+    "sha256": "713e9b6bbd9e827e31b65513ae8faf92666ccebb0a4d3189357ce733f7c2c9f5",
+    "before": "54c89dafcbdcd1d6154cbd6af35679f7d133c2b9ecd8dddc9012774ccc6b6b9f"
+  },
+  {
+    "path": "BOOKS/YELLOW/BOOK_MACRO_OUTLINE.md",
+    "operation": "modify",
+    "sha256": "bbc4ec792eab2217c9c4b31fcaad1fa4f14d2cb6cd2bc5e062a4e6b7a580af90",
+    "before": "063b82c92a727e97e619fca694da445909c6b762ac5ed55ba995b5139fe85a09"
+  },
+  {
+    "path": "CHECKPOINTS/DOMAI_FIELD_SYSTEMS_001/INTEGRATION_REPORT.md",
+    "operation": "add",
+    "sha256": "6377d80b06139493cac180cf2dfa29dac9706a0b6118972ec0317d5ddfa170d3"
+  },
+  {
+    "path": "PROVENANCE/SOURCES.md",
+    "operation": "modify",
+    "sha256": "ac833163d0ac643b4bfb74890d80956ee64af0a19662df49e649b10faa0650eb",
+    "before": "54f50f614249ceed75cd3e10d2c1c68b7f8d15e4f3414d87301b12fc432a0263"
+  },
+  {
+    "path": "PROVENANCE/SOURCE_REGISTRY.json",
+    "operation": "modify",
+    "sha256": "1b3b72a36f397962ebfc77fcff212932c0bb7189f0165cdd05998f1e19712fca",
+    "before": "02fe2839b8eeb650b976e20b2e24979e26ca57cae0fa5922a0f5c8abe0dc03f1"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/DOMAI_FIELD_SYSTEMS_001/ORIGINAL/01_FIELD_SYSTEMS.md",
+    "operation": "add",
+    "sha256": "c3413b6c6c00098fb3144d62cd56f68d2c3930cd2333db0cd457958b1669036d"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/DOMAI_FIELD_SYSTEMS_001/ORIGINAL/02_SIGNALS_AND_COURIERS.md",
+    "operation": "add",
+    "sha256": "cb3c45098ebb98422a225e064b4fc62de9eee804618ed6e6bb414c57b7276bf2"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/DOMAI_FIELD_SYSTEMS_001/ORIGINAL/03_SCOPE_AND_CHECKS.md",
+    "operation": "add",
+    "sha256": "baff97fc89b652d3c6613d24accc438fd8710c82d7d7b1a9dbef454d08325e71"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/DOMAI_FIELD_SYSTEMS_001/ORIGINAL/SHA256SUMS.txt",
+    "operation": "add",
+    "sha256": "d8e876e3689c63eee017e0bd384b627a08caaccb0ac76712f9950aad9baa7c9a"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/DOMAI_FIELD_SYSTEMS_001/ORIGINAL/START_HERE.md",
+    "operation": "add",
+    "sha256": "15e2f3c64420a6a5f4dcc0ea560df0ad139f5a1c008c59f8688b1f73f04eff0d"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/DOMAI_FIELD_SYSTEMS_001/SOURCES.md",
+    "operation": "add",
+    "sha256": "013ce672f66ca2221aa5d32f153c5f17e6f5744fd3548f25f1159f527a3e3a95"
+  },
+  {
+    "path": "WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+    "operation": "modify",
+    "sha256": "6e2c2c886d2b57505cb56a2b7ed8f1135564e07c2a7d0fc903a7766650b7d9f9",
+    "before": "1281c461d5f9bdbe7aa61fcbd60e146da6e47ec03e5647aa7fe39252552fff2f"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/CIVILIZATION/NOBILITY_AND_CIVIC_AUTHORITY.md",
+    "operation": "modify",
+    "sha256": "82efcf12de36a6854ff34999d0127999986b56fc9b245add30604221f30545fc",
+    "before": "4d3dcc22fe46a7edfb876390efb5097a55cddae1cca4811d5f815fedba76ab9f"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/CULTURE/AITHREN_VAELUM_ACCORD.md",
+    "operation": "modify",
+    "sha256": "872f046444142d882df7dc0521f786b6aa38dbf76b2f7ee03aedfc56858db481",
+    "before": "8dcde48f929a6c785a383a5b8962a910716c99c9d9f371a9d918669703ca11c6"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/DOMAI.md",
+    "operation": "modify",
+    "sha256": "339c64b4c3802aa1902e3a89aa4b0ea6f8eb1e5f3f1d6b8695ed6f3f4525031b",
+    "before": "22a140bea94542b673c9bd9e0d194ab645ac1b7ee8b34c54aa67eb9dc5d4597e"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/ELDRIS.md",
+    "operation": "modify",
+    "sha256": "98dea2b14afd45f1e1bd72c5b7fe3c6f6daf96d3692cde5b35b59265bbb75414",
+    "before": "618eee0f78ea9b4b02988df24d9c3d4c53d892cd3fad18a4ab4a9002266599e7"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/CROWN_MILITARY_AND_SPECIAL_PROJECTS.md",
+    "operation": "modify",
+    "sha256": "3dc199f27283f46f0290f8501eba6dca5c467d65f92fa278b733f0a24059ea2c",
+    "before": "a9654591f9d32edec730e76c6caefd52ff115d3b5948914ba93c7610fbaa4e97"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/TRAINING_AND_POSTING_005.md",
+    "operation": "modify",
+    "sha256": "cb5de85a8ea47f9fe778b10d5fe9a7dc8e23c9dcf5394eb3cf06464548c355ab",
+    "before": "bcbc1da43532b09f7ff9588e55580f5ce4c1dfc3818dd515a25b886ae8a4fece"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md",
+    "operation": "add",
+    "sha256": "5e4ace5d024ef1a7bef2796c1ee30b610d9ca47a6257d711e7ce49042b1d7bfe"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/TECHNOLOGY/MAEGE_GLASS_AND_CONSTRUCTS.md",
+    "operation": "modify",
+    "sha256": "e2fcba19e19307a18500d4217113953e05f26bdba746066c826af4286c4dadbd",
+    "before": "e34cc638ebe5b5a8643c75bbd3572e94341587d59919d947d12665bcc3858236"
+  }
+]
