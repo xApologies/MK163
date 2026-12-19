@@ -771,6 +771,15 @@
       "archive_sha256": "52a80e19465845d45e5cb26cfb8395f7ba4f1fad643c2a525c6deab594cba4ad",
       "source_map": "PROVENANCE/WORKSHOP/DOMAI_FIELD_SYSTEMS_001/SOURCES.md",
       "integration_report": "CHECKPOINTS/DOMAI_FIELD_SYSTEMS_001/INTEGRATION_REPORT.md"
+    },
+    {
+      "id": "YELLOW_CUMULATIVE_006",
+      "scope": "Book Yellow Blue · military education, ratings, Shapings and issue boundaries",
+      "baseline": "0ba4e3a9d7b8db9b0fd49341073bae584e995071",
+      "aera_reviewed_commit": "d4eb1809a99bb99b79e540c65ccbddf50336c505",
+      "archive_sha256": "cec5785707e74565f3d782d31e07c3c6eb791a9f660c6f7def5099de3e4be22a",
+      "source_map": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_006/SOURCES.md",
+      "integration_report": "CHECKPOINTS/YELLOW_CUMULATIVE_006/INTEGRATION_REPORT.md"
     }
   ],
   "scoped_upstream_reviews": [

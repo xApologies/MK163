@@ -1,3 +1,9 @@
+# Book Yellow · Workshop 006
+
+[Author evidence and pinned references](WORKSHOP/YELLOW_CUMULATIVE_006/SOURCES.md) · [Coverage and verification](../CHECKPOINTS/YELLOW_CUMULATIVE_006/INTEGRATION_REPORT.md) · [Open decisions](../CHECKPOINTS/YELLOW_CUMULATIVE_006/GAPS.md)
+
+---
+
 # Domai field systems 001
 
 [Workshop decisions and inherited references](WORKSHOP/DOMAI_FIELD_SYSTEMS_001/SOURCES.md) · [Integration and verification](../CHECKPOINTS/DOMAI_FIELD_SYSTEMS_001/INTEGRATION_REPORT.md)

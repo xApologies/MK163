@@ -1,0 +1,236 @@
+[
+  {
+    "path": ".gitattributes",
+    "operation": "modify",
+    "before": "713e9b6bbd9e827e31b65513ae8faf92666ccebb0a4d3189357ce733f7c2c9f5",
+    "sha256": "43f597c109cfeab545444e7691a99e8b1c2538108b0e908150db3280b9d5dfc5"
+  },
+  {
+    "path": "AGENTS.md",
+    "operation": "modify",
+    "before": "f9c473a7c3eb63ff0b91e3b19659a390f04f8df10b7ed5a5b096431730f36c34",
+    "sha256": "6d6a1c0f11a34f35a362feea473c01567177d7f3687fdac9701f8d332b4836d7"
+  },
+  {
+    "path": "BOOKS/YELLOW/ARCS/ARC_005/ARC.md",
+    "operation": "modify",
+    "before": "ab1c801a9786f3bfe18f547460b47d98d4e4bebaf9f0898e16e38884f0c1cad0",
+    "sha256": "1f5dbf15508afe42c5f4a5ff40dce6808854ca6697fe1851ec0d6b603b8e4c19"
+  },
+  {
+    "path": "BOOKS/YELLOW/ARCS/ARC_005/WORKSHOP_006.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "716c5f54f51638bb5abab928d7eb87bf7fdfdbca1af244fb8047e0b5e7fb1983"
+  },
+  {
+    "path": "BOOKS/YELLOW/BOOK_MACRO_OUTLINE.md",
+    "operation": "modify",
+    "before": "bbc4ec792eab2217c9c4b31fcaad1fa4f14d2cb6cd2bc5e062a4e6b7a580af90",
+    "sha256": "1b080e82d6c32ab42ec3b7ed7ac05c1eb0346b58955f3dc3333f56c5f048e182"
+  },
+  {
+    "path": "BOOKS/YELLOW/BOOK_OVERVIEW.md",
+    "operation": "modify",
+    "before": "c8e9f7011682b81913ee6ba9477439ef2969c554ebe935760c9c1bae5d9ad10f",
+    "sha256": "b2521ddc66101fcd51b8a08da23b1003307df408f5ae1c486a6c9a9e5cc6b024"
+  },
+  {
+    "path": "CHECKPOINTS/YELLOW_CUMULATIVE_006/COVERAGE.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "5952807166c7dee8ebf0866565c54e7c451ae6732d06e2b04ec8614aa83a9b57"
+  },
+  {
+    "path": "CHECKPOINTS/YELLOW_CUMULATIVE_006/GAPS.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "c28c2a9a113c4662ab1e049593faf413b5050b7976e9cd0f51e15c2b4df7fd53"
+  },
+  {
+    "path": "CHECKPOINTS/YELLOW_CUMULATIVE_006/INTEGRATION_REPORT.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "ffec12559205ce1e9f8f5b3f2205bbedaf7942741697429e23d491a283f40bdf"
+  },
+  {
+    "path": "CHECKPOINTS/YELLOW_CUMULATIVE_006/REVERSE_DIFF.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "49671079d8de66adb3c59342d69ecb1f9126b19b92ac7ed0a83017bc4446ffe7"
+  },
+  {
+    "path": "CONTINUITY/OPEN_ITEMS_003.md",
+    "operation": "modify",
+    "before": "822f93bcb7ef3019f670238eb72cd006c68cceb1181afde6e79f544dbbd735ef",
+    "sha256": "97712b8b97aad92f7438122226dd3c441c18a83c587ee1b62e3c1569ea3606f1"
+  },
+  {
+    "path": "CONTINUITY/SERIES_STATE_AND_EVENT_LEDGER.md",
+    "operation": "modify",
+    "before": "1078686f52de50d10f0e8cacbe626a521dd67eb372d745f963f1591211630f7a",
+    "sha256": "a87c763c96f7b4693c081230488f0f77d1d28189f5b4fdc0e449de45886be5b8"
+  },
+  {
+    "path": "CONTINUITY/YELLOW_BLUE_006.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "5812219e6849c8567511ca9fc7e197d8b2462daab1555019c375e99858c27270"
+  },
+  {
+    "path": "CONTINUITY/YELLOW_RED_BLUE_003.md",
+    "operation": "modify",
+    "before": "650507d39b5c78354a9fae427cabb9721e4a2504e0a98d976f3436973fcd558c",
+    "sha256": "7aa88d4e43d91ab20457551da00383c10835b7e22988a2b89db57ca5f4cd9eb0"
+  },
+  {
+    "path": "PROVENANCE/OPEN_QUESTIONS_CURRENT.md",
+    "operation": "modify",
+    "before": "68a66d7778d0b182ad8eab9d6a14e05952114e36692adf8369f93696c266f87b",
+    "sha256": "8139f29e948b64465fb7678ed7c2878e3f4c651c50891cbbf1e8211b75d58728"
+  },
+  {
+    "path": "PROVENANCE/SOURCES.md",
+    "operation": "modify",
+    "before": "ac833163d0ac643b4bfb74890d80956ee64af0a19662df49e649b10faa0650eb",
+    "sha256": "d85623f26790f7d69cb5981571334a9a5d01d07faea40a6ccb8f97d7aeeb8ed3"
+  },
+  {
+    "path": "PROVENANCE/SOURCE_REGISTRY.json",
+    "operation": "modify",
+    "before": "1b3b72a36f397962ebfc77fcff212932c0bb7189f0165cdd05998f1e19712fca",
+    "sha256": "f917df93a6042a33f8094d4315287b1b43950c784365407116b42e0a385c8f68"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_006/AUTHOR_EVIDENCE.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "ce7ebd203f80e4c7a66b1b49d9d6a54a9064ed25c0a1380ef739cfa16ac1dc07"
+  },
+  {
+    "path": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_006/SOURCES.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "691af418c61c8c6d8806342ef87df8b8c03c79b34331f95f0b54a34426ff350a"
+  },
+  {
+    "path": "README.md",
+    "operation": "modify",
+    "before": "ec59a991fc9e233c13fb85d49e4a318710c7cece1b56e5d3efaa4ba8237c4b2a",
+    "sha256": "d6d33e2af4f712ef7800e65b24901f8a570b19b170a44f946b08fe71273c4acb"
+  },
+  {
+    "path": "WORLD_CLOCK/CURRENT_MODEL_INDEX.md",
+    "operation": "modify",
+    "before": "6e2c2c886d2b57505cb56a2b7ed8f1135564e07c2a7d0fc903a7766650b7d9f9",
+    "sha256": "9deb22b98c93a35b9ca999cb74fd6363cca98542670a6c092d7b28d42095a195"
+  },
+  {
+    "path": "WORLD_CLOCK/L1_FANTASY/BINDING_CIRCLES_AND_INSTALLATION.md",
+    "operation": "modify",
+    "before": "2047d1e072c7b7fcd4f57ae682099ff677bf987e311a11f5f5f991b840c426cf",
+    "sha256": "a95dd89c0fce018099ca2f8b111f8132a12ade33c9462201c4e3a88f69f8a202"
+  },
+  {
+    "path": "WORLD_CLOCK/L1_FANTASY/GENESIS_CARDS.md",
+    "operation": "modify",
+    "before": "b479bbf1ac26d0dd3e74b5a3a6edb8c6dcfa62395ebac08eae9e6762f978e55d",
+    "sha256": "f2ea7ba4f5175e90e52e1f128817e3ab5e1abfcf6f355c68d6e83fb73461f67d"
+  },
+  {
+    "path": "WORLD_CLOCK/L1_FANTASY/MILITARY_INTERFACES_002.md",
+    "operation": "modify",
+    "before": "c6007c9677d24f1cb844183ed6eab9ce1469de034f4d5c09507779793166eb66",
+    "sha256": "a7c01da4c7314c45f6c24aa41684de2a2b72d9d3f8770c1e6b7485d1b0b5142a"
+  },
+  {
+    "path": "WORLD_CLOCK/L1_FANTASY/OPERATIONAL_DOMAINS.md",
+    "operation": "modify",
+    "before": "b0347b48ef3f18622b066dbec386a1d3733711cbcf17d3491b8c2b0b7b1c9c08",
+    "sha256": "b721aa2efa2491812584367e23934e9dc71ff1e3994dd76c994539de86f389ef"
+  },
+  {
+    "path": "WORLD_CLOCK/L1_FANTASY/RESOLUTION_AND_DECOHERENCE_003.md",
+    "operation": "modify",
+    "before": "fb81a33493b04004ba1085840ef9a849b00997404dec3b94ed361b559bea92df",
+    "sha256": "eaa0665e564e51da3a7b1b03e3ca43a3f0dd33b484c8de73c7201a496ba35d87"
+  },
+  {
+    "path": "WORLD_CLOCK/L1_FANTASY/YELLOW_SHAPINGS_006.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "6d4c72261ded6e6e558fc5af82e630aaf083484bd2121a1bb5939372f71a6e18"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/DOMAI_THEATERS_005.md",
+    "operation": "modify",
+    "before": "09747cdfd2ce76960ba42ea46447f4cf8bb793ba38321337d4af09be5c13c676",
+    "sha256": "e3ab11446476c120290b930cc609b290f5315a856c4dc9dde2d1be1665b22b54"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/CROWN_MILITARY_AND_SPECIAL_PROJECTS.md",
+    "operation": "modify",
+    "before": "3dc199f27283f46f0290f8501eba6dca5c467d65f92fa278b733f0a24059ea2c",
+    "sha256": "5974db464c6119d4637bb28770c31b63c9acd513c3a6d25aa82cdf2560e87ae2"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/ACCESSION_003.md",
+    "operation": "modify",
+    "before": "8429200f7445e1f4a2a1cab69df4adc209fb3e4839b751513db9b1a3ff8830b8",
+    "sha256": "3c34278ded81b6213c26e236b241d973ee68ee16a0a5018cc4adfcb02baf6cb3"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/BASIN_CHECKS_006.csv",
+    "operation": "add",
+    "before": null,
+    "sha256": "d9c5882705b38c2b5c93a1297d051641f4cd23a919465085270518fc4441d524"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/EQUIPMENT_002.md",
+    "operation": "modify",
+    "before": "0a4e9cc7c913f4b82d454325f53b6cb85822f3531d957511c7caa6bb836f27b0",
+    "sha256": "1111c484f17647d58f9168f8ee1cf7d5283f213afe7d96245ed0823f927c27e4"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/RANKS_002.md",
+    "operation": "modify",
+    "before": "1033a406cea920e24e805b93f8152af912e5799df802992600ed094294e4b8cc",
+    "sha256": "dd3c9200fef5070adb970d57b1faa577eca4a249fe49683cd40664fae886a38e"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/RATINGS_006.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "0a7058d52e7b9ed612f67696017e67b8245fa3f8813718a9bbcc4df6a254d5c8"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/TRAINING_006.md",
+    "operation": "add",
+    "before": null,
+    "sha256": "adb776abe6ec234bee75d0e50affd9af8a22bab4746988ca442a7c7c001c9305"
+  },
+  {
+    "path": "WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/TRAINING_AND_POSTING_005.md",
+    "operation": "modify",
+    "before": "cb5de85a8ea47f9fe778b10d5fe9a7dc8e23c9dcf5394eb3cf06464548c355ab",
+    "sha256": "15301595fee9eb188565e87020e0a545ab6148acab26fc59399390068b7b467c"
+  },
+  {
+    "path": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_RECRUITMENT_002.md",
+    "operation": "modify",
+    "before": "86aec3da65c95c6b5eb668bd0b56cfcf2c67a32ee8e0db51969afd6510142ce9",
+    "sha256": "88ca2034c357fccf279f4dd4df342d7c2a818d7a4be242a2eb59c0336b014fc2"
+  },
+  {
+    "path": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/KAIRA_TRAINING_003.md",
+    "operation": "modify",
+    "before": "c6cb3f8f0a6479ed74a4858b9ffa3013ca86ca9d2e97c75fec2bbd1d7e8f81ec",
+    "sha256": "b6392b307588a328a45b350e44e54a5650f2d1cfd2db543d33b14ab5e459d702"
+  },
+  {
+    "path": "WORLD_CLOCK/L3_CHARACTERS_EVENTS/EVENTS/SIX_BLACK_BONDS.md",
+    "operation": "modify",
+    "before": "5160da6909ce24095c148381722f8ba427b670d08d0d2dad84cae633de6929b3",
+    "sha256": "315bd13321d01d2ad75020ffbaadbbe9160a20caaf7a13a617c6f910865d0053"
+  }
+]

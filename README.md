@@ -1,6 +1,6 @@
-# Book Yellow · Workshop 005 · 18 December 2026
+# Book Yellow · Blue Arc · Workshop 006
 
-**Resume Blue Arc.** Kaira has graduated. She raises the military booth encounter at the King’s raeon game and receives a senior endorsement. She joins the regular ELDRIS/domai forces as an Orange enlisted Support Specialist. Her three bonded companions enlist individually at Orange. Nyx accompanies her as her mount.
+**Resume Blue with the [nine military ratings](WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/RATINGS_006.md).** After graduation Kaira raises the military booth encounter at the King’s raeon game. A senior officer endorses her for regular ELDRIS/domai service. Kaira, the Black Sprite, the Black Dragon and the Black Vaelith enter individually at Orange (E2). All four occupational assignments remain OPEN. Nyx accompanies Kaira as her mount.
 
 | Arc | Current decision |
 | --- | --- |
@@ -8,21 +8,23 @@
 | Orange | Domain 1 to 27. Fourteen political participants plus six chromatic delegations. Eight formal days, recreational weeks, World Tree Dragons disclose the egg, pirate engagement and homecoming. |
 | Yellow | The envoy travels to Red. Nyx stays at the palace. Preserve the faction war outcome and closing bond with the unhatched Black Dragon. |
 | Green | Second Intermediate program at Blackstone in Transduction with Dimensional Geometry. Three semesters of 4, 4 and 3 courses. Interest at the mid-III fair. Graduation closes Green. |
-| Blue | Formal recruitment, citizenship, royal unity order, conditional Chirality training and common basic training. Kaira receives Genesis Cards, wands, sword and shield. |
+| Blue | Formal recruitment, citizenship for the three companions, royal unity order and conditional Chirality waiver. Training runs 12 weeks of conventional basic, 16 of specialist instruction and 12 of operational readiness. |
 | Violet | Command assignment follows training. Multiple domai in the theater culminate in a merged engagement. |
 | White | Commendations and recruitment into Crown Special Projects. |
 
-**Open for Blue.** Account for the Dragon’s development before service. Select training details, equipment functions and posting. Keep first operational domai entry at Blue’s close pending review of the proposed break after training. The placement of assignment relative to first entry remains open. Network System (Distribute) remains assigned to this book without an introduction arc.
+**Open for Blue.** Define qualifications and accessible Resolution techniques before choosing the four ratings, billet and school arrangements. Account for the Dragon’s development before service. Kaira’s eventual issue includes Genesis Cards, wands, a sword and a shield. Functions and distribution timing remain open. Keep first operational domai entry at Blue’s close pending review of an earlier break after training. Posting follows training, with its placement relative to first entry open. Network System (Distribute) stays in Book Yellow with no introduction arc selected.
 
 [Red](BOOKS/YELLOW/ARCS/ARC_001/ARC.md) · [Orange](BOOKS/YELLOW/ARCS/ARC_002/ARC.md) · [Yellow](BOOKS/YELLOW/ARCS/ARC_003/ARC.md) · [Green](BOOKS/YELLOW/ARCS/ARC_004/ARC.md) · [Blue](BOOKS/YELLOW/ARCS/ARC_005/ARC.md) · [Violet](BOOKS/YELLOW/ARCS/ARC_006/ARC.md) · [White](BOOKS/YELLOW/ARCS/ARC_007/ARC.md)
 
-[Training and assignment](WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/TRAINING_AND_POSTING_005.md) · [Maps](WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/DOMAI_THEATERS_005.md) · [Evidence](PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/SOURCES.md) · [Audit](CHECKPOINTS/YELLOW_CUMULATIVE_005/INTEGRATION_REPORT.md)
+[Issue and posting](WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/TRAINING_AND_POSTING_005.md) · [Maps](WORLD_CLOCK/L2_WORLD_CIVILIZATION/GEOGRAPHY/DOMAI_THEATERS_005.md) · [005 evidence](PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/SOURCES.md) · [005 audit](CHECKPOINTS/YELLOW_CUMULATIVE_005/INTEGRATION_REPORT.md)
+
+[40-week training](WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/TRAINING_006.md) · [Shaping access](WORLD_CLOCK/L1_FANTASY/YELLOW_SHAPINGS_006.md) · [Basin checks](WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/BASIN_CHECKS_006.csv) · [Blue continuity](CONTINUITY/YELLOW_BLUE_006.md) · [006 decisions](PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_006/AUTHOR_EVIDENCE.md) · [Integration report](CHECKPOINTS/YELLOW_CUMULATIVE_006/INTEGRATION_REPORT.md)
 
 ---
 
 ## Earlier checkpoints
 
-The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+Workshop 006 governs Blue training and ratings. Workshop 005 continues to govern the other Book Yellow decisions in its scope. Other records and original evidence retain their own scope.
 
 # Book Orange · macroscopic outline complete · Closeout 003
 

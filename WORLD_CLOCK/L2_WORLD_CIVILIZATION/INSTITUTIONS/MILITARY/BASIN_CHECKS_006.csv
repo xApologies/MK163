@@ -1,0 +1,12 @@
+Shapings,Basins by operation,Source status,Overlap,Free,Disjoint only
+Genesis Shield / Genesis Beam,Orange;Yellow;Green;Blue / Yellow;Green,Locked / Locked,Green;Yellow,Red;Violet,no
+Genesis Dome / Genesis Beam,Yellow;Green;Blue;Violet / Yellow;Green,Proposed basins / Locked,Green;Yellow,Orange;Red,no
+Genesis Plane / Genesis Beam,Green;Blue / Yellow;Green,Proposed basins / Locked,Green,Orange;Red;Violet,no
+Genesis Shield / Directed Decoherence,Orange;Yellow;Green;Blue / Red;Violet,Locked / Proposed basins,none,none,yes
+Genesis Dome / Genesis Burst,Yellow;Green;Blue;Violet / Red;Orange,Proposed basins / Proposed basins,none,none,yes
+Genesis Plane / Genesis Burst,Green;Blue / Red;Orange,Proposed basins / Proposed basins,none,Violet;Yellow,yes
+Genesis Beam / Genesis Shard,Yellow;Green / Red;Blue;Violet,Locked / Proposed basins,none,Orange,yes
+Summon Fire Primordial — melee / Summon Ice Primordial — melee / Genesis Beam,Red;Orange / Blue;Violet / Yellow;Green,Proposed basins / Proposed basins / Locked,none,none,yes
+Earth Manipulation / Crystal Manipulation,Orange;Green / Yellow;Violet,Proposed basins / Proposed basins,none,Blue;Red,yes
+Resonance / Genesis Impact Distribution,Red;Orange;Yellow;Green;Violet / Red;Green;Blue;Violet,Proposed basins / Proposed basins,Green;Red;Violet,none,no
+Resonance,Red;Orange;Yellow;Green;Violet,Proposed basins,none,Blue,yes

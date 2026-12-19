@@ -1,0 +1,4 @@
+# Resume Book Yellow · Blue
+Graduation → King’s game → regular accession → 12 weeks basic → 16 weeks occupational training → 12 weeks operational readiness. Forty training weeks. No absolute dates. Retain 005’s first operational entry endpoint until the proposed earlier cut is decided. The companion group’s royal unity order remains active. Training arrangements are open.
+
+Resolve the nine ratings’ specific qualifications, accessible Resolution repertoire and occupational issue before assigning the four students. Decide billet, housing, training pathway, royal waiver instruction and posting. Keep the prior Dragon development gap visible. No Response Force commitment. Do not convert Registry labels into military ratings. Stage I teaches sword and shield. Stage II begins magical operation. Retain equipment categories without fixing distribution day.

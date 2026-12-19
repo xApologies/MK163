@@ -41,7 +41,7 @@ Only the 33 circles have the stated command key. The six crosses have no assigne
 - Keep political Domain numbers, military command markers and domai classes separate. The color layer leaves political borders, military ranks, districts and dungeon classes unchanged. Book White’s coalition theaters and Book Blue’s pirate territories retain their own numbering.
 - Use [domai record](../ENVIRONMENT/DOMAI.md) for individual domai sizes, eligible ELDRIS families and Crown response. A regional tendency alone determines neither the specific encounter nor the responding force.
 - The old [Domai Theater Example(3).PNG](../../../PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/ORIGINAL/Domai%20Theater%20Example%283%29.PNG) illustrates how to read regional color. Its five theaters, names, routes, intensity scale, settlement radii and suppression rules carry no authority here. Version 4 replaces earlier color treatments for this purpose.
-- After basic training, Kaira receives a command assignment for theater operations. The royal order keeping the group together still applies. The command number, posting, unit name, strength, theater limits and first encounter remain open. The maps do not settle where Blue ends and Violet begins.
+- After the [three-stage training sequence](../INSTITUTIONS/MILITARY/TRAINING_006.md), Kaira receives a command assignment for theater operations. The royal order keeping the group together still applies. The command number, posting, unit name, strength, theater limits and first encounter remain open. The maps do not settle where Blue ends and Violet begins.
 
 ## Map files
 

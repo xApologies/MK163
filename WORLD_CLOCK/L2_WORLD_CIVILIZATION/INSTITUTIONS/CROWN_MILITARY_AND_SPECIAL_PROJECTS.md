@@ -1,14 +1,19 @@
 # Domain 1 · Regular service in Book Yellow
 
-The kingdom maintains conventional forces, protective guards and regular ELDRIS/domai forces. Kaira joins the third. At the mid-Semester III fair she only hears the pitch. After graduation she raises it at the King’s raeon game. A senior military figure endorses her and formal recruitment opens Blue. A general is possible. The individual and exact rank are open.
+The kingdom maintains conventional forces, protective guards and regular ELDRIS/domai forces. Kaira joins the third. At the mid-Semester III fair she only hears the pitch. After graduation she raises it at the King’s raeon game. A senior officer endorses her and formal recruitment opens Blue. A general is possible. The individual and exact rank are open.
 
 | Question | Current record |
 | --- | --- |
-| Who joins and at what grade? | [Accession and roles](MILITARY/ACCESSION_003.md) · [Insignia](MILITARY/RANKS_002.md) |
+| Who joins and at what grade? | [Four Orange entrants](MILITARY/ACCESSION_003.md) · [Insignia](MILITARY/RANKS_002.md) |
+| What can they specialize in? | [Nine ratings](MILITARY/RATINGS_006.md) · [Shaping access](../../L1_FANTASY/YELLOW_SHAPINGS_006.md) · [Basin checks](MILITARY/BASIN_CHECKS_006.csv) |
 | What did the King authorize? | [Chirality waiver](MILITARY/CHIRALITY_WAIVER_003.md) · [Citizenship](../CULTURE/SERVICE_CITIZENSHIP_003.md) |
 | What does a recruit carry? | [Standard equipment](MILITARY/EQUIPMENT_002.md) · [Massive weapons](../MASSIVE_WEAPON_STORAGE_002.md) · [Interface limits](../../L1_FANTASY/MILITARY_INTERFACES_002.md) |
-| Where does training lead? | [Issue, training and posting](MILITARY/TRAINING_AND_POSTING_005.md) · [Regional maps](../GEOGRAPHY/DOMAI_THEATERS_005.md) |
+| Where does training lead? | [40 instructional weeks](MILITARY/TRAINING_006.md) · [Issue and posting](MILITARY/TRAINING_AND_POSTING_005.md) · [Regional maps](../GEOGRAPHY/DOMAI_THEATERS_005.md) |
 | How do groups signal and receive orders? | [Six declarations](../TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md#military-declarations) · [Mounted courier service](../TECHNOLOGY/DOMAI_FIELD_SYSTEMS.md#mounted-couriers) |
+
+The four individual occupational choices remain OPEN. All four train with Red recruits for 12 weeks without magical instruction. Specialist school introduces occupational magic over 16 weeks, followed by 12 weeks of formation readiness. The operational unity order stands. Specialist-school placement is undecided.
+
+The [transport decision](../../../PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_006/AUTHOR_EVIDENCE.md) allows three types of flying mounts for civilian travel and dispatch, including private noble travel. The existing courier rule governs delivery and return of replies. Thornwing remains the selected military courier mount. No flying mount receives a combat assignment. Species details remain with the separate mount work.
 
 Earlier Green recruitment and an identified general are superseded. Crown Special Projects recruitment remains in White. Preserve the following book’s independent Crown Intelligence role.
 

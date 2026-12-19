@@ -264,3 +264,7 @@ PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_005/PARENT_004/** -text -whitespace
 
 # Preserve the original Domai field systems handoff and its checksum file.
 PROVENANCE/WORKSHOP/DOMAI_FIELD_SYSTEMS_001/ORIGINAL/** -text
+
+# Keep Book Yellow 006 basin data and the integration manifest reproducible.
+WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/BASIN_CHECKS_006.csv text eol=lf
+CHECKPOINTS/YELLOW_CUMULATIVE_006/CHANGES.json text eol=lf

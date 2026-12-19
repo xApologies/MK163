@@ -1,6 +1,10 @@
-# Book Yellow · Workshop 005 · 18 December 2026
+# Book Yellow · Blue workshop 006
 
-**Open for Blue.** Account for the Dragon’s development before service. Select training details, equipment functions and posting. Keep first operational domai entry at Blue’s close pending review of the proposed break after training. The placement of assignment relative to first entry remains open. Network System (Distribute) remains assigned to this book without an introduction arc.
+**Resume with the [nine ratings](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/RATINGS_006.md).** Define their qualifications, the accessible Resolution repertoire and occupational equipment. Personal assignments remain OPEN for Kaira and each of her three bonded companions. The Response Force billet, schools, classes, housing, the unity order’s application during school, transfers, Kaira’s officer path and the specialized training required by her conditional waiver await decisions.
+
+The [40 instructional weeks](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/TRAINING_006.md) are fixed. Exact dates, phase lengths, detailed syllabus, liberty hours, distribution of kit, wand functions, qualification tests and operational certification remain open. Preserve the Dragon’s development gap between the egg bond and enlistment. Decide how a proposed directional Genesis Plane would work and whether a Coherence Ring could restore an ELDRIS. No automatic ally filter is assumed.
+
+Retain first operational domai entry at Blue’s close while reviewing the proposed cut after training. Posting follows training. Its position relative to first entry and the arc break remains open. Network System (Distribute) remains assigned to Book Yellow with no introduction arc. [Gaps and decisions](../CHECKPOINTS/YELLOW_CUMULATIVE_006/GAPS.md)
 
 The command number, crossed markers, theater boundaries and “battalion” terminology remain undecided. [Blue](../BOOKS/YELLOW/ARCS/ARC_005/ARC.md)
 
@@ -8,7 +12,7 @@ The command number, crossed markers, theater boundaries and “battalion” term
 
 ## Earlier checkpoints
 
-The dated guidance above takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
+Workshop 006 takes precedence for Book Yellow in the stated scope. Other records and original evidence retain their own scope.
 
 # Book Orange · macro closeout 003 · retained OPEN items
 

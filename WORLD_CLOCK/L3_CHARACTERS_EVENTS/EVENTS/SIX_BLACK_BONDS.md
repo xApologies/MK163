@@ -2,7 +2,7 @@
 
 [Dragon bond and independent agency](YELLOW_BONDS_001.md) · [Recruiters’ knowledge](KAIRA_RECRUITMENT_002.md) · [Training and instruction](KAIRA_TRAINING_003.md) · [Shaping examples and limits](../../L1_FANTASY/RESOLUTION_AND_DECOHERENCE_003.md)
 
-Kaira bonds with the unhatched Black Dragon at the end of Yellow Arc. Service and instruction in Blue require intervening development. Hatching and maturation remain open. The existing six-bond order stands. Nyx remains her mount. For the prior [Accord examination](KAIRA_ORANGE_GREEN_CERTIFICATIONS.md), Kaira’s Blue Support 77/91 and Blue Helkir 76/91 include the bonds’ contributions. The Black Sprite and Black Vaelith performed the healing. The military recognizes four separate service members and assigns the Black Vaelith the Healer role.
+Kaira bonds with the unhatched Black Dragon at the end of Yellow Arc. Service and instruction in Blue require intervening development. Hatching and maturation remain open. The existing six-bond order stands. Nyx remains her mount. For the prior [Accord examination](KAIRA_ORANGE_GREEN_CERTIFICATIONS.md), Kaira’s Blue Support 77/91 and Blue Helkir 76/91 include the bonds’ contributions. The Black Sprite and Black Vaelith performed the healing. The military recognizes [four separate Orange (E2) service members](../../L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/ACCESSION_003.md). The Black Vaelith’s healing aptitude establishes no Helkir assignment. Each entrant’s military rating remains OPEN.
 
 ---
 
