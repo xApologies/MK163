@@ -2,6 +2,19 @@
 
 **Conceive → Shape → Hold → Resolve → Manifest → Release** remains the six-stage lifecycle. A Shaping is the realized operation; native expression, installed conventional Binding and ordinary Genesis Card are distinct personal interfaces. Prepared geometry assists without removing concept, control, loading, timing, conscious execution, fatigue or responsibility. No universal spell catalog is renamed or imported. [Proposed SHAPINGS organization](../../CHECKPOINTS/DIPLOMATIC_POUCH_015/SHAPINGS_MIGRATION_PLAN.md) remains a plan awaiting authorization. Stored diamond energy changes the extraction-fatigue source, not this lifecycle or manifold knowledge requirement.
 
+## Scaffold and realization
+
+1. **Conceive.** Specify the intended phenomenon. The practitioner remains responsible for the concept even with a prepared interface.
+2. **Shape.** Construct the ordinarily invisible manifold in the practitioner’s Genesis Field. Internal describes its anchor. It has no anatomical counterpart and may extend outside the body. The visible phenomenon comes later. An installed Binding can deploy a compact scaffold and lock it into the required form, like an expanding spiky sphere.
+3. **Hold.** Preserve the topology. A Binding can automate Shape and Hold. Acquiring the Binding is a separate process.
+4. **Resolve.** Load and organize energy from the appropriate basins in the held manifold. Capacity, distribution and throughput still matter.
+5. **Manifest.** Consciously collapse the organized energy into the intended phenomenon. Effervescence’s visible branches belong to this realized effect. They do not reveal the scaffold.
+6. **Release.** Complete realization and disengage the appropriate constraints. The scaffold may remain available for another load.
+
+A discrete cast spends a finite allocation. Repetitive casting reloads a retained scaffold for successive realizations. Channeling continues supplying an effect already realized, as in Chromatic Tempest, CSR Flight, Genesis Flight or Gravity Flight. Several manifolds may coexist within the practitioner’s capacity. [Fatigue and active basin rules](FATIGUE_AND_CROSS_INTERFACE_CONCURRENCY.md) still apply. No universal count follows. Temporary Transduction Systems retain their external Card-relative geometry.
+
+[Resolution](RESOLUTION_DEVELOPMENT.md) realizes extraordinary phenomena beyond the geometry of ordinary Genesis Expression. It remains a discipline within the six stages. The same six basins underlie Transduction. Neon violet, a full spectrum or another visible property cannot determine basin composition. [Authority and source comparison](../../PROVENANCE/WORKSHOP/RESOLUTION_WORKSHOP/SOURCES.md)
+
 Pouch 015 · 2026-11-10. [Authority crosswalk and supersessions](../../CHECKPOINTS/DIPLOMATIC_POUCH_015/REVERSE_DIFF.md). Source: [Exact supplied evidence](../../PROVENANCE/WORKSHOP/DIPLOMATIC_POUCH_015_2026_11_10/015/CANON/SHAPINGS_CARDS_BINDINGS.md).
 
 ## Earlier record · preserved verbatim

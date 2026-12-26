@@ -24,7 +24,7 @@ More suitably distributed observations improve fidelity and accuracy. A fourth w
 
 ## Maege Glass relief maps
 
-The array observes both physical landscape and energy structures. Within reception range, a compatible retail maege glass tablet reads the field automatically. [ER foam](../../L1_FANTASY/ER_FOAM_PROJECTION.md) raises a physical relief of terrain and gradients with moving signature markers. A portable tablet shows a local view with relative direction and distance. A four-by-six-foot command table can show the wider area. The survey leaves ordinary eyesight subject to the projection horizon. Leaving reception range cuts off the live feed.
+The array observes both physical landscape and energy structures. Within reception range, a compatible retail maege glass tablet reads the field automatically. [ER foam](../../L1_FANTASY/ER_FOAM_PROJECTION.md) raises a physical relief of terrain and gradients with moving signature markers. A portable tablet shows a local view with relative direction and distance. A four-by-six-foot command table can show the wider area. The survey leaves ordinary eyesight subject to the [70 m visual radius and progressive blur](../ENVIRONMENT/DOMAI.md#perception-and-travel). A relief marker supplies no targeting lock. The 140 m visual diameter sets no stabilization, survey, reception or Shaping range. Leaving reception range cuts off the live feed.
 
 | Observed source | Moving marker |
 |---|---|

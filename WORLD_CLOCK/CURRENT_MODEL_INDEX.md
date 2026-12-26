@@ -12,6 +12,8 @@
 | Violet | Command assignment follows training. Multiple domai in the theater culminate in a merged engagement. |
 | White | Commendations and recruitment into Crown Special Projects. |
 
+**Resolution workshop.** Review the [seven military applications](L1_FANTASY/RESOLUTION_DEVELOPMENT.md#military-shortlist) against [field priorities](L1_FANTASY/YELLOW_SHAPINGS_006.md#field-selection) and the [six-stage lifecycle](L1_FANTASY/TRANSDUCTION_LIFECYCLE.md#scaffold-and-realization). The shortlist leaves qualifications and individual access open. [Collection VII](L1_FANTASY/RESOLUTION_DEVELOPMENT.md#collection-vii--pending-individual-approval) awaits author review. [Workshop audit](../CHECKPOINTS/RESOLUTION_WORKSHOP/INTEGRATION_REPORT.md)
+
 **Open for Blue.** Define qualifications and accessible Resolution techniques before choosing the four ratings, billet and school arrangements. Account for the Dragon’s development before service. Kaira’s eventual issue includes Genesis Cards, wands, a sword and a shield. Functions and distribution timing remain open. Keep first operational domai entry at Blue’s close pending review of an earlier break after training. Posting follows training, with its placement relative to first entry open. Network System (Distribute) stays in Book Yellow with no introduction arc selected.
 
 [Red](../BOOKS/YELLOW/ARCS/ARC_001/ARC.md) · [Orange](../BOOKS/YELLOW/ARCS/ARC_002/ARC.md) · [Yellow](../BOOKS/YELLOW/ARCS/ARC_003/ARC.md) · [Green](../BOOKS/YELLOW/ARCS/ARC_004/ARC.md) · [Blue](../BOOKS/YELLOW/ARCS/ARC_005/ARC.md) · [Violet](../BOOKS/YELLOW/ARCS/ARC_006/ARC.md) · [White](../BOOKS/YELLOW/ARCS/ARC_007/ARC.md)

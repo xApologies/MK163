@@ -1,6 +1,10 @@
 # Shaping references and limits
 Green Resolution realizes admissible possibilities. It is distinct from generic energy projection and from Resolve in the six-stage lifecycle. The Sprite’s unusual repertoire gives the story room for high-fantasy effects alongside dimensional and elemental disciplines. Elemental Transduction remains Yellow/Primordial. The AERA r10 register has 94 named Resolution entries and 93 functions because Motes and Swarm share a function.
 
+## Current development
+
+Use the [Resolution register](RESOLUTION_DEVELOPMENT.md) for the military shortlist, retained concepts and unreviewed proposals. The [lifecycle](TRANSDUCTION_LIFECYCLE.md#scaffold-and-realization) distinguishes Resolve from the discipline. Dreamfire interacts with compatible active manifolds. Genesis Drain extracts energy from them. Decoherence destabilizes structure. Dissolution progressively disassembles it in the offensive application. These mechanisms remain distinct. The table below retains inherited examples regardless of field selection.
+
 ## Catalogue examples, not a proficiency checklist
 | Shaping | Rank | Function |
 |---|---|---|

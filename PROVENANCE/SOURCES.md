@@ -1,3 +1,9 @@
+# Resolution and military Shapings
+
+[Sources and pinned AERA comparison](WORKSHOP/RESOLUTION_WORKSHOP/SOURCES.md) · [Integration and coverage](../CHECKPOINTS/RESOLUTION_WORKSHOP/INTEGRATION_REPORT.md)
+
+---
+
 # Book Yellow · Workshop 006
 
 [Author evidence and pinned references](WORKSHOP/YELLOW_CUMULATIVE_006/SOURCES.md) · [Coverage and verification](../CHECKPOINTS/YELLOW_CUMULATIVE_006/INTEGRATION_REPORT.md) · [Open decisions](../CHECKPOINTS/YELLOW_CUMULATIVE_006/GAPS.md)

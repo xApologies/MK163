@@ -4,6 +4,9 @@ Detailed current records follow. Do not substitute the old LIVE_MODEL_001 summar
 
 - [Six foundational basins and the seventh White superposition](CHROMATIC_DOMAIN_STRUCTURE.md)
 - [Neon configuration and material Starscape realization](NEON_AND_STARSCAPE_EQUILIBRIUM.md)
+- [Resolution foundations, military shortlist and development register](RESOLUTION_DEVELOPMENT.md)
+- [Book Yellow field selection and applications](YELLOW_SHAPINGS_006.md#field-selection)
+
 - [The universal six-stage Transduction lifecycle](TRANSDUCTION_LIFECYCLE.md)
 - [Six operational domains — not colors, professions, or lifecycle stages](OPERATIONAL_DOMAINS.md)
 - [Native Genesis — direct manifold construction](NATIVE_GENESIS.md)

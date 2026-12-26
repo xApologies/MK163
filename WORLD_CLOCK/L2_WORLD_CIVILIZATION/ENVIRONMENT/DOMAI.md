@@ -6,7 +6,7 @@ Military commands help stabilize the nearby Genesis Field and reduce domai forma
 
 From outside a domai, the hemisphere shows a blurred projection of its interior with no apparent depth. A tree just inside the boundary and one deep in the forest can appear side by side on the same curved surface. The view resembles frosted glass. The comparison describes the appearance only.
 
-Inside, a traveler can judge depth nearby. Distant features blur into a nearly two-dimensional horizon. As the traveler advances, the landscape seems to unfurl and overlapping features resolve at different distances. The horizon has no fixed sight radius.
+Inside a domai, the **visual radius is 70 m** around the observer, giving a **140 m diameter**. A traveler can judge depth nearby. Beyond that radius the view progressively blurs toward a nearly two-dimensional projection. As the traveler advances, the landscape seems to unfurl and overlapping features resolve at different distances. This supersedes the earlier unset sight radius only. The land retains its depth. Class dimensions and the non-isometric travel model stand. Neither sight nor a survey establishes a [Shaping range](../../L1_FANTASY/YELLOW_SHAPINGS_006.md#trajectory-and-transfer). Use metric units for future range decisions.
 
 Distance can also change underfoot. A forward step can carry a traveler farther than intended. A two-foot sidestep can leave someone four feet from a companion. Small deviations can split a party before the travelers notice. The [working factor of 1.7](#mk163-selected-working-sizes) relates interior and exterior radii. Neither the factor nor the examples supply a conversion for individual steps.
 

@@ -1,5 +1,7 @@
 # Book Yellow · Blue workshop 006
 
+[Resolution workshop](../WORLD_CLOCK/L1_FANTASY/RESOLUTION_DEVELOPMENT.md) selects seven applications for development. Review Threads, Nebula, Pulse, rotating planes, the status of Ice Beam and Dimensional Plane, access, rankings, recipes, exact metric ranges and offensive Dissolution outcomes separately. Collection VII awaits individual approval. [Evidence limits and overlap questions](../CHECKPOINTS/RESOLUTION_WORKSHOP/OMISSIONS.md)
+
 **Resume with the [nine ratings](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/RATINGS_006.md).** Define their qualifications, the accessible Resolution repertoire and occupational equipment. Personal assignments remain OPEN for Kaira and each of her three bonded companions. The Response Force billet, schools, classes, housing, the unity order’s application during school, transfers, Kaira’s officer path and the specialized training required by her conditional waiver await decisions.
 
 The [40 instructional weeks](../WORLD_CLOCK/L2_WORLD_CIVILIZATION/INSTITUTIONS/MILITARY/TRAINING_006.md) are fixed. Exact dates, phase lengths, detailed syllabus, liberty hours, distribution of kit, wand functions, qualification tests and operational certification remain open. Preserve the Dragon’s development gap between the egg bond and enlistment. Decide how a proposed directional Genesis Plane would work and whether a Coherence Ring could restore an ELDRIS. No automatic ally filter is assumed.

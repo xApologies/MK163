@@ -780,6 +780,15 @@
       "archive_sha256": "cec5785707e74565f3d782d31e07c3c6eb791a9f660c6f7def5099de3e4be22a",
       "source_map": "PROVENANCE/WORKSHOP/YELLOW_CUMULATIVE_006/SOURCES.md",
       "integration_report": "CHECKPOINTS/YELLOW_CUMULATIVE_006/INTEGRATION_REPORT.md"
+    },
+    {
+      "id": "RESOLUTION_WORKSHOP",
+      "scope": "Resolution, Transduction lifecycle, military Shapings and domai perception",
+      "baseline": "757ce9ecb87cc4552bae78d99dd6109ca4d544c3",
+      "aera_reviewed_commit": "d4eb1809a99bb99b79e540c65ccbddf50336c505",
+      "archive_sha256": "9077d179ef497bd9d0fdaf4ec1393c8cd1b7a8e3cddffda938b471993ddfb14f",
+      "source_map": "PROVENANCE/WORKSHOP/RESOLUTION_WORKSHOP/SOURCES.md",
+      "integration_report": "CHECKPOINTS/RESOLUTION_WORKSHOP/INTEGRATION_REPORT.md"
     }
   ],
   "scoped_upstream_reviews": [

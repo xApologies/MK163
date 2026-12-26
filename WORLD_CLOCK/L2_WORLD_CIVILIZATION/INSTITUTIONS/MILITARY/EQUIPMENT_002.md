@@ -12,6 +12,8 @@ Select complementary Cards whose active basin requirements do not overlap. Check
 
 The [eleven compatibility cases](BASIN_CHECKS_006.csv) identify locked and proposed recipes separately. A standard active Genesis Shield excludes Genesis Beam even through a wand. A carried backup can be useful after release. A compatible basin set alone cannot establish practical concurrency. See [Shaping and loadout limits](../../../L1_FANTASY/YELLOW_SHAPINGS_006.md#loadouts).
 
+For regular ELDRIS combat apply the [field priorities](../../../L1_FANTASY/YELLOW_SHAPINGS_006.md#field-selection). The earlier fireball example below illustrates equipment options. It creates no regular Fire selection. The Fire and Ice summons in the [basin table](BASIN_CHECKS_006.csv) illustrate compatibility alone.
+
 ## Illustrative configurations
 - Earlier Red example: sword, shield, standard wand set and one or two Cards. The earlier “fireball” example could mean Fire Orb or Fire Projectile. Genesis Beam was also a candidate Card function. No recipe or compatibility between these examples is asserted.
 - Summoner: maintain one or two summoned entities through Summon Shapings. The Genesis Beam wand supplies precision. A second wand projects a charged Genesis orb for area detonation on impact, described in [006 as a Genesis Projectile](../../../L1_FANTASY/YELLOW_SHAPINGS_006.md#book-yellow-usage). The soldier can stand back while maintaining summons. This uses an existing catalogue identity. The Beam may be a Card in one kit and a wand function in another.

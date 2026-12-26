@@ -48,4 +48,6 @@ Endorser’s identity and exact rank, other guests, preferred duty station as a 
 
 ## Status
 
+Use the [Resolution shortlist](../../../../WORLD_CLOCK/L1_FANTASY/RESOLUTION_DEVELOPMENT.md#military-shortlist) to review specialist options. The [field priorities](../../../../WORLD_CLOCK/L1_FANTASY/YELLOW_SHAPINGS_006.md#field-selection) give no recruit an occupation, issue item, personal mastery or new scene. Keep the [domai visual radius](../../../../WORLD_CLOCK/L2_WORLD_CIVILIZATION/ENVIRONMENT/DOMAI.md#perception-and-travel) separate from Shaping range.
+
 Active workshop. Next define the nine ratings’ qualifications, accessible Resolution repertoire and issue before selecting occupations or posting. Network System (Distribute) retains its Book Yellow allocation with introduction arc OPEN. [006 decisions](../../../../CHECKPOINTS/YELLOW_CUMULATIVE_006/REVERSE_DIFF.md) · [005 baseline](../../../../CHECKPOINTS/YELLOW_CUMULATIVE_005/REVERSE_DIFF.md)

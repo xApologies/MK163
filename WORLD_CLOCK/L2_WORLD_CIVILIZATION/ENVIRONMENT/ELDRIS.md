@@ -21,6 +21,8 @@ Its substance is energy-mass closure rather than ordinary flesh; it can hit, cla
 
 The [field systems workshop](../../../PROVENANCE/WORKSHOP/DOMAI_FIELD_SYSTEMS_001/ORIGINAL/02_SIGNALS_AND_COURIERS.md#why-practice-changes-by-domai-class) retires the historical hour-long Green team fight as a duration benchmark for MK163. Resilience defines the family. The [class ceiling](DOMAI.md#reformation-and-field-hazards) also permits lower families in the same domai.
 
+Orange ELDRIS establish a precedent for energy intrusion on contact. This behavior alone gives no human operator the same ability. See [military applications and exclusions](../../L1_FANTASY/YELLOW_SHAPINGS_006.md#field-selection) and the [Resolution register](../../L1_FANTASY/RESOLUTION_DEVELOPMENT.md) for the separate development decisions.
+
 Broad categories are A=Red/Orange/Yellow, B=Green/Blue, C=Violet. Qualitative transition shorthand is 1,1,2,2,3 jumps across adjacent colors, not damage multipliers. There is no ordinary White eldris in the supplemental inherited palette. The White domai core is not one.
 
 Source S3/closed-manifold wording is structural intuition, not a newly proved closure operator. Distorted antlers/horns/limbs and half-formed silhouettes are possible while physical persistence remains real. Eldris are environmental pressure, not morally evil organizations. They form in dungeons **and** suitable Wilds/storm collapse; only dungeon-born compatible strata impose the discussed stratum confinement.

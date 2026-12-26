@@ -13,6 +13,12 @@ Numbers indicate discussion order only. No abbreviation, standardized military c
 | 08 | Augmenter | Highly mobile melee combat. Close distance rapidly through maintained personal augmentation, running, jumping and striking with massive weapons. |
 | 09 | Resolution | Specialized manifestations beyond the conventional toolkit. Develop the military-accessible repertoire separately. |
 
+## Applying the ratings
+
+[Field selection](../../../L1_FANTASY/YELLOW_SHAPINGS_006.md#field-selection) guides Direct Expression and Battlefield Control. Area release stays within Direct Expression. Protection’s proposed directional Plane and an offensive moving edge have different purposes. Engineer manipulation and Summoner inventories remain valid outside the regular elemental attack list.
+
+For Resolution, begin with the [seven shortlisted applications](../../../L1_FANTASY/RESOLUTION_DEVELOPMENT.md#military-shortlist). A moving Augmenter could center an Orbit. This possibility confers no qualification or new rating. Threads and Nebula remain tentative. Keep each recruit’s profession, human accessibility, classroom availability and equipment issue OPEN.
+
 ## Correct the personnel ledger
 The Accord Registry and dungeon community own Offensive Specialist, Support Specialist, Guardian and Helkir as grouping categories. Helkir is also retained as the medical rating name. Earlier shorthand describes capability. No individual rating follows automatically. Kaira favors support, the Black Sprite and Black Dragon offense, and the Black Vaelith healing. All four remain Orange enlisted. Nyx has no personnel slot. The Sprite is a natural Resolution candidate only. Preserve the prior Registry scores and individual military recognition.
 
